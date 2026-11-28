@@ -1,13 +1,13 @@
 pkgname="bat"
 arch=("any")
-pkgver="0.24.0"
+pkgver="0.27.0"
 source=("@${pkgname}~${pkgver}::https://github.com/sharkdp/bat/archive/refs/tags/v${pkgver}.tar.gz")
 makedepends=("cargo" "libonig-dev" "pkg-config")
 depends=("libonig5")
 replaces=("bat")
 pkgdesc="A cat(1) clone with wings"
 external_connection=true
-sha256sums=("907554a9eff239f256ee8fe05a922aad84febe4fe10a499def72a4557e9eedfb")
+sha256sums=("e7da57c30a7bf3c731bbc95d0be29ef14bab9e26ef8f0871df8ccaee241678dc")
 
 build() {
   cd "${pkgname}~${pkgver}"
