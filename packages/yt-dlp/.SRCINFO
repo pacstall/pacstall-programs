@@ -1,5 +1,5 @@
 pkgbase = yt-dlp
-	pkgver = 2026.08.19
+	pkgver = 2026.11.23
 	pkgdesc = A youtube-dl fork with additional features and fixes
 	arch = all
 	depends = python3
@@ -8,7 +8,7 @@ pkgbase = yt-dlp
 	breaks = yt-dlp-bin
 	maintainer = Oren Klopfer <oren@taumoda.com>
 	repology = project: yt-dlp
-	source = https://github.com/yt-dlp/yt-dlp/releases/download/2026.08.19/yt-dlp
-	sha256sums = 1fa6733c37ea6fb51c99ad8fe785e7b7e5f3246c9b980230329d4fb72ed8d4d6
+	source = https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp
+	sha256sums = e8665ed64d6b9172773e812f891fb707a0cb1ee8d9ef4fc1acb00cabee4c5256
 
 pkgname = yt-dlp
