@@ -1,10 +1,10 @@
 pkgname="linux-headers-sc7280-deb"
-pkgver="7.3.1"
+pkgver="7.3.6"
 basever="7.3"
 buildver="1"
 gives="linux-headers-${basever}-sc7280"
 source=("https://repo.mobian.org/pool/main/l/linux-${basever}-sc7280/${gives}_${pkgver}-${buildver}_arm64.deb")
-sha256sums=("87b484d8fc3aec58e2261abfcd40b9d25aabed99f37588904ebf463c7c5ed0e3")
+sha256sums=("34d2434403ff56d1fe95358a337c74a39fc9d4103747bdf0f21f1c26541ce47e")
 maintainer=("Oren Klopfer <oren@taumoda.com>")
 pkgdesc="Linux kernel header files built for Fairphone 5 (Mobian)"
 arch=('arm64')
