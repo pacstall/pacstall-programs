@@ -8609,8 +8609,8 @@ pkgbase = linked-deb
 pkgname = linked-deb
 ---
 pkgbase = linux-headers-deb
-	gives = linux-headers-7.4.0-070400rc2
-	pkgver = 7.4~rc2
+	gives = linux-headers-7.4.0-070400rc4
+	pkgver = 7.4~rc4
 	pkgdesc = Ubuntu Linux mainline kernel (Headers)
 	arch = all
 	maintainer = Oren Klopfer <oren@taumoda.com>
@@ -8618,14 +8618,14 @@ pkgbase = linux-headers-deb
 	repology = repo: aur
 	repology = srcname: linux-mainline
 	repology = binname: linux-mainline-headers
-	source = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc2/amd64/linux-headers-7.4.0-070400rc2_7.4.0-070400rc2.202611090032_all.deb
-	sha256sums = 83da0d9bbb0a48308d7315e02764d69caefef858fc4dc92bccd25360d8b6fc82
+	source = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc4/amd64/linux-headers-7.4.0-070400rc4_7.4.0-070400rc4.202611230029_all.deb
+	sha256sums = a6ca29847cf69312d0354f8528d6bbd0b1ca1bdd9bfc644b41b7021724e98175
 
 pkgname = linux-headers-deb
 ---
 pkgbase = linux-headers-generic-deb
-	gives = linux-headers-7.4.0-070400rc2-generic
-	pkgver = 7.4~rc2
+	gives = linux-headers-7.4.0-070400rc4-generic
+	pkgver = 7.4~rc4
 	pkgdesc = Ubuntu Linux mainline kernel (Generic headers)
 	arch = arm64
 	arch = amd64
@@ -8635,10 +8635,10 @@ pkgbase = linux-headers-generic-deb
 	repology = repo: aur
 	repology = srcname: linux-mainline
 	repology = binname: linux-mainline-headers
-	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc2/arm64/linux-headers-7.4.0-070400rc2-generic_7.4.0-070400rc2.202611090032_arm64.deb
-	sha256sums_arm64 = fd03a434b6a69cd438a5b82798096e475ef5ae43a287650ad1c34c1a6b752138
-	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc2/amd64/linux-headers-7.4.0-070400rc2-generic_7.4.0-070400rc2.202611090032_amd64.deb
-	sha256sums_amd64 = a1e4e0c47d383c465899ced268d576b430ef62ca8c0ac776ef365fef15d50b20
+	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc4/arm64/linux-headers-7.4.0-070400rc4-generic_7.4.0-070400rc4.202611230029_arm64.deb
+	sha256sums_arm64 = ad8d42f12affb54be57788680eb49bad168a49faa395e585ad8a266bf593b007
+	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc4/amd64/linux-headers-7.4.0-070400rc4-generic_7.4.0-070400rc4.202611230029_amd64.deb
+	sha256sums_amd64 = 283c669d09f9a17e1a838614071c2f21ffaef740d4f4ec6603eaf000d284438d
 
 pkgname = linux-headers-generic-deb
 ---
@@ -8839,8 +8839,8 @@ pkgbase = linux-image-sunxi-deb
 pkgname = linux-image-sunxi-deb
 ---
 pkgbase = linux-image-unsigned-deb
-	gives = linux-image-unsigned-7.4.0-070400rc2-generic
-	pkgver = 7.4~rc2
+	gives = linux-image-unsigned-7.4.0-070400rc4-generic
+	pkgver = 7.4~rc4
 	pkgdesc = Ubuntu Linux mainline kernel (Unsigned image)
 	arch = arm64
 	arch = amd64
@@ -8851,10 +8851,10 @@ pkgbase = linux-image-unsigned-deb
 	repology = repo: aur
 	repology = srcname: linux-mainline
 	repology = binname: linux-mainline
-	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc2/arm64/linux-image-unsigned-7.4.0-070400rc2-generic_7.4.0-070400rc2.202611090032_arm64.deb
-	sha256sums_arm64 = 8187e3d3386ea2a765fce4a85ce5859c9b20fda50f14efce59fbbe27e059dec6
-	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc2/amd64/linux-image-unsigned-7.4.0-070400rc2-generic_7.4.0-070400rc2.202611090032_amd64.deb
-	sha256sums_amd64 = f4c222cc8d4e36600c4f942773fc57d2bdac76722cd0a17412d0055115fea757
+	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc4/arm64/linux-image-unsigned-7.4.0-070400rc4-generic_7.4.0-070400rc4.202611230029_arm64.deb
+	sha256sums_arm64 = 718a31f567057f862abeaa94e47e6f239278e19bd1e3578cb46fd4453299e6b9
+	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc4/amd64/linux-image-unsigned-7.4.0-070400rc4-generic_7.4.0-070400rc4.202611230029_amd64.deb
+	sha256sums_amd64 = 26354ac0758c8b642f7218db02ba5dd9a37c5ee219c4e0a9797071d5e9e6b5a9
 
 pkgname = linux-image-unsigned-deb
 ---
@@ -8929,7 +8929,7 @@ pkgbase = linux-kernel-stable
 pkgname = linux-kernel-stable
 ---
 pkgbase = linux-kernel
-	pkgver = 7.4~rc2
+	pkgver = 7.4~rc4
 	pkgdesc = Provides the latest Linux kernel via the Ubuntu mainline repositories
 	arch = amd64
 	arch = arm64
@@ -8960,16 +8960,16 @@ pkgbase = linux-libc-dev-okpine-deb
 pkgname = linux-libc-dev-okpine-deb
 ---
 pkgbase = linux-modules-deb
-	gives = linux-modules-7.4.0-070400rc2-generic
-	pkgver = 7.4~rc2
+	gives = linux-modules-7.4.0-070400rc4-generic
+	pkgver = 7.4~rc4
 	pkgdesc = Ubuntu Linux mainline kernel (Linux Modules)
 	arch = arm64
 	arch = amd64
 	maintainer = Oren Klopfer <oren@taumoda.com>
-	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc2/arm64/linux-modules-7.4.0-070400rc2-generic_7.4.0-070400rc2.202611090032_arm64.deb
-	sha256sums_arm64 = 13423209abf14d8f2df4ab32c884e0abf44fb2960d49e4fee41925369b65fc4e
-	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc2/amd64/linux-modules-7.4.0-070400rc2-generic_7.4.0-070400rc2.202611090032_amd64.deb
-	sha256sums_amd64 = 6e1484ba7f32bda16d2ab35fb1ae8fe1a6ec76b7ada88baf886eb1b9865f1d13
+	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc4/arm64/linux-modules-7.4.0-070400rc4-generic_7.4.0-070400rc4.202611230029_arm64.deb
+	sha256sums_arm64 = 81022a08461bef42b055c31f709b491b9ab1dcfa2d42ca040b8ecbe812603703
+	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc4/amd64/linux-modules-7.4.0-070400rc4-generic_7.4.0-070400rc4.202611230029_amd64.deb
+	sha256sums_amd64 = 23275a0e00909a35ac11f95f5418e8e8cdff46fcf7f96a7255c88af7c4fb34ed
 
 pkgname = linux-modules-deb
 ---
