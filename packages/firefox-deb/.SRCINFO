@@ -1,6 +1,6 @@
 pkgbase = firefox-deb
 	gives = firefox
-	pkgver = 152.0.3
+	pkgver = 161.0
 	pkgdesc = Free and open-source web browser developed by the Mozilla Foundation
 	url = https://www.mozilla.org/en-US/firefox
 	arch = amd64
@@ -8,9 +8,9 @@ pkgbase = firefox-deb
 	replaces = firefox-bin
 	maintainer = Oren Klopfer <oren@taumoda.com>
 	repology = project: firefox
-	source_amd64 = https://ftp.mozilla.org/pub/firefox/releases/152.0.3/linux-x86_64/en-US/firefox-152.0.3.deb
-	sha256sums_amd64 = 0f5ffaf23db63d4b81ca2b8c9e6195ff6455643bf630ef28303ea48aa1386455
-	source_arm64 = https://ftp.mozilla.org/pub/firefox/releases/152.0.3/linux-aarch64/en-US/firefox-152.0.3.deb
-	sha256sums_arm64 = bce530191cd8fbeb08143b6dd7235c4009c1455ca57d0f331622d93f5be25d18
+	source_amd64 = https://ftp.mozilla.org/pub/firefox/releases/161.0/linux-x86_64/en-US/firefox-161.0.deb
+	sha256sums_amd64 = fd8c4b9ceca8d15e9cf5c5f51ad8f101af60a44cfc5ca55eb13f63f1b4051bb5
+	source_arm64 = https://ftp.mozilla.org/pub/firefox/releases/161.0/linux-aarch64/en-US/firefox-161.0.deb
+	sha256sums_arm64 = 65cd01836ec98fe68971be2388787c9028a55b0b921f4321c7b0dce46eba6089
 
 pkgname = firefox-deb

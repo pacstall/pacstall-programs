@@ -1,6 +1,6 @@
 pkgname="firefox-deb"
 gives="${pkgname%-deb}"
-pkgver="152.0.3"
+pkgver="161.0"
 arch=('amd64' 'arm64')
 repology=("project: ${gives}")
 replaces=("${gives}-bin")
@@ -8,5 +8,5 @@ source=("https://ftp.mozilla.org/pub/${gives}/releases/${pkgver}/linux-${AARCH}/
 url="https://www.mozilla.org/en-US/${gives}"
 pkgdesc="Free and open-source web browser developed by the Mozilla Foundation"
 maintainer=("Oren Klopfer <oren@taumoda.com>")
-sha256sums_amd64=("0f5ffaf23db63d4b81ca2b8c9e6195ff6455643bf630ef28303ea48aa1386455")
-sha256sums_arm64=("bce530191cd8fbeb08143b6dd7235c4009c1455ca57d0f331622d93f5be25d18")
+sha256sums_amd64=("fd8c4b9ceca8d15e9cf5c5f51ad8f101af60a44cfc5ca55eb13f63f1b4051bb5")
+sha256sums_arm64=("65cd01836ec98fe68971be2388787c9028a55b0b921f4321c7b0dce46eba6089")
