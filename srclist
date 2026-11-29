@@ -17091,7 +17091,7 @@ pkgbase = tidal-hifi-bin
 pkgname = tidal-hifi-bin
 ---
 pkgbase = timeshift
-	pkgver = 25.12.4
+	pkgver = 26.11.2
 	pkgdesc = System restore utility that takes snapshots at regular intervals using rsync or BTRFS.
 	arch = any
 	depends = rsync
@@ -17115,8 +17115,8 @@ pkgbase = timeshift
 	replaces = timeshift-btrfs
 	maintainer = Paul Cosma (saenai) <paul.cosma97@gmail.com>
 	repology = project: timeshift
-	source = @timeshift~25.12.4::https://github.com/linuxmint/timeshift/archive/refs/tags/25.12.4.zip
-	sha256sums = d9bde6b332655ce707806133165bd649789390d5ab2c5cbd78e0a2fc5089078c
+	source = @timeshift~26.11.2::https://github.com/linuxmint/timeshift/archive/refs/tags/26.11.2.zip
+	sha256sums = 0444292b0888fb7950d7f4dbe69524018c26091c52e8d688e938268562605fc0
 
 pkgname = timeshift
 ---

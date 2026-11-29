@@ -1,10 +1,10 @@
 pkgname="timeshift"
 repology=("project: timeshift")
 arch=("any")
-pkgver="25.12.4"
+pkgver="26.11.2"
 maintainer=("Paul Cosma (saenai) <paul.cosma97@gmail.com>")
 source=("@${pkgname}~${pkgver}::https://github.com/linuxmint/timeshift/archive/refs/tags/${pkgver}.zip")
-sha256sums=("d9bde6b332655ce707806133165bd649789390d5ab2c5cbd78e0a2fc5089078c")
+sha256sums=("0444292b0888fb7950d7f4dbe69524018c26091c52e8d688e938268562605fc0")
 makedepends=("debhelper" "autotools-dev" "gzip" "valac" "libgtk-3-dev" "libgee-0.8-dev" "libjson-glib-dev" "libvte-2.91-dev" "libxapp-dev" "meson" "ninja-build" "help2man")
 depends=("rsync" "btrfs-progs")
 breaks=("${pkgname}-git" "${pkgname}-deb" "${pkgname}-bin" "${pkgname}-app")
