@@ -1,6 +1,5 @@
 pkgname="firefox-developer-edition-bin"
-pkgver="154.0b5"
-pkgrel="2"
+pkgver="162.0b3"
 gives="firefox-developer-edition"
 arch=("amd64" "arm64")
 pkgdesc="The browser made for developers. All the latest developer tools in beta, plus experimental features like the Multi-line Console Editor and WebSocket Inspector."
@@ -13,12 +12,12 @@ source=(
   "${gives}.png::https://www.mozilla.org/media/img/structured-data/logo-firefox-developer.8aedc8028e4d.png"
 )
 sha256sums_amd64=(
-  "1715a49349510f8eb5687e9f4a242fce4cdce67bc5e6780772b197ecdeae8639"
+  "7a683269ba26c9a4c692c720121cae2b51faa7e55f61f3bde254d8dfb86b9c72"
   "SKIP"
   "SKIP"
 )
 sha256sums_arm64=(
-  "c83ae91cca6cdd33c939bd3fd7f5c9043ab8c38ff2ef4fa005054cbf7830fe7f"
+  "663fa60e339e123baff3a09b37c42a110fb8f8c7731a61bb6ee8c3f27510df79"
   "SKIP"
   "SKIP"
 )
