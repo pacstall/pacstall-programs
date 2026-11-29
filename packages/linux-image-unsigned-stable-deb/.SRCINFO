@@ -1,6 +1,6 @@
 pkgbase = linux-image-unsigned-stable-deb
-	gives = linux-image-unsigned-7.3.4-070304-generic
-	pkgver = 7.3.4
+	gives = linux-image-unsigned-7.3.6-070306-generic
+	pkgver = 7.3.6
 	pkgdesc = Ubuntu Linux stable kernel (Unsigned image)
 	arch = arm64
 	arch = amd64
@@ -9,9 +9,9 @@ pkgbase = linux-image-unsigned-stable-deb
 	maintainer = Oren Klopfer <oren@taumoda.com>
 	repology = project: linux
 	repology = repo: distrowatch
-	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.4/arm64/linux-image-unsigned-7.3.4-070304-generic_7.3.4-070304.202611102049_arm64.deb
-	sha256sums_arm64 = f5942812f85450bdf1cfb7ac2ef34d6c153382995cfcc6b3d6d5fb70bc81b8f7
-	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.4/amd64/linux-image-unsigned-7.3.4-070304-generic_7.3.4-070304.202611102049_amd64.deb
-	sha256sums_amd64 = 48299beda9ce0b56caa67a7938c8ce570f5b3186d2ef61a6b01631e7586acc73
+	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.6/arm64/linux-image-unsigned-7.3.6-070306-generic_7.3.6-070306.202611231154_arm64.deb
+	sha256sums_arm64 = ace504acef31d8b966981db5773b479a9e672f10c6a3d78afdcca1050a12a9ec
+	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.6/amd64/linux-image-unsigned-7.3.6-070306-generic_7.3.6-070306.202611231154_amd64.deb
+	sha256sums_amd64 = 94a6a705a8afd88e8f0a97efb7eede89021229d92fdc4de24a60b7babcb2d02e
 
 pkgname = linux-image-unsigned-stable-deb
