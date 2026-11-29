@@ -4053,7 +4053,7 @@ pkgname = figma-linux-deb
 ---
 pkgbase = firefox-bin
 	gives = firefox
-	pkgver = 158.0
+	pkgver = 161.0
 	pkgdesc = Free and open-source web browser developed by the Mozilla Foundation
 	url = https://www.mozilla.org/en-US/firefox
 	arch = amd64
@@ -4063,10 +4063,10 @@ pkgbase = firefox-bin
 	replaces = firefox-arm64-deb
 	maintainer = Oren Klopfer <oren@taumoda.com>
 	repology = project: firefox
-	source_amd64 = firefox-amd64-158.0.tar.xz@firefox-158.0::https://ftp.mozilla.org/pub/firefox/releases/158.0/linux-x86_64/en-US/firefox-158.0.tar.xz
-	sha256sums_amd64 = 9549b054ec4cf85f50f6a19d8c6fb79580312e71ebc4ec2cb217ec9af09dc12a
-	source_arm64 = firefox-arm64-158.0.tar.xz@firefox-158.0::https://ftp.mozilla.org/pub/firefox/releases/158.0/linux-aarch64/en-US/firefox-158.0.tar.xz
-	sha256sums_arm64 = ad647ee920828da7495de7a5f3eb5ddad457b107e4932b3fac49ce700bbbb2b2
+	source_amd64 = firefox-amd64-161.0.tar.xz@firefox-161.0::https://ftp.mozilla.org/pub/firefox/releases/161.0/linux-x86_64/en-US/firefox-161.0.tar.xz
+	sha256sums_amd64 = 3e9b1e5132d7b53b1ad968c7300281e90e6a0ef57d0656b1516202d686d25733
+	source_arm64 = firefox-arm64-161.0.tar.xz@firefox-161.0::https://ftp.mozilla.org/pub/firefox/releases/161.0/linux-aarch64/en-US/firefox-161.0.tar.xz
+	sha256sums_arm64 = b3c2992292efc4a2f7ab6abe2de0ba6e15a482d41813e469c255a2528cacf10a
 
 pkgname = firefox-bin
 ---
