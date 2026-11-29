@@ -1,10 +1,10 @@
 pkgname="linux-image-sunxi-deb"
-pkgver="6.18.60"
+pkgver="6.18.64"
 basever="6.18"
 buildver="1"
 gives="linux-image-${basever}-sunxi64"
 source=("https://repo.mobian.org/pool/main/l/linux-${basever}-sunxi64/${gives}_${pkgver}-${buildver}_arm64.deb")
-sha256sums=("fdf69df3ee57063cd7a161e5d86d73d2e14acc314e1a3efd1326d775599aa523")
+sha256sums=("cb88d77883301430fa0245d065fe751492bb19288f3e571b7ef5d8099a07e779")
 maintainer=("Oren Klopfer <oren@taumoda.com>")
 pkgdesc="Linux kernel image files built for PINE64 Sunxi devices (Mobian)"
 arch=('arm64')
