@@ -1,13 +1,13 @@
 pkgbase = linux-modules-deb
-	gives = linux-modules-7.4.0-070400rc2-generic
-	pkgver = 7.4~rc2
+	gives = linux-modules-7.4.0-070400rc4-generic
+	pkgver = 7.4~rc4
 	pkgdesc = Ubuntu Linux mainline kernel (Linux Modules)
 	arch = arm64
 	arch = amd64
 	maintainer = Oren Klopfer <oren@taumoda.com>
-	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc2/arm64/linux-modules-7.4.0-070400rc2-generic_7.4.0-070400rc2.202611090032_arm64.deb
-	sha256sums_arm64 = 13423209abf14d8f2df4ab32c884e0abf44fb2960d49e4fee41925369b65fc4e
-	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc2/amd64/linux-modules-7.4.0-070400rc2-generic_7.4.0-070400rc2.202611090032_amd64.deb
-	sha256sums_amd64 = 6e1484ba7f32bda16d2ab35fb1ae8fe1a6ec76b7ada88baf886eb1b9865f1d13
+	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc4/arm64/linux-modules-7.4.0-070400rc4-generic_7.4.0-070400rc4.202611230029_arm64.deb
+	sha256sums_arm64 = 81022a08461bef42b055c31f709b491b9ab1dcfa2d42ca040b8ecbe812603703
+	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc4/amd64/linux-modules-7.4.0-070400rc4-generic_7.4.0-070400rc4.202611230029_amd64.deb
+	sha256sums_amd64 = 23275a0e00909a35ac11f95f5418e8e8cdff46fcf7f96a7255c88af7c4fb34ed
 
 pkgname = linux-modules-deb

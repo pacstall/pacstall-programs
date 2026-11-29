@@ -1,10 +1,10 @@
 pkgname="linux-modules-deb"
-gives="linux-modules-7.4.0-070400rc2-generic"
-pkgver="7.4~rc2"
-buildver="7.4.0-070400rc2.202611090032"
+gives="linux-modules-7.4.0-070400rc4-generic"
+pkgver="7.4~rc4"
+buildver="7.4.0-070400rc4.202611230029"
 arch=('arm64' 'amd64')
-sha256sums_arm64=("13423209abf14d8f2df4ab32c884e0abf44fb2960d49e4fee41925369b65fc4e")
-sha256sums_amd64=("6e1484ba7f32bda16d2ab35fb1ae8fe1a6ec76b7ada88baf886eb1b9865f1d13")
+sha256sums_arm64=("81022a08461bef42b055c31f709b491b9ab1dcfa2d42ca040b8ecbe812603703")
+sha256sums_amd64=("23275a0e00909a35ac11f95f5418e8e8cdff46fcf7f96a7255c88af7c4fb34ed")
 source=("https://kernel.ubuntu.com/~kernel-ppa/mainline/v${pkgver/\~/-}/${CARCH}/${gives}_${buildver}_${CARCH}.deb")
 pkgdesc="Ubuntu Linux mainline kernel (Linux Modules)"
 maintainer=("Oren Klopfer <oren@taumoda.com>")

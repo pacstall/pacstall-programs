@@ -1,10 +1,10 @@
 pkgname="linux-headers-deb"
-gives="linux-headers-7.4.0-070400rc2"
-pkgver="7.4~rc2"
-buildver="7.4.0-070400rc2.202611090032"
+gives="linux-headers-7.4.0-070400rc4"
+pkgver="7.4~rc4"
+buildver="7.4.0-070400rc4.202611230029"
 source=("https://kernel.ubuntu.com/~kernel-ppa/mainline/v${pkgver/\~/-}/amd64/${gives}_${buildver}_all.deb")
 pkgdesc="Ubuntu Linux mainline kernel (Headers)"
-sha256sums=("83da0d9bbb0a48308d7315e02764d69caefef858fc4dc92bccd25360d8b6fc82")
+sha256sums=("a6ca29847cf69312d0354f8528d6bbd0b1ca1bdd9bfc644b41b7021724e98175")
 arch=('all')
 maintainer=("Oren Klopfer <oren@taumoda.com>")
 repology=("project: linux" "repo: aur" "srcname: linux-mainline" "binname: linux-mainline-headers")
