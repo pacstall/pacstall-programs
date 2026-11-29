@@ -8661,8 +8661,8 @@ pkgbase = linux-headers-generic-lts-6.6-deb
 pkgname = linux-headers-generic-lts-6.6-deb
 ---
 pkgbase = linux-headers-generic-stable-deb
-	gives = linux-headers-7.3.4-070304-generic
-	pkgver = 7.3.4
+	gives = linux-headers-7.3.6-070306-generic
+	pkgver = 7.3.6
 	pkgdesc = Ubuntu Linux stable kernel (Generic headers)
 	arch = arm64
 	arch = amd64
@@ -8670,10 +8670,10 @@ pkgbase = linux-headers-generic-stable-deb
 	maintainer = Oren Klopfer <oren@taumoda.com>
 	repology = project: linux
 	repology = repo: distrowatch
-	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.4/arm64/linux-headers-7.3.4-070304-generic_7.3.4-070304.202611102049_arm64.deb
-	sha256sums_arm64 = a19d4616725702e43b87edaf2d0bc59a5226f36bd61e56ca631db54e147772c8
-	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.4/amd64/linux-headers-7.3.4-070304-generic_7.3.4-070304.202611102049_amd64.deb
-	sha256sums_amd64 = c66371388eeee0d75d8c4a0eb521aa7410b5c9086ed9c44fd114e3d9fd134955
+	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.6/arm64/linux-headers-7.3.6-070306-generic_7.3.6-070306.202611231154_arm64.deb
+	sha256sums_arm64 = 5413af6036cf73ac7ec2da1399d900719e3257c79f4f830ffeffd4977b5be351
+	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.6/amd64/linux-headers-7.3.6-070306-generic_7.3.6-070306.202611231154_amd64.deb
+	sha256sums_amd64 = 2c324688ef6a52782f21f1eda13ec04fb07d3f28a16d22e1648bdb1132a49d7e
 
 pkgname = linux-headers-generic-stable-deb
 ---
@@ -8738,15 +8738,15 @@ pkgbase = linux-headers-sc7280-deb
 pkgname = linux-headers-sc7280-deb
 ---
 pkgbase = linux-headers-stable-deb
-	gives = linux-headers-7.3.4-070304
-	pkgver = 7.3.4
+	gives = linux-headers-7.3.6-070306
+	pkgver = 7.3.6
 	pkgdesc = Ubuntu Linux stable kernel (Headers)
 	arch = all
 	maintainer = Oren Klopfer <oren@taumoda.com>
 	repology = project: linux
 	repology = repo: distrowatch
-	source = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.4/amd64/linux-headers-7.3.4-070304_7.3.4-070304.202611102049_all.deb
-	sha256sums = be2e77785e6fad0a620d123497e94a811bc35ada109de20334a8fa782a056e4f
+	source = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.6/amd64/linux-headers-7.3.6-070306_7.3.6-070306.202611231154_all.deb
+	sha256sums = c867197d5d34a84b60b8968cc51a50c09786e28bab76a0893f44a319177a8fc9
 
 pkgname = linux-headers-stable-deb
 ---
@@ -8878,8 +8878,8 @@ pkgbase = linux-image-unsigned-lts-6.6-deb
 pkgname = linux-image-unsigned-lts-6.6-deb
 ---
 pkgbase = linux-image-unsigned-stable-deb
-	gives = linux-image-unsigned-7.3.4-070304-generic
-	pkgver = 7.3.4
+	gives = linux-image-unsigned-7.3.6-070306-generic
+	pkgver = 7.3.6
 	pkgdesc = Ubuntu Linux stable kernel (Unsigned image)
 	arch = arm64
 	arch = amd64
@@ -8888,10 +8888,10 @@ pkgbase = linux-image-unsigned-stable-deb
 	maintainer = Oren Klopfer <oren@taumoda.com>
 	repology = project: linux
 	repology = repo: distrowatch
-	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.4/arm64/linux-image-unsigned-7.3.4-070304-generic_7.3.4-070304.202611102049_arm64.deb
-	sha256sums_arm64 = f5942812f85450bdf1cfb7ac2ef34d6c153382995cfcc6b3d6d5fb70bc81b8f7
-	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.4/amd64/linux-image-unsigned-7.3.4-070304-generic_7.3.4-070304.202611102049_amd64.deb
-	sha256sums_amd64 = 48299beda9ce0b56caa67a7938c8ce570f5b3186d2ef61a6b01631e7586acc73
+	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.6/arm64/linux-image-unsigned-7.3.6-070306-generic_7.3.6-070306.202611231154_arm64.deb
+	sha256sums_arm64 = ace504acef31d8b966981db5773b479a9e672f10c6a3d78afdcca1050a12a9ec
+	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.6/amd64/linux-image-unsigned-7.3.6-070306-generic_7.3.6-070306.202611231154_amd64.deb
+	sha256sums_amd64 = 94a6a705a8afd88e8f0a97efb7eede89021229d92fdc4de24a60b7babcb2d02e
 
 pkgname = linux-image-unsigned-stable-deb
 ---
@@ -8913,7 +8913,7 @@ pkgbase = linux-kernel-lts-6.6
 pkgname = linux-kernel-lts-6.6
 ---
 pkgbase = linux-kernel-stable
-	pkgver = 7.3.4
+	pkgver = 7.3.6
 	pkgdesc = Provides the latest stable Linux kernel via the Ubuntu mainline repositories
 	arch = amd64
 	arch = arm64
@@ -8991,16 +8991,16 @@ pkgbase = linux-modules-lts-6.6-deb
 pkgname = linux-modules-lts-6.6-deb
 ---
 pkgbase = linux-modules-stable-deb
-	gives = linux-modules-7.3.4-070304-generic
-	pkgver = 7.3.4
+	gives = linux-modules-7.3.6-070306-generic
+	pkgver = 7.3.6
 	pkgdesc = Ubuntu Linux stable kernel (Linux Modules)
 	arch = arm64
 	arch = amd64
 	maintainer = Oren Klopfer <oren@taumoda.com>
-	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.4/arm64/linux-modules-7.3.4-070304-generic_7.3.4-070304.202611102049_arm64.deb
-	sha256sums_arm64 = 3f227cfe0a1502e97ac8857b00a3731d6cd23d4feff580b5922230f2f0f26336
-	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.4/amd64/linux-modules-7.3.4-070304-generic_7.3.4-070304.202611102049_amd64.deb
-	sha256sums_amd64 = 8fbd21d3b96a6528fa47f87135c69724359e1061dc544e7cbc48ae350a027c06
+	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.6/arm64/linux-modules-7.3.6-070306-generic_7.3.6-070306.202611231154_arm64.deb
+	sha256sums_arm64 = 4bfe2ca5897c32c968b9e5945664b7218509174c4bc8ac79a555155c25b2eae1
+	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.6/amd64/linux-modules-7.3.6-070306-generic_7.3.6-070306.202611231154_amd64.deb
+	sha256sums_amd64 = ad0064c0331c6ed82ab5ad65320ef1309bc9a2cac0fdeee7dc913579986d1d63
 
 pkgname = linux-modules-stable-deb
 ---
