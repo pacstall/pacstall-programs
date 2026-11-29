@@ -4870,7 +4870,7 @@ pkgname = gitfiend-deb
 ---
 pkgbase = github-cli-bin
 	gives = gh
-	pkgver = 2.97.0
+	pkgver = 2.106.0
 	pkgdesc = GitHub's official command line tool - Binary version
 	arch = amd64
 	breaks = gh-git
@@ -4878,8 +4878,8 @@ pkgbase = github-cli-bin
 	replaces = gh
 	maintainer = Oren Klopfer <oren@taumoda.com>
 	repology = project: github-cli
-	source = @github-cli-bin~2.97.0::https://github.com/cli/cli/releases/download/v2.97.0/gh_2.97.0_linux_amd64.tar.gz
-	sha256sums = a2c9b8497e1f85b1ad0dfcb78b5a622e098801b8e461e459e88e1ee12f018112
+	source = @github-cli-bin~2.106.0::https://github.com/cli/cli/releases/download/v2.106.0/gh_2.106.0_linux_amd64.tar.gz
+	sha256sums = a476449fa9625413c54a3734eded62e9e480e49f421ff08e7f3b3879c059a033
 
 pkgname = github-cli-bin
 ---
