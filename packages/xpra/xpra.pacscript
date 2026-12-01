@@ -1,11 +1,11 @@
 pkgname="xpra"
 arch=("any")
-pkgver="7.0"
+pkgver="7.0.1"
 pkgdesc="Persistent remote applications for X"
 url='https://xpra.org/'
 license=("GPL-2.0-or-later")
 source=("https://github.com/Xpra-org/xpra/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=("dad7033890f1fdd8672d1d358c19bc004a4299d11f03a2cafdcd2f9ccdf5bb2a")
+sha256sums=("4925dfcc1086d9f89cc6d35fe47cfb9407743bd46b57c08e226e01025d8deae9")
 makedepends=(
   "python3"
   "python3-setuptools"
