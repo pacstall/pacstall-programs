@@ -1,7 +1,7 @@
 pkgname="zcode-deb"
 gives="zcode"
 arch=("amd64" "arm64")
-pkgver="4.0.0"
+pkgver="4.1.2"
 replaces=("${gives}")
 breaks=("${gives}" "${gives}-bin" "${gives}-git" "${gives}-app")
 url='https://zcode.z.ai'
@@ -10,6 +10,6 @@ maintainer=("Christian F. Brinkmann <christian.brinkmann09@gmail.com>")
 depends=("libgtk-3-0" "libnotify4" "libnss3" "libxss1" "libxtst6" "xdg-utils" "libatspi2.0-0" "libuuid1" "libsecret-1-0")
 optdepends=("libappindicator3-1: system tray icon support")
 source_amd64=("https://cdn-zcode.z.ai/zcode/electron/releases/${pkgver}/linux-x64/ZCode-${pkgver}-linux-x64.deb")
-sha256sums_amd64=("402f0eea0e3dfa23e3176525ae08d0f4101ced64ddbbe77c88ade87c53ab256a")
+sha256sums_amd64=("6499bd8d26ea87ca9372b3e68fd512f0fd51fd210e3eef979a60e5c9c55c9f34")
 source_arm64=("https://cdn-zcode.z.ai/zcode/electron/releases/${pkgver}/linux-arm64/ZCode-${pkgver}-linux-arm64.deb")
-sha256sums_arm64=("961a872c505473b03649faf5f4eff8055b214dd017d5a79da532fabbca17de25")
+sha256sums_arm64=("d149b53dcb5af44c8b65975bc703b305396898fc84a7fd6f810c2f35900c6f97")
