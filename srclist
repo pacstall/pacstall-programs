@@ -2602,6 +2602,35 @@ pkgbase = digikam-app
 
 pkgname = digikam-app
 ---
+pkgbase = digisensus-recorder-app
+	gives = digisensus-recorder
+	pkgver = 1.6.1
+	pkgdesc = Call recorder with transcripts and AI meeting notes Records Zoom, Google Meet, Microsoft Teams and other calls with no bot joining the call.
+	url = https://digisensus.com/call-recorder-mac/
+	arch = amd64
+	arch = arm64
+	depends = libc6>=2.34
+	depends = fuse3 | fuse
+	depends = libpulse0
+	depends = libfontconfig1
+	depends = libx11-6
+	depends = libxext6
+	depends = libxrandr2
+	depends = libxi6
+	depends = libxcursor1
+	depends = libice6
+	depends = libsm6
+	license = GPL-3.0-only
+	maintainer = Digisensus <info@digisensus.com>
+	source = com.digisensus.recorder.png::https://raw.githubusercontent.com/Digisensus/digisensus-recorder-linux/refs/tags/v1.6.1/src/DigisensusRecorder.App/Assets/AppIcon.png
+	sha256sums = a8b8f266f8353ab8c8bd4db0b34e589515ffe2ec154087a2b9fed42f1b3ac029
+	source_amd64 = digisensus-recorder-1.6.1.AppImage::https://github.com/Digisensus/digisensus-recorder-linux/releases/download/v1.6.1/Digisensus-Recorder-1.6.1-2-x86_64.AppImage
+	sha256sums_amd64 = 6e79264341b6235d79011e5c1ee7afffa3920ed894c400f63ff22fc876345f9e
+	source_arm64 = digisensus-recorder-1.6.1.AppImage::https://github.com/Digisensus/digisensus-recorder-linux/releases/download/v1.6.1/Digisensus-Recorder-1.6.1-2-aarch64.AppImage
+	sha256sums_arm64 = 2fec219327634e63624d8fcca6d33ffa2b97ccbce56c5404ec0d2b6ea88112b4
+
+pkgname = digisensus-recorder-app
+---
 pkgbase = dino-git
 	gives = dino
 	pkgver = 0.1.1
