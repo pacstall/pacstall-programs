@@ -1,6 +1,6 @@
 pkgbase = opencode-v2-bin
 	gives = opencode
-	pkgver = 2.4.2
+	pkgver = 2.4.3
 	pkgdesc = AI coding agent built for the terminal (V2)
 	url = https://github.com/anomalyco/opencode
 	arch = amd64
@@ -11,9 +11,9 @@ pkgbase = opencode-v2-bin
 	license = MIT
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
 	repology = project: opencode
-	source_amd64 = cli-linux-x64-2.4.2.tgz::https://registry.npmjs.org/@opencode/cli-linux-x64/-/cli-linux-x64-2.4.2.tgz
-	sha256sums_amd64 = 99d288cb5c68411622cbd5a5629afb8f07110cd0a748d7cdd7eb34b08cf56f5a
-	source_arm64 = cli-linux-arm64-2.4.2.tgz::https://registry.npmjs.org/@opencode/cli-linux-arm64/-/cli-linux-arm64-2.4.2.tgz
-	sha256sums_arm64 = d0847f587adca7339c69e22631c50edd6e4f97dee99cec8596e1ec810b98ae95
+	source_amd64 = cli-linux-x64-2.4.3.tgz::https://registry.npmjs.org/@opencode/cli-linux-x64/-/cli-linux-x64-2.4.3.tgz
+	sha256sums_amd64 = e1fbde9c041bab547842149d09273f387aa4062fda51f9c16af7dc339abb01be
+	source_arm64 = cli-linux-arm64-2.4.3.tgz::https://registry.npmjs.org/@opencode/cli-linux-arm64/-/cli-linux-arm64-2.4.3.tgz
+	sha256sums_arm64 = b6310e052c3403902f637f4a56890afe4e7d570fe131f153b198006d711741a3
 
 pkgname = opencode-v2-bin
