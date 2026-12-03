@@ -31,6 +31,6 @@ post_remove() {
 }
 
 post_install() {
-  lig install "${SHELL}"
+  lig install "$(basename ${SHELL})"
   lig doctor
 }
