@@ -10158,6 +10158,22 @@ pkgbase = mold-bin
 
 pkgname = mold-bin
 ---
+pkgbase = monolith-cli-bin
+	gives = monolith
+	pkgver = 2.12.0
+	pkgdesc = CLI tool and library for saving complete web pages as a single HTML file
+	url = https://github.com/Y2Z/monolith
+	arch = amd64
+	arch = arm64
+	replaces = monolith
+	maintainer = aKqir24 <aKqir24@github.com>
+	source_amd64 = monolith::https://github.com/Y2Z/monolith/releases/download/v2.12.0/monolith-cli-linux-x86_64
+	sha256sums_amd64 = 5d6db497e19b51db0c95362b41c966d2e4b18ecd415795f7ac2d324fd5adbcf6
+	source_arm64 = monolith::https://github.com/Y2Z/monolith/releases/download/v2.12.0/monolith-cli-linux-aarch64
+	sha256sums_arm64 = 1933940d489c730e8a665dd81681bc6f3f4f3c6265dc3b3066765503626d0389
+
+pkgname = monolith-cli-bin
+---
 pkgbase = morewaita-icon-theme-git
 	gives = morewaita-icon-theme
 	pkgver = 48.4
