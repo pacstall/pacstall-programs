@@ -16051,6 +16051,53 @@ pkgbase = soar
 
 pkgname = soar
 ---
+pkgbase = socialmediascraper-mcp
+	pkgver = 0.1.1
+	pkgrel = 1
+	pkgdesc = Local Node stdio MCP operation discovery and synthetic request previews Free MIT adapter with a dated 197-operation catalog. Real provider data is a separate paid service, disabled by default. No API key or credits included.
+	url = https://socialmediascraper.org/
+	arch = amd64
+	depends = nodejs>=20
+	pacdeps = nodejs-lts-deb
+	noextract = npm-shrinkwrap.json
+	noextract = smoke.cjs
+	noextract = core-2.4.0.tgz
+	noextract = server-2.4.0.tgz
+	noextract = ajv-8.20.0.tgz
+	noextract = fast-deep-equal-3.1.3.tgz
+	noextract = fast-uri-3.1.9.tgz
+	noextract = json-schema-traverse-1.0.0.tgz
+	noextract = require-from-string-2.0.2.tgz
+	noextract = zod-4.6.7.tgz
+	license = MIT
+	license = Apache-2.0
+	license = BSD-3-Clause
+	maintainer = shisan12323 <rhua4070@gmail.com>
+	source = https://github.com/aistudio12/socialmediascraper-mcp-node/releases/download/v0.1.1/socialmediascraper-mcp-0.1.1.tgz
+	source = https://raw.githubusercontent.com/aistudio12/socialmediascraper-mcp-node/bd8a209862a32f5e713006b0451aa5ee10a4c816/examples/homebrew/npm-shrinkwrap.json
+	source = https://raw.githubusercontent.com/aistudio12/socialmediascraper-mcp-node/bd8a209862a32f5e713006b0451aa5ee10a4c816/examples/homebrew/smoke.cjs
+	source = https://registry.npmjs.org/@modelcontextprotocol/core/-/core-2.4.0.tgz
+	source = https://registry.npmjs.org/@modelcontextprotocol/server/-/server-2.4.0.tgz
+	source = https://registry.npmjs.org/ajv/-/ajv-8.20.0.tgz
+	source = https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz
+	source = https://registry.npmjs.org/fast-uri/-/fast-uri-3.1.9.tgz
+	source = https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz
+	source = https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz
+	source = https://registry.npmjs.org/zod/-/zod-4.6.7.tgz
+	sha256sums = 98d24faf67114de1596645e40f5808fe514c0acec27a0b8c410aa735439fcc0e
+	sha256sums = 3668fd9e3a8b40dd516329dcb7929032765f7bdc87f00fb51d0c372895a0997f
+	sha256sums = ee67d4e7e003aeb912f4c802261c9c9a1b1c4255033247529ee7df7c1798a74c
+	sha256sums = e0c1eb59e43eeb6c9912e8f4dbd0c473976cdd4dda21f9473958d2bd15e3a98c
+	sha256sums = 5fe197468cda6f6b1244408b7a418d263e4b2c936add391a0094dcb10e5e49f7
+	sha256sums = b2f0b3a893bbb8cc5efb6814f08b1499e19e31d5dd73683f5893382f48f6e7b3
+	sha256sums = b019a0980f27638dc3f85836b0e478f188e00d7a6e5852c0819fa86f56e47b8f
+	sha256sums = 4f5a67f7b61110aae7b3ad38e806627f5712f4c150bd38eb804a562e69a9ee5e
+	sha256sums = 023222622df29fc274bde5d3590e47aa1d4a8e3c1d6e2aba029948ed79799b21
+	sha256sums = cb694a4965908f7775a0c757f00cf4e624d193cd71d77988fbcca0f597b88d82
+	sha256sums = 84efd155bed93270286e793fc951be270b536cbd5b0eeb111f0fa3967201d698
+
+pkgname = socialmediascraper-mcp
+---
 pkgbase = softmaker-freeoffice-2024-deb
 	gives = softmaker-freeoffice-2024
 	pkgver = 3645
