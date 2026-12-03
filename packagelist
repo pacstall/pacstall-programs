@@ -782,6 +782,7 @@ sbt-deb
 scangearmp2-sane-git
 schildichat-deb
 scrcpy
+scrcpy-bin
 scx-loader
 scx-scheds
 sed
