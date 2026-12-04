@@ -7,12 +7,9 @@ maintainer="Niamot <58494481+niam0t@users.noreply.github.com>"
 homepage="https://github.com/Jackett/Jackett"
 license=("GPL-2.0-only")
 repology=("project: jackett")
-
 external_connection=true
-
 source=("https://github.com/Jackett/Jackett/archive/refs/tags/v${pkgver}.tar.gz")
 sha256sums=("5acac24bc7d4775238a16dea275388753ecacb43e0cb3533d319a6fe20c66c0b")
-
 makedepends=("dotnet-sdk-10.0")
 depends=("libicu-dev" "libssl-dev")
 
