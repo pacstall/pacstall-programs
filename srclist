@@ -519,7 +519,7 @@ pkgname = apptainer-suid-deb
 ---
 pkgbase = apx-git
 	gives = apx
-	pkgver = 2.4.3
+	pkgver = 3.1.2
 	pkgdesc = Package manager meant to be simple to use, but also powerful with support to installing packages from multiple sources without altering the root filesystem
 	arch = any
 	makedepends = golang-1.22-go | golang-go>=1.22
