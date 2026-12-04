@@ -16,5 +16,5 @@ optdepends=(
 package() {
   cd "${pkgname}~${pkgver}"
   mkdir -p "${pkgdir}/usr"
-  ./install -V "${pkgver}" -P "${pkgdir}/usr"
+  ./install --prefix "${pkgdir}/usr" --version "${pkgver}"
 }
