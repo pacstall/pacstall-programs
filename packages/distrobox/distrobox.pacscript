@@ -1,10 +1,10 @@
 pkgname="distrobox"
 arch=("any")
-pkgver="1.8.2.5"
+pkgver="1.8.2.6"
 pkgdesc="Use any linux distribution inside your terminal"
 repology=("project: distrobox")
 source=("@${pkgname}~${pkgver}::https://github.com/89luca89/distrobox/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=("0c3bc4785ee3be3b89f93abb7cc0a9f60e56989e81319af140a4b60403b18f80")
+sha256sums=("693c85f44720f9c2be8691141eaa1dc2773ee37e63ae02fff8b838dcf54c413e")
 maintainer=("Marie Piontek <marie@kaifa.ch>")
 gives="${pkgname}"
 breaks=("${pkgname}" "${pkgname}-deb" "${pkgname}-app" "${pkgname}-git")
@@ -15,5 +15,6 @@ optdepends=(
 
 package() {
   cd "${pkgname}~${pkgver}"
-  ./install -P "${pkgdir}/usr"
+  mkdir -p "${pkgdir}/usr"
+  ./install --prefix "${pkgdir}/usr" --version "${pkgver}"
 }
