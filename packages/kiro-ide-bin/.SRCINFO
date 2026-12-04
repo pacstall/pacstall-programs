@@ -1,6 +1,6 @@
 pkgbase = kiro-ide-bin
 	gives = kiro-ide
-	pkgver = 1.5.11
+	pkgver = 1.6.8
 	pkgdesc = AI-powered IDE for modern development
 	url = https://kiro.dev
 	arch = amd64
@@ -11,7 +11,7 @@ pkgbase = kiro-ide-bin
 	license = custom:Kiro
 	maintainer = Rodrigo Tavares <dev@rodrigotavar.es>
 	repology = project: kiro-ide
-	source = https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.5.11/tar/kiro-ide-1.5.11-stable-linux-x64.tar.gz
-	sha256sums = 81ca23adcf18d6b2e67de0e7ca96815ae41f6034fedf0ef99cac3b8cf24cfa4c
+	source = https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.6.8/tar/kiro-ide-1.6.8-stable-linux-x64.tar.gz
+	sha256sums = 8242e90df6978ef66fc21441e7b45fffa1aa5c515f1112c4be0ad747831e03ce
 
 pkgname = kiro-ide-bin
