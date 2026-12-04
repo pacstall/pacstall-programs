@@ -519,7 +519,7 @@ pkgname = apptainer-suid-deb
 ---
 pkgbase = apx-git
 	gives = apx
-	pkgver = 2.4.3
+	pkgver = 3.1.2
 	pkgdesc = Package manager meant to be simple to use, but also powerful with support to installing packages from multiple sources without altering the root filesystem
 	arch = any
 	makedepends = golang-1.22-go | golang-go>=1.22
@@ -2787,7 +2787,7 @@ pkgname = discord
 ---
 pkgbase = distrobox-git
 	gives = distrobox
-	pkgver = 2.0.0-rc.4
+	pkgver = 2.0.0-rc.5
 	pkgdesc = Use any linux distribution inside your terminal
 	url = https://github.com/89luca89/distrobox
 	arch = any
@@ -2806,7 +2806,7 @@ pkgname = distrobox-git
 ---
 pkgbase = distrobox
 	gives = distrobox
-	pkgver = 1.8.2.5
+	pkgver = 1.8.2.6
 	pkgdesc = Use any linux distribution inside your terminal
 	arch = any
 	optdepends = docker.io: enable docker usage
@@ -2817,7 +2817,7 @@ pkgbase = distrobox
 	breaks = distrobox-git
 	maintainer = Marie Piontek <marie@kaifa.ch>
 	repology = project: distrobox
-	source = @distrobox~1.8.2.5::https://github.com/89luca89/distrobox/archive/refs/tags/1.8.2.5.tar.gz
+	source = @distrobox~1.8.2.6::https://github.com/89luca89/distrobox/archive/refs/tags/1.8.2.6.tar.gz
 	sha256sums = 0c3bc4785ee3be3b89f93abb7cc0a9f60e56989e81319af140a4b60403b18f80
 
 pkgname = distrobox
