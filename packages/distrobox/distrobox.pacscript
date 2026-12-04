@@ -1,6 +1,6 @@
 pkgname="distrobox"
 arch=("any")
-pkgver="1.8.2.5"
+pkgver="1.8.2.6"
 pkgdesc="Use any linux distribution inside your terminal"
 repology=("project: distrobox")
 source=("@${pkgname}~${pkgver}::https://github.com/89luca89/distrobox/archive/refs/tags/${pkgver}.tar.gz")
@@ -15,5 +15,5 @@ optdepends=(
 
 package() {
   cd "${pkgname}~${pkgver}"
-  ./install -P "${pkgdir}/usr"
+  ./install -V "${pkgver}" -P "${pkgdir}/usr"
 }
