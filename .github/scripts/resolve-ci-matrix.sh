@@ -231,15 +231,35 @@ check_current_os() {
     return 0
   fi
 
-  local os_id="" os_codename="" os_ver=""
+  local os_id="" os_codename="" os_ver="" os_pretty=""
   if [[ -r /etc/os-release ]]; then
     os_id="$(awk -F '=' '/^ID=/ {gsub(/"/, "", $2); print tolower($2)}' /etc/os-release)"
     os_codename="$(awk -F '=' '/^VERSION_CODENAME=/ {gsub(/"/, "", $2); print tolower($2)}' /etc/os-release)"
     os_ver="$(awk -F '=' '/^VERSION_ID=/ {gsub(/"/, "", $2); print tolower($2)}' /etc/os-release)"
+    os_pretty="$(awk -F '=' '/^PRETTY_NAME=/ {gsub(/"/, "", $2); print tolower($2)}' /etc/os-release)"
   fi
+
+  # Pacstall's calc_distro maps Debian testing/sid images (PRETTY_NAME ends in
+  # "/sid") to debian:sid, so mirror that here instead of trusting the
+  # VERSION_CODENAME only.
+  local -a os_versions=()
+  [[ -n ${os_codename} ]] && os_versions+=("${os_codename}")
+  [[ -n ${os_ver} ]] && os_versions+=("${os_ver}")
+  [[ ${os_pretty##*/} == "sid" ]] && os_versions+=("sid")
 
   local spec d_spec v_spec matched=0
   local current_tag="${MATRIX_OS:-}"
+
+  os_version_matches() {
+    local want="${1}"
+    shift
+    local cur
+    [[ ${want} == "*" ]] && return 0
+    for cur in "$@"; do
+      [[ -n ${cur} && ${want} == "${cur}" ]] && return 0
+    done
+    return 1
+  }
 
   if ((${#compat[@]} > 0)); then
     for spec in "${compat[@]}"; do
@@ -251,7 +271,8 @@ check_current_os() {
       d_spec="${spec%%:*}"
       v_spec="${spec#*:}"
       if [[ ${d_spec} == "*" || ${d_spec} == "${os_id}" ]]; then
-        if [[ ${v_spec} == "*" || ${v_spec} == "${os_codename}" || (-n ${os_ver} && ${v_spec} == "${os_ver}") ]]; then
+        # shellcheck disable=SC2310
+        if os_version_matches "${v_spec}" "${os_versions[@]}"; then
           matched=1
           break
         fi
@@ -269,7 +290,8 @@ check_current_os() {
     d_spec="${spec%%:*}"
     v_spec="${spec#*:}"
     if [[ ${d_spec} == "*" || ${d_spec} == "${os_id}" ]]; then
-      if [[ ${v_spec} == "*" || ${v_spec} == "${os_codename}" || (-n ${os_ver} && ${v_spec} == "${os_ver}") ]]; then
+      # shellcheck disable=SC2310
+      if os_version_matches "${v_spec}" "${os_versions[@]}"; then
         return 1
       fi
     fi
