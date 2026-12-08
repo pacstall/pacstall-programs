@@ -319,6 +319,7 @@ hyprwayland-scanner
 i3blocks-git
 i3lock-color
 i3status-rust
+ibus-lotuskey-deb
 icecat-deb
 imhex-app
 imwheel-exclude-patched-git
