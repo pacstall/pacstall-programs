@@ -12789,15 +12789,15 @@ pkgname = parsec-deb
 ---
 pkgbase = paseo-deb
 	gives = paseo
-	pkgver = 0.19.0
+	pkgver = 0.20.2
 	pkgdesc = One interface for Claude Code, Codex, Copilot, OpenCode, and Pi agents Run agents in parallel on your own machines from desktop, mobile, web, and CLI.
 	url = https://paseo.sh
 	arch = amd64
 	replaces = paseo
 	license = AGPL-3.0
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
-	source_amd64 = https://github.com/getpaseo/paseo/releases/download/v0.19.0/Paseo-0.19.0-amd64.deb
-	sha256sums_amd64 = 4f5c9d05b4f2b0801fe25ac0f87072026204f40f18087e6269dd84283470f6d5
+	source_amd64 = https://github.com/getpaseo/paseo/releases/download/v0.20.2/Paseo-0.20.2-amd64.deb
+	sha256sums_amd64 = 64d92fa716ee4b25511b24ca76c427b3cda5340753f5321cd07a76ff9c0eda86
 
 pkgname = paseo-deb
 ---
