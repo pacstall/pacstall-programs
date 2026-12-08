@@ -1,7 +1,7 @@
 maintainer=("xdavius <xdavius@github.com>")
 pkgname="distrobox-git"
 gives="distrobox"
-pkgver="2.0.0-rc.4"
+pkgver="2.0.0-rc.5"
 pkgdesc="Use any linux distribution inside your terminal"
 arch=('any')
 url='https://github.com/89luca89/distrobox'

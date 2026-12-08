@@ -519,7 +519,7 @@ pkgname = apptainer-suid-deb
 ---
 pkgbase = apx-git
 	gives = apx
-	pkgver = 2.4.3
+	pkgver = 3.1.2
 	pkgdesc = Package manager meant to be simple to use, but also powerful with support to installing packages from multiple sources without altering the root filesystem
 	arch = any
 	makedepends = golang-1.22-go | golang-go>=1.22
@@ -1824,7 +1824,7 @@ pkgname = celeste-bin
 ---
 pkgbase = chatgpt-deb
 	gives = chatgpt
-	pkgver = 26.1120.50957
+	pkgver = 26.1123.101703
 	pkgdesc = ChatGPT desktop application by OpenAI
 	url = https://developers.openai.com/codex/app
 	arch = amd64
@@ -1836,10 +1836,10 @@ pkgbase = chatgpt-deb
 	license = custom:Proprietary
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
 	repology = project: chatgpt
-	source_amd64 = https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1120.50957_amd64.deb
-	sha256sums_amd64 = e8ab38df96d6070fd5d4582a606490637728243bb529e9edae19b3f0a6e664d2
-	source_arm64 = https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1120.50957_arm64.deb
-	sha256sums_arm64 = d11adb9a13d21bc5f514885924207af0e8689a978328550e3a43895a69603d89
+	source_amd64 = https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1123.101703_amd64.deb
+	sha256sums_amd64 = 96e9fe1a07d7d818fba7fd01645a5ff8ec4a9bc717cb72028cdf586d98ffa731
+	source_arm64 = https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1123.101703_arm64.deb
+	sha256sums_arm64 = 96eadb1c3b3eb2265849c71dd1b95eaa482103b3940ff8a1250fa8eac8986391
 
 pkgname = chatgpt-deb
 ---
@@ -2734,7 +2734,7 @@ pkgname = discord-canary
 ---
 pkgbase = discord-deb
 	gives = discord
-	pkgver = 1.0.169
+	pkgver = 1.0.171
 	pkgdesc = Chat for Communities and Friends. Discord is the easiest way to communicate over voice, video, and text. Chat, hang out, and stay close with your friends and communities
 	url = https://discord.com/
 	arch = amd64
@@ -2744,8 +2744,8 @@ pkgbase = discord-deb
 	maintainer = ObsidianPresidium <emil@aarestrup.nu>
 	maintainer = Medaey <medaey@hotmail.com>
 	repology = project: discord
-	source = https://stable.dl2.discordapp.net/apps/linux/1.0.169/discord-1.0.169.deb
-	sha256sums = 64d39ef66390149c09ec7d20759a2e4aa0b93efc071d073e3e72155eb86639df
+	source = https://stable.dl2.discordapp.net/apps/linux/1.0.171/discord-1.0.171.deb
+	sha256sums = d9a091f1b3afbdf18ee341b52b75fbb62db21f1e18a6a87ad68da54fd6ec4a10
 
 pkgname = discord-deb
 ---
@@ -2787,7 +2787,7 @@ pkgname = discord
 ---
 pkgbase = distrobox-git
 	gives = distrobox
-	pkgver = 2.0.0-rc.4
+	pkgver = 2.0.0-rc.5
 	pkgdesc = Use any linux distribution inside your terminal
 	url = https://github.com/89luca89/distrobox
 	arch = any
@@ -2806,7 +2806,7 @@ pkgname = distrobox-git
 ---
 pkgbase = distrobox
 	gives = distrobox
-	pkgver = 1.8.2.5
+	pkgver = 1.8.2.6
 	pkgdesc = Use any linux distribution inside your terminal
 	arch = any
 	optdepends = docker.io: enable docker usage
@@ -2817,8 +2817,8 @@ pkgbase = distrobox
 	breaks = distrobox-git
 	maintainer = Marie Piontek <marie@kaifa.ch>
 	repology = project: distrobox
-	source = @distrobox~1.8.2.5::https://github.com/89luca89/distrobox/archive/refs/tags/1.8.2.5.tar.gz
-	sha256sums = 0c3bc4785ee3be3b89f93abb7cc0a9f60e56989e81319af140a4b60403b18f80
+	source = @distrobox~1.8.2.6::https://github.com/89luca89/distrobox/archive/refs/tags/1.8.2.6.tar.gz
+	sha256sums = 693c85f44720f9c2be8691141eaa1dc2773ee37e63ae02fff8b838dcf54c413e
 
 pkgname = distrobox
 ---
@@ -3447,7 +3447,7 @@ pkgname = enpass-deb
 ---
 pkgbase = epic-games-launcher-deb
 	gives = epic-games-launcher
-	pkgver = 0.123.0
+	pkgver = 0.129.0
 	pkgdesc = Official Epic Games Store launcher (Preview)
 	url = https://launcher.epicgames.com/
 	arch = amd64
@@ -3455,8 +3455,8 @@ pkgbase = epic-games-launcher-deb
 	provides = epic-games-launcher
 	license = custom:proprietary
 	maintainer = pejuton <pejuton@proton.me>
-	source = EpicGamesLauncher-0.123.0-gee1223b-x86_64.deb::https://content-download-egs.distro.on.epicgames.com/Builds/EGLv2/0.123.0%2Bgee1223b/Linux/EpicGamesLauncher-x86_64.deb
-	sha256sums = 1f786394caf8c2f694e781f71ff34b17bc7e9f9de78e510362cb536a006c8307
+	source = EpicGamesLauncher-0.129.0-gd00e274-x86_64.deb::https://content-download-egs.distro.on.epicgames.com/Builds/EGLv2/0.129.0%2Bgd00e274/Linux/EpicGamesLauncher-x86_64.deb
+	sha256sums = 0f9164308891362aafa37fd6f0e1b9a71623ce8a781bcc875a51a24c82744729
 
 pkgname = epic-games-launcher-deb
 ---
@@ -6024,7 +6024,7 @@ pkgname = headset-deb
 ---
 pkgbase = helium-browser-bin
 	gives = helium-browser
-	pkgver = 0.15.3.1
+	pkgver = 0.22.6.1
 	pkgdesc = Private, fast, and honest web browser based on Chromium
 	url = https://github.com/imputnet/helium-linux
 	arch = amd64
@@ -6037,7 +6037,6 @@ pkgbase = helium-browser-bin
 	depends = libcups2
 	depends = libgcrypt20
 	depends = fonts-liberation
-	depends = systemd
 	depends = dbus
 	depends = libpulse0
 	depends = pciutils
@@ -6056,13 +6055,13 @@ pkgbase = helium-browser-bin
 	license = BSD-3-Clause
 	maintainer = tranquil-tr0 <tranquil-tr0@proton.me>
 	source = helium-browser.sh::https://files.catbox.moe/xqrvs8
-	source = LICENSE.ungoogled_chromium::https://raw.githubusercontent.com/imputnet/helium-linux/0.15.3.1/LICENSE.ungoogled_chromium
+	source = LICENSE.ungoogled_chromium::https://raw.githubusercontent.com/imputnet/helium-linux/0.22.6.1/LICENSE.ungoogled_chromium
 	sha256sums = efe795e5e946fc6737844d403f1cb9845ebaa21ca8c0ac7af53d13ff4fb7daf2
 	sha256sums = 9539b394e4179952698894bd62ef6566b6804ab0ff360dcf3a511cfaf7f78c4d
-	source_amd64 = helium-0.15.3.1-x86_64_linux.tar.xz::https://github.com/imputnet/helium-linux/releases/download/0.15.3.1/helium-0.15.3.1-x86_64_linux.tar.xz
-	sha256sums_amd64 = 2046164d9e3c8a8b9f0c27735e01b2fd3670ddd1e1e399aa66e3d6d23dc3a186
-	source_arm64 = helium-0.15.3.1-arm64_linux.tar.xz::https://github.com/imputnet/helium-linux/releases/download/0.15.3.1/helium-0.15.3.1-arm64_linux.tar.xz
-	sha256sums_arm64 = ffb4b5efae7dde3962d2b484c61013c0dc7765c564af0b90959d1d53bb4c3e35
+	source_amd64 = helium-0.22.6.1-x86_64_linux.tar.xz::https://github.com/imputnet/helium-linux/releases/download/0.22.6.1/helium-0.22.6.1-x86_64_linux.tar.xz
+	sha256sums_amd64 = 5a482e3c832389a4023b767d98d6711779aa5695fb3960148864a87205cc33b6
+	source_arm64 = helium-0.22.6.1-arm64_linux.tar.xz::https://github.com/imputnet/helium-linux/releases/download/0.22.6.1/helium-0.22.6.1-arm64_linux.tar.xz
+	sha256sums_arm64 = a0469e8703468537935c6c6cfd167c141347af2b57a7cc5bc6ddc6fbda16ce09
 
 pkgname = helium-browser-bin
 ---
@@ -6895,7 +6894,7 @@ pkgname = internxt-deb
 ---
 pkgbase = iris-autocomplete-deb
 	gives = iris
-	pkgver = 0.7.3
+	pkgver = 0.8.1
 	pkgdesc = Shell auto-completion tool for your terminal
 	url = https://github.com/versenilvis/IRIS
 	arch = amd64
@@ -6905,12 +6904,11 @@ pkgbase = iris-autocomplete-deb
 	replaces = zsh-autosuggestions
 	replaces = bash-completion
 	license = 0BSD
-	maintainer = aKqir24 <aKqir24@github.com>
 	repology = project: iris-autocomplete
-	source_amd64 = https://github.com/versenilvis/IRIS/releases/download/v0.7.3/iris_linux_amd64.deb
-	sha256sums_amd64 = e0d922d46d62afac92af5eacf348cb8d685cd0103e08f961c7bcffc1febce6ab
-	source_arm64 = https://github.com/versenilvis/IRIS/releases/download/v0.7.3/iris_linux_arm64.deb
-	sha256sums_arm64 = e0de107ad5e681d826a06e5b1886b0ce837ffa4d2859dbaee6e1659c9b99fe59
+	source_amd64 = https://github.com/versenilvis/IRIS/releases/download/v0.8.1/iris_linux_amd64.deb
+	sha256sums_amd64 = ba6feb9c536a84829d41438ec3c9c69798cfbda90df0a8cd2ffae447932ef025
+	source_arm64 = https://github.com/versenilvis/IRIS/releases/download/v0.8.1/iris_linux_arm64.deb
+	sha256sums_arm64 = c1415bf596a05bb29ade49c4e2472a3776b6cf8d9ffdc7982d19dcbb38403ee2
 
 pkgname = iris-autocomplete-deb
 ---
@@ -7516,7 +7514,7 @@ pkgname = kirc
 ---
 pkgbase = kiro-cli-bin
 	gives = kiro-cli
-	pkgver = 3.5.0
+	pkgver = 3.8.1
 	pkgdesc = AI-powered agentic coding assistant for the terminal
 	url = https://kiro.dev/cli/
 	arch = amd64
@@ -7529,16 +7527,16 @@ pkgbase = kiro-cli-bin
 	license = custom:Kiro
 	maintainer = Rodrigo Tavares <dev@rodrigotavar.es>
 	repology = project: kiro-cli
-	source_amd64 = kiro-cli-bin-3.5.0-amd64.tar.zst::https://desktop-release.q.us-east-1.amazonaws.com/3.5.0/kirocli-x86_64-linux.tar.zst
-	sha256sums_amd64 = d7fb9b1bdc601ef9b05df889113fa6a9e4f532c4e6b0ac363c985d4983e6e506
-	source_arm64 = kiro-cli-bin-3.5.0-arm64.tar.zst::https://desktop-release.q.us-east-1.amazonaws.com/3.5.0/kirocli-aarch64-linux.tar.zst
-	sha256sums_arm64 = 0eaeec9a8d86c851c846b02b05ad104061f8bbffb5f7d01772e1e6ce9d4d7d1c
+	source_amd64 = kiro-cli-bin-3.8.1-amd64.tar.zst::https://desktop-release.q.us-east-1.amazonaws.com/3.8.1/kirocli-x86_64-linux.tar.zst
+	sha256sums_amd64 = ba9005e362961fe1a6beb6c0d88e257f7c4ef852370c2a97b9057e3ea6563199
+	source_arm64 = kiro-cli-bin-3.8.1-arm64.tar.zst::https://desktop-release.q.us-east-1.amazonaws.com/3.8.1/kirocli-aarch64-linux.tar.zst
+	sha256sums_arm64 = 1f7a028197c3aee8de9bd0fc0d285384ae2f84e52920623738cece203552a66e
 
 pkgname = kiro-cli-bin
 ---
 pkgbase = kiro-ide-bin
 	gives = kiro-ide
-	pkgver = 1.5.11
+	pkgver = 1.6.8
 	pkgdesc = AI-powered IDE for modern development
 	url = https://kiro.dev
 	arch = amd64
@@ -7549,8 +7547,8 @@ pkgbase = kiro-ide-bin
 	license = custom:Kiro
 	maintainer = Rodrigo Tavares <dev@rodrigotavar.es>
 	repology = project: kiro-ide
-	source = https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.5.11/tar/kiro-ide-1.5.11-stable-linux-x64.tar.gz
-	sha256sums = 81ca23adcf18d6b2e67de0e7ca96815ae41f6034fedf0ef99cac3b8cf24cfa4c
+	source = https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed/1.6.8/tar/kiro-ide-1.6.8-stable-linux-x64.tar.gz
+	sha256sums = 8242e90df6978ef66fc21441e7b45fffa1aa5c515f1112c4be0ad747831e03ce
 
 pkgname = kiro-ide-bin
 ---
@@ -12169,7 +12167,7 @@ pkgname = opencode-bin
 ---
 pkgbase = opencode-v2-bin
 	gives = opencode
-	pkgver = 2.4.3
+	pkgver = 2.4.4
 	pkgdesc = AI coding agent built for the terminal (V2)
 	url = https://github.com/anomalyco/opencode
 	arch = amd64
@@ -12180,10 +12178,10 @@ pkgbase = opencode-v2-bin
 	license = MIT
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
 	repology = project: opencode
-	source_amd64 = cli-linux-x64-2.4.3.tgz::https://registry.npmjs.org/@opencode/cli-linux-x64/-/cli-linux-x64-2.4.3.tgz
-	sha256sums_amd64 = e1fbde9c041bab547842149d09273f387aa4062fda51f9c16af7dc339abb01be
-	source_arm64 = cli-linux-arm64-2.4.3.tgz::https://registry.npmjs.org/@opencode/cli-linux-arm64/-/cli-linux-arm64-2.4.3.tgz
-	sha256sums_arm64 = b6310e052c3403902f637f4a56890afe4e7d570fe131f153b198006d711741a3
+	source_amd64 = cli-linux-x64-2.4.4.tgz::https://registry.npmjs.org/@opencode/cli-linux-x64/-/cli-linux-x64-2.4.4.tgz
+	sha256sums_amd64 = 199f7fedf5d86784d2143a1d2315a38dd1f1f98431acac2caf96e01391fed251
+	source_arm64 = cli-linux-arm64-2.4.4.tgz::https://registry.npmjs.org/@opencode/cli-linux-arm64/-/cli-linux-arm64-2.4.4.tgz
+	sha256sums_arm64 = 442f7da51e81ce8e56a3006452e5a1dd6d9cfdf0057e094023bbc0c978c04d45
 
 pkgname = opencode-v2-bin
 ---
@@ -12791,15 +12789,15 @@ pkgname = parsec-deb
 ---
 pkgbase = paseo-deb
 	gives = paseo
-	pkgver = 0.18.2
+	pkgver = 0.19.0
 	pkgdesc = One interface for Claude Code, Codex, Copilot, OpenCode, and Pi agents Run agents in parallel on your own machines from desktop, mobile, web, and CLI.
 	url = https://paseo.sh
 	arch = amd64
 	replaces = paseo
 	license = AGPL-3.0
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
-	source_amd64 = https://github.com/getpaseo/paseo/releases/download/v0.18.2/Paseo-0.18.2-amd64.deb
-	sha256sums_amd64 = dcf68f1e306b95f44159ad79684768dd1b07a1e5f699b4d51fce7cad239ac050
+	source_amd64 = https://github.com/getpaseo/paseo/releases/download/v0.19.0/Paseo-0.19.0-amd64.deb
+	sha256sums_amd64 = 4f5c9d05b4f2b0801fe25ac0f87072026204f40f18087e6269dd84283470f6d5
 
 pkgname = paseo-deb
 ---
@@ -15750,15 +15748,15 @@ pkgname = signal-desktop-beta-deb
 ---
 pkgbase = signal-desktop-deb
 	gives = signal-desktop
-	pkgver = 7.90.0
+	pkgver = 8.37.0
 	pkgdesc = Signal Private Messenger for Linux
 	arch = amd64
 	breaks = signal-desktop-app
 	maintainer = Jon Banafato <pacstall@jonafato.com>
 	repology = project: signal-desktop
 	repology = repo: arch
-	source = https://updates.signal.org/desktop/apt/pool/s/signal-desktop/signal-desktop_7.90.0_amd64.deb
-	sha256sums = ed94d9b9ce37609449b32e1dcea88f11a1f5491e58d0c99b72f82fdb0f3b416d
+	source = https://updates.signal.org/desktop/apt/pool/s/signal-desktop/signal-desktop_8.37.0_amd64.deb
+	sha256sums = a8783bbadf7a4eefc5e3191a5b4667b2fb14499f53567b4cc74a3648994c9e93
 
 pkgname = signal-desktop-deb
 ---
@@ -15863,15 +15861,15 @@ pkgname = singularity-desktop-git
 ---
 pkgbase = skrepka-deb
 	gives = skrepka
-	pkgver = 0.4.0
+	pkgver = 0.5.1
 	pkgdesc = Clipboard history for the Linux desktop, synced with your other machines
 	url = https://github.com/psoldunov/skrepka
 	arch = amd64
 	license = MIT
 	maintainer = Philipp Soldunov <69530789+psoldunov@users.noreply.github.com>
 	repology = project: skrepka
-	source = https://github.com/psoldunov/skrepka/releases/download/v0.4.0/skrepka-linux-x86_64.deb
-	sha256sums = f6f0087376616871c91ed2d978e86315161e9e774632241b980efb8d662250bc
+	source = https://github.com/psoldunov/skrepka/releases/download/v0.5.1/skrepka-linux-x86_64.deb
+	sha256sums = 69c4ad317fb82030f6b7b122fe619f2881bd4a67aee4bc580862636f5cbb3f0c
 
 pkgname = skrepka-deb
 ---
@@ -16314,17 +16312,21 @@ pkgname = st-lukesmith-git
 ---
 pkgbase = starship-bin
 	gives = starship
-	pkgver = 1.26.0
+	pkgver = 1.27.0
 	pkgdesc = The minimal, blazing-fast, and infinitely customizable prompt for any shell
+	url = https://github.com/starship/starship
 	arch = amd64
+	arch = arm64
 	breaks = starship
 	breaks = starship-deb
 	breaks = starship-app
 	breaks = starship-git
 	maintainer = charitarthchugh <37895518+charitarthchugh@users.noreply.github.com>
 	repology = project: starship
-	source = https://github.com/starship/starship/releases/download/v1.26.0/starship-x86_64-unknown-linux-gnu.tar.gz
-	sha256sums = 321f0dd7af8340a5f2e6a8fec6538a04f617486f9ec70d878f91c09cd8deef22
+	source_amd64 = https://github.com/starship/starship/releases/download/v1.27.0/starship-x86_64-unknown-linux-musl.tar.gz
+	sha256sums_amd64 = 10c8eb4cb3b761d9bf59ea828444c2dab36c900b7d69a69e08814b286969df89
+	source_arm64 = https://github.com/starship/starship/releases/download/v1.27.0/starship-aarch64-unknown-linux-musl.tar.gz
+	sha256sums_arm64 = 670558b7ba500bb1fc1d20cdfcf74614b24d65c8f5c58a17222e9a26d2bba67f
 
 pkgname = starship-bin
 ---
@@ -18459,7 +18461,7 @@ pkgname = vkroots-git
 ---
 pkgbase = vscode-deb
 	gives = code
-	pkgver = 1.148.0
+	pkgver = 1.149.0
 	pkgdesc = lightweight but powerful source code editor
 	url = https://code.visualstudio.com/
 	arch = amd64
@@ -18469,12 +18471,12 @@ pkgbase = vscode-deb
 	maintainer = Tobias Heinlein <niontrix@mailbox.org>
 	maintainer = Diegiwg <diegiwg@gmail.com>
 	repology = project: vscode
-	source_amd64 = vscode-amd64.deb::https://update.code.visualstudio.com/1.148.0/linux-deb-x64/stable
-	sha256sums_amd64 = da33c10565e17b83f93508a365222f31bba116ab5c9e7bef7f562783943fd513
-	source_arm64 = vscode-arm64.deb::https://update.code.visualstudio.com/1.148.0/linux-deb-arm64/stable
-	sha256sums_arm64 = e5615144459c865cf5689ac1cd11ed5507532c64aace93ab8eb2c185a2565f18
-	source_armhf = vscode-armhf.deb::https://update.code.visualstudio.com/1.148.0/linux-deb-armhf/stable
-	sha256sums_armhf = 549192dc9297c9d94c15bfcc5abff4ff278d4a737ee2f062a6cfdc1e0730859a
+	source_amd64 = vscode-amd64.deb::https://update.code.visualstudio.com/1.149.0/linux-deb-x64/stable
+	sha256sums_amd64 = 8a0c1d93050d34d35efee5814ac69b55f14ff175f5f05ebfde448850b0f3ad72
+	source_arm64 = vscode-arm64.deb::https://update.code.visualstudio.com/1.149.0/linux-deb-arm64/stable
+	sha256sums_arm64 = f17218b7b90e88deabddf283e3969cc26c7d43e75a6e2bfb711adbc88e643e99
+	source_armhf = vscode-armhf.deb::https://update.code.visualstudio.com/1.149.0/linux-deb-armhf/stable
+	sha256sums_armhf = 04929c5ccae3b36e62b21d10776bafcf6754b4a20744666ef8e4c6a85f3e6fd8
 
 pkgname = vscode-deb
 ---
@@ -20184,7 +20186,7 @@ pkgname = zed-editor-preview-bin
 ---
 pkgbase = zed-editor-stable-bin
 	gives = zed-editor
-	pkgver = 1.30.2
+	pkgver = 1.31.0
 	pkgdesc = A high-performance, multiplayer code editor from the creators of Atom and Tree-sitter
 	url = https://zed.dev
 	arch = x86_64
@@ -20195,10 +20197,10 @@ pkgbase = zed-editor-stable-bin
 	maintainer = bibelin <balian1belin@yandex.ru>
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
 	repology = project: zed-editor
-	source_x86_64 = https://zed.dev/api/releases/stable/1.30.2/zed-linux-x86_64.tar.gz
-	sha256sums_x86_64 = 210e6a08dc5343123254dfa9b9dd7a6e828e6ac2b10f98cd4ed1bd7d68cca2df
-	source_aarch64 = https://zed.dev/api/releases/stable/1.30.2/zed-linux-aarch64.tar.gz
-	sha256sums_aarch64 = 497e1732287e974fce9268f828e1053ae384fdec193cbd81f8b0c294ae0efe6f
+	source_x86_64 = https://zed.dev/api/releases/stable/1.31.0/zed-linux-x86_64.tar.gz
+	sha256sums_x86_64 = 24c3e7d00b06271e9f20d71f4b9bff9809e6a02d84f4dc28c32f9aa89c322bb7
+	source_aarch64 = https://zed.dev/api/releases/stable/1.31.0/zed-linux-aarch64.tar.gz
+	sha256sums_aarch64 = 5b211035b3f3cfa699f863bde3af0f84be53ade1be983512a9bc19247035d89a
 
 pkgname = zed-editor-stable-bin
 ---
