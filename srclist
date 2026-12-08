@@ -19749,7 +19749,7 @@ pkgbase = xpadneo-dkms
 pkgname = xpadneo-dkms
 ---
 pkgbase = xpra
-	pkgver = 7.0.1
+	pkgver = 7.0.2
 	pkgdesc = Persistent remote applications for X
 	url = https://xpra.org/
 	arch = any
@@ -19835,8 +19835,8 @@ pkgbase = xpra
 	license = GPL-2.0-or-later
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
 	repology = project: xpra
-	source = https://github.com/Xpra-org/xpra/archive/refs/tags/v7.0.1.tar.gz
-	sha256sums = 4925dfcc1086d9f89cc6d35fe47cfb9407743bd46b57c08e226e01025d8deae9
+	source = https://github.com/Xpra-org/xpra/archive/refs/tags/v7.0.2.tar.gz
+	sha256sums = 3f6cb76348e471931abdb3ab58f0d35ab66d0ad5359e90956f150ca3925c5ef1
 
 pkgname = xpra
 ---
