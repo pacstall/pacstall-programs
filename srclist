@@ -7723,16 +7723,16 @@ pkgname = lact
 ---
 pkgbase = ladybird-deb
 	gives = ladybird
-	pkgver = 2026.48.2-1~ubuntu24.04
+	pkgver = 2026.49.2-1~ubuntu24.04
 	pkgdesc = Independent web browser
 	url = https://ladybird.org
 	arch = amd64
 	arch = arm64
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
-	source_amd64 = https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.48.2-1~ubuntu24.04_amd64.deb
-	sha256sums_amd64 = 55a30b2738187aa397850962f8a30a87c1d48266e2fa4f3dc6e66f7d1e9e69f7
-	source_arm64 = https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.48.2-1~ubuntu24.04_arm64.deb
-	sha256sums_arm64 = dffb64b4824e90c8c773423dd28c65008224b2576d3e04d1d274d49c015373a3
+	source_amd64 = https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.49.2-1~ubuntu24.04_amd64.deb
+	sha256sums_amd64 = 894184306c1be05abd5a1d8802241c0c04f479b9c40a159b51e825f13d73e209
+	source_arm64 = https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.49.2-1~ubuntu24.04_arm64.deb
+	sha256sums_arm64 = 93f55515a273bda3789b65d6b6c2b7ae7981ba76fbe486aed4a64f944e48693c
 
 pkgname = ladybird-deb
 ---
