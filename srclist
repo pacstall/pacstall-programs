@@ -18461,7 +18461,7 @@ pkgname = vkroots-git
 ---
 pkgbase = vscode-deb
 	gives = code
-	pkgver = 1.149.0
+	pkgver = 1.150.0
 	pkgdesc = lightweight but powerful source code editor
 	url = https://code.visualstudio.com/
 	arch = amd64
@@ -18471,12 +18471,12 @@ pkgbase = vscode-deb
 	maintainer = Tobias Heinlein <niontrix@mailbox.org>
 	maintainer = Diegiwg <diegiwg@gmail.com>
 	repology = project: vscode
-	source_amd64 = vscode-amd64.deb::https://update.code.visualstudio.com/1.149.0/linux-deb-x64/stable
-	sha256sums_amd64 = 8a0c1d93050d34d35efee5814ac69b55f14ff175f5f05ebfde448850b0f3ad72
-	source_arm64 = vscode-arm64.deb::https://update.code.visualstudio.com/1.149.0/linux-deb-arm64/stable
-	sha256sums_arm64 = f17218b7b90e88deabddf283e3969cc26c7d43e75a6e2bfb711adbc88e643e99
-	source_armhf = vscode-armhf.deb::https://update.code.visualstudio.com/1.149.0/linux-deb-armhf/stable
-	sha256sums_armhf = 04929c5ccae3b36e62b21d10776bafcf6754b4a20744666ef8e4c6a85f3e6fd8
+	source_amd64 = vscode-amd64.deb::https://update.code.visualstudio.com/1.150.0/linux-deb-x64/stable
+	sha256sums_amd64 = 62f0f3444fd6da00b5cbb5112e35c32d974913be7d19aa9c3b42eafc20dd706e
+	source_arm64 = vscode-arm64.deb::https://update.code.visualstudio.com/1.150.0/linux-deb-arm64/stable
+	sha256sums_arm64 = 1993b01db5776d0bdfa79244ff74debd0328fa37ce0f99260bc58532a74825a3
+	source_armhf = vscode-armhf.deb::https://update.code.visualstudio.com/1.150.0/linux-deb-armhf/stable
+	sha256sums_armhf = 512bba5736d06a630f52b966c1474b6d554b12938f4cfbb2bb9fe73150786076
 
 pkgname = vscode-deb
 ---
