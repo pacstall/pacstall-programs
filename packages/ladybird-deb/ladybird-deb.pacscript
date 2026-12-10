@@ -1,10 +1,10 @@
 pkgname="ladybird-deb"
 gives="ladybird"
-pkgver="2026.49.2-1~ubuntu24.04"
+pkgver="2026.50.0-1~ubuntu24.04"
 pkgdesc="Independent web browser"
 url='https://ladybird.org'
 arch=("amd64" "arm64")
 maintainer=("Christian F. Brinkmann <christian.brinkmann09@gmail.com>")
 source=("https://apt.ladybird.org/pool/main/l/ladybird/ladybird_${pkgver}_${CARCH}.deb")
-sha256sums_amd64=("894184306c1be05abd5a1d8802241c0c04f479b9c40a159b51e825f13d73e209")
-sha256sums_arm64=("93f55515a273bda3789b65d6b6c2b7ae7981ba76fbe486aed4a64f944e48693c")
+sha256sums_amd64=("6374d476059ddd21c97a60adb629127999adc511d43cbff918a42275fef46070")
+sha256sums_arm64=("e60d32b3b1f8007d8672a703b3eace8f7644e7de926d7c2f2cbf0051795afd6d")
