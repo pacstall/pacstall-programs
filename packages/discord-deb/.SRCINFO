@@ -1,6 +1,6 @@
 pkgbase = discord-deb
 	gives = discord
-	pkgver = 1.0.172
+	pkgver = 1.0.173
 	pkgdesc = Chat for Communities and Friends. Discord is the easiest way to communicate over voice, video, and text. Chat, hang out, and stay close with your friends and communities
 	url = https://discord.com/
 	arch = amd64
@@ -10,7 +10,7 @@ pkgbase = discord-deb
 	maintainer = ObsidianPresidium <emil@aarestrup.nu>
 	maintainer = Medaey <medaey@hotmail.com>
 	repology = project: discord
-	source = https://stable.dl2.discordapp.net/apps/linux/1.0.172/discord-1.0.172.deb
-	sha256sums = a46c23b7a1710bdbdc0afb4f9529835459e3daaf24cdc77a695502c0e45511eb
+	source = https://stable.dl2.discordapp.net/apps/linux/1.0.173/discord-1.0.173.deb
+	sha256sums = 719f5e39bcf7bc1d9de37b1556bf717410c0f7ab340b02d51eebfedc73506c62
 
 pkgname = discord-deb
