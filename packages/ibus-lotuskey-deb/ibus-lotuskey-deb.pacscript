@@ -1,6 +1,6 @@
 pkgname="ibus-lotuskey-deb"
 gives="ibus-lotuskey"
-pkgver="2.5.0"
+pkgver="2.5.1"
 arch=("amd64" "arm64")
 pkgdesc="Native Vietnamese Input Method Engine for Linux (IBus / Fcitx5 / UInput)"
 url='https://github.com/victorpham1995/lotuskey'
@@ -17,6 +17,6 @@ optdepends=(
 breaks=("${gives}")
 replaces=("${gives}")
 source_amd64=("https://github.com/victorpham1995/lotuskey/releases/download/v${pkgver}/ibus-lotuskey_${pkgver}_amd64.deb")
-sha256sums_amd64=("36984d672cb9f107eca8b02a5bc66bcd50c724c6c7015900a88c8dd6d3ee9a26")
+sha256sums_amd64=("10bbc5186dfa2adf8b998257a3ca0b5cfb457c7c663d87086ee4531918408f91")
 source_arm64=("https://github.com/victorpham1995/lotuskey/releases/download/v${pkgver}/ibus-lotuskey_${pkgver}_arm64.deb")
-sha256sums_arm64=("405e96e11276836b57a89403d653a9810907a354610c81525cae214b92135d28")
+sha256sums_arm64=("bafa01910e95e35ee9a8e19a15f88f7cadc55419ed3bacd04ddb4dd1a71f4873")
