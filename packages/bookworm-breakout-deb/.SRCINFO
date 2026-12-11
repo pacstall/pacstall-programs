@@ -1,0 +1,18 @@
+pkgbase = bookworm-breakout-deb
+	gives = bookworm-breakout
+	pkgver = 1.7.0
+	pkgdesc = Download your own Audible books and convert them to DRM-free M4B or MP3
+	arch = amd64
+	arch = arm64
+	breaks = bookworm-breakout
+	breaks = bookworm-breakout-git
+	breaks = bookworm-breakout-bin
+	breaks = bookworm-breakout-app
+	maintainer = Motti Schleider <55101207+mottipython@users.noreply.github.com>
+	repology = project: bookworm-breakout
+	source_amd64 = https://github.com/mottipython/bookworm-breakout/releases/download/v1.7.0/bookworm-breakout_1.7.0-1_amd64.deb
+	sha256sums_amd64 = 7b60c8f244519f27004475b13e20ddac378646f5c44fe7e40f47dcafed20b900
+	source_arm64 = https://github.com/mottipython/bookworm-breakout/releases/download/v1.7.0/bookworm-breakout_1.7.0-1_arm64.deb
+	sha256sums_arm64 = 6614048485ff4c02bf91395fdfe2e184c42177ce8aab3e8e447d2a5922cf2084
+
+pkgname = bookworm-breakout-deb

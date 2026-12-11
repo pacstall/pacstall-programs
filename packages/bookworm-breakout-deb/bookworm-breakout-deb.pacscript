@@ -1,0 +1,12 @@
+pkgname="bookworm-breakout-deb"
+pkgver="1.7.0"
+gives="bookworm-breakout"
+breaks=("${gives}" "${gives}-git" "${gives}-bin" "${gives}-app")
+pkgdesc="Download your own Audible books and convert them to DRM-free M4B or MP3"
+repology=("project: bookworm-breakout")
+maintainer=("Motti Schleider <55101207+mottipython@users.noreply.github.com>")
+source_amd64=("https://github.com/mottipython/bookworm-breakout/releases/download/v${pkgver}/bookworm-breakout_${pkgver}-1_amd64.deb")
+source_arm64=("https://github.com/mottipython/bookworm-breakout/releases/download/v${pkgver}/bookworm-breakout_${pkgver}-1_arm64.deb")
+sha256sums_amd64=("7b60c8f244519f27004475b13e20ddac378646f5c44fe7e40f47dcafed20b900")
+sha256sums_arm64=("6614048485ff4c02bf91395fdfe2e184c42177ce8aab3e8e447d2a5922cf2084")
+arch=('amd64' 'arm64')
