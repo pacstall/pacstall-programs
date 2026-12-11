@@ -7552,6 +7552,23 @@ pkgbase = kiro-ide-bin
 
 pkgname = kiro-ide-bin
 ---
+pkgbase = kittytune-deb
+	gives = kittytune
+	pkgver = 2.0.0
+	pkgdesc = Desktop music player with SoundCloud integration and synchronized lyrics
+	url = https://github.com/alan7383/KittyTuneDesktop
+	arch = amd64
+	arch = arm64
+	breaks = kitty-tune
+	breaks = kittytune
+	license = GPL-3.0-only
+	source_amd64 = https://github.com/alan7383/KittyTuneDesktop/releases/download/v2.0.0/kitty-tune_2.0.0_amd64.deb
+	sha256sums_amd64 = 48fbad8c916112e2f9cd4f1065d6db28e5cad2582a077646ded3ff77b02ed38b
+	source_arm64 = https://github.com/alan7383/KittyTuneDesktop/releases/download/v2.0.0/kitty-tune_2.0.0_arm64.deb
+	sha256sums_arm64 = a9a815388f188be52935ee6f1ed2b2c4e80ef9d0790274a6da44b131de6390b5
+
+pkgname = kittytune-deb
+---
 pkgbase = komorebi-fork-deb
 	gives = komorebi
 	pkgver = 2.2.1
