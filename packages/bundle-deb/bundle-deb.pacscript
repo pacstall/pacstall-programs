@@ -1,0 +1,12 @@
+pkgname="bundle-deb"
+gives="bundle"
+pkgver="0.2.206"
+arch=('amd64')
+pkgdesc="Team workspace with chat, video calls, docs and databases, calendar and mail"
+url='https://bundle.direct'
+license=("custom:Proprietary")
+source=("https://bundle.direct/releases/desktop/${pkgver}/Bundle_${pkgver}_amd64.deb")
+sha256sums=("4a5bece50ecc4025daef63f6236c9982677286369d50da2b885ed57c4eb77ff5")
+replaces=("${gives}")
+breaks=("${gives}" "${gives}-app" "${gives}-bin")
+maintainer=("BigSmall <contato@bundle.direct>")
