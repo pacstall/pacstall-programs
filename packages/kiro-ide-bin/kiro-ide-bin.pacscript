@@ -1,7 +1,7 @@
 pkgname="kiro-ide-bin"
 gives="kiro-ide"
 repology=("project: kiro-ide")
-pkgver="1.6.8"
+pkgver="1.7.2"
 pkgdesc="AI-powered IDE for modern development"
 url='https://kiro.dev'
 arch=('amd64')
@@ -15,7 +15,7 @@ depends=('libgtk-3-0' 'libnss3' 'libasound2' 'libxkbfile1')
 maintainer=("Rodrigo Tavares <dev@rodrigotavar.es>")
 _base_url="https://prod.download.desktop.kiro.dev/releases/stable/linux-x64/signed"
 source=("${_base_url}/${pkgver}/tar/kiro-ide-${pkgver}-stable-linux-x64.tar.gz")
-sha256sums=('8242e90df6978ef66fc21441e7b45fffa1aa5c515f1112c4be0ad747831e03ce')
+sha256sums=('2b773f71f106261df8c2f55de90efec0613928d989f777ad3f21f1d933d21bce')
 
 package() {
   install -d "${pkgdir}/opt/kiro-ide"
