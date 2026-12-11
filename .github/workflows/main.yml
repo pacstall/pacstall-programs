@@ -4,12 +4,13 @@ on:
   pull_request_target:
     types: [opened, reopened, edited]
 
+permissions: {}
+
 jobs:
   label-pr:
-
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
       pull-requests: write
 
     steps:
