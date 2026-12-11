@@ -19,5 +19,7 @@ labels:
   title: '^chore\:.*'
 - label: 'CI'
   title: '^ci\(.*'
+- label: 'CI'
+  title: '[pre-commit.ci]*'
 - label: 'feature'
   title: '^feat\:.*'
