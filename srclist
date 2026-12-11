@@ -8574,6 +8574,25 @@ pkgbase = libxkbcommon
 
 pkgname = libxkbcommon
 ---
+pkgbase = lig-bin
+	gives = lig
+	pkgver = 1.4.6
+	pkgdesc = IDE-style autocomplete for your terminal
+	url = https://github.com/KevenGoncalves/lig
+	arch = amd64
+	arch = arm64
+	conflicts = iris-autocomplete-deb
+	conflicts = iris-autocomplete
+	breaks = lig
+	breaks = lig-git
+	maintainer = aKqir24 <aKqir24@github.com>
+	source_amd64 = @lig-1.4.6::https://github.com/KevenGoncalves/lig/releases/download/v1.4.6/lig-1.4.6-x86_64-unknown-linux-musl.tar.gz
+	sha256sums_amd64 = 770c6c64745eead075ddde510b512c413c8fb1858055450e0bc9ed6434cd8951
+	source_arm64 = @lig-1.4.6::https://github.com/KevenGoncalves/lig/releases/download/v1.4.6/lig-1.4.6-aarch64-unknown-linux-musl.tar.gz
+	sha256sums_arm64 = 0868331e309937cfa0f76267f2b9fa43578d9ec9027c46a7f115cf92fa3dec66
+
+pkgname = lig-bin
+---
 pkgbase = lightpad-git
 	gives = io.github.libredeb.lightpad
 	pkgver = 0.1.0
