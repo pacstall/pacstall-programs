@@ -15495,6 +15495,25 @@ pkgbase = schildichat-deb
 
 pkgname = schildichat-deb
 ---
+pkgbase = scrcpy-bin
+	gives = scrcpy
+	pkgver = 5.0.1
+	pkgdesc = Display and control your Android device
+	url = https://github.com/Genymobile/scrcpy
+	arch = amd64
+	arch = arm64
+	breaks = scrcpy
+	breaks = scrcpy-git
+	breaks = scrcpy-deb
+	breaks = scrcpy-app
+	maintainer = aKqir24 <aKqir24@github.com>
+	source_amd64 = @scrcpy-bin~5.0.1::https://github.com/Genymobile/scrcpy/releases/download/v5.0.1/scrcpy-linux-x86_64-v5.0.1.tar.gz
+	sha256sums_amd64 = 9f969d30cc574816077edecda65719c1c70b0aee1df1ba5fa00779ac07b8fd6e
+	source_arm64 = @scrcpy-bin~5.0.1::https://github.com/Genymobile/scrcpy/releases/download/v5.0.1/scrcpy-linux-aarch64-v5.0.1.tar.gz
+	sha256sums_arm64 = 33611e51977a8289e2e124b220f727895181ef2eb9060e0987a4dc2db9cf0d6b
+
+pkgname = scrcpy-bin
+---
 pkgbase = scrcpy
 	pkgver = 4.1
 	pkgdesc = Display and control your Android device
