@@ -1,0 +1,14 @@
+pkgbase = donutbrowser-deb
+	gives = donut
+	pkgver = 0.38.0
+	pkgdesc = Private anti-detect browser where each profile has its own fingerprint, cookies and proxy
+	arch = amd64
+	arch = arm64
+	maintainer = zhom <contact@donutbrowser.com>
+	repology = project: donutbrowser
+	source_amd64 = https://github.com/donutbrowser/donutbrowser/releases/download/v0.38.0/Donut_0.38.0_amd64.deb
+	sha256sums_amd64 = 909daa907377ebf7c7d690e1c5558e19f9743b80fc1d2d2a83fb2c23297503a5
+	source_arm64 = https://github.com/donutbrowser/donutbrowser/releases/download/v0.38.0/Donut_0.38.0_arm64.deb
+	sha256sums_arm64 = f643964772cf9113688e54925743f9d512621a5fce7abc19c5f3cda8620e2679
+
+pkgname = donutbrowser-deb
