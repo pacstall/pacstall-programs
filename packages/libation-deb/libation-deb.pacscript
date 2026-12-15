@@ -1,5 +1,5 @@
 pkgname="libation-deb"
-pkgver="14.2.5"
+pkgver="14.3.1"
 gives="libation"
 breaks=("${gives}" "${gives}-git" "${gives}-bin" "${gives}-app")
 pkgdesc="Free and open source app to manage your Audible books"
