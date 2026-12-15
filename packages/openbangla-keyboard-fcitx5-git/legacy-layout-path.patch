@@ -1,0 +1,15 @@
+--- a/src/engine/fcitx/openbangla.cpp
++++ b/src/engine/fcitx/openbangla.cpp
+@@ -406,5 +406,12 @@
+   if (const auto *path = config.valueByPath("layout/path")) {
+     layoutPath = *path;
+   }
++  // Migrate built-in phonetic layouts saved by the older IBus settings UI.
++  const auto layoutFilename = std::filesystem::path(layoutPath).filename();
++  if (layoutFilename == "avrophonetic.json") {
++    layoutPath = "avro_phonetic";
++  } else if (layoutFilename == "khipro_classic.json") {
++    layoutPath = "khipro";
++  }
+   const bool showCWPhonetic =
+       booleanValue(config, "settings/CandidateWin\\Phonetic", true);
