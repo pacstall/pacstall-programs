@@ -1,0 +1,13 @@
+pkgname="nidooffice-deb"
+gives="nidooffice"
+pkgver="0.13.4"
+pkgdesc="Local-first AI office suite for Word (DOCX), Excel (XLSX), PowerPoint (PPTX), PDF, Markdown, and HTML"
+url='https://office.nido-holdings.com'
+arch=('amd64' 'arm64')
+license=('custom:Proprietary')
+replaces=("${gives}")
+source_amd64=("https://github.com/stevedat/nidooffice-releases/releases/download/v${pkgver}/nidooffice_${pkgver}_amd64.deb")
+source_arm64=("https://github.com/stevedat/nidooffice-releases/releases/download/v${pkgver}/nidooffice_${pkgver}_arm64.deb")
+sha256sums_amd64=("bcacfca68f149e3be077642551d60e8e8d60b8d3f3d16bfb06d26bed76f7fb82")
+sha256sums_arm64=("19df3bb2054423ced6caa2b6707903a05f53a07b89e36c724ce27acb18308320")
+maintainer=("Dat Tran <support@nido-holdings.com>")
