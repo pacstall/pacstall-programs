@@ -9119,7 +9119,7 @@ pkgname = lix-git
 ---
 pkgbase = llama-swap-bin
 	gives = llama-swap
-	pkgver = 275
+	pkgver = 283
 	pkgdesc = Reliable model swapping for any local OpenAI/Anthropic compatible server
 	url = https://github.com/mostlygeek/llama-swap/
 	arch = amd64
@@ -9131,8 +9131,8 @@ pkgbase = llama-swap-bin
 	license = MIT
 	maintainer = Tobias Heinlein <niontrix@mailbox.org>
 	repology = project: llama-swap
-	source_amd64 = https://github.com/mostlygeek/llama-swap/releases/download/v275/llama-swap_275_linux_amd64.tar.gz
-	source_arm64 = https://github.com/mostlygeek/llama-swap/releases/download/v275/llama-swap_275_linux_arm64.tar.gz
+	source_amd64 = https://github.com/mostlygeek/llama-swap/releases/download/v283/llama-swap_283_linux_amd64.tar.gz
+	source_arm64 = https://github.com/mostlygeek/llama-swap/releases/download/v283/llama-swap_283_linux_arm64.tar.gz
 
 pkgname = llama-swap-bin
 ---
