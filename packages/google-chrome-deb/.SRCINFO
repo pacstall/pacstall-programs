@@ -1,6 +1,6 @@
 pkgbase = google-chrome-deb
 	gives = google-chrome-stable
-	pkgver = 158.0.8127.88
+	pkgver = 159.0.8154.58
 	pkgdesc = The popular and trusted web browser by Google
 	arch = amd64
 	replaces = google-chrome-stable
@@ -9,7 +9,7 @@ pkgbase = google-chrome-deb
 	repology = project: google-chrome
 	repology = visiblename: google-chrome
 	repology = repo: aur
-	source = https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_158.0.8127.88-1_amd64.deb
-	sha256sums = a656b2db00a8cb7f13a1d754f6aad91f84014906452c6dfb7f3ead93035da03b
+	source = https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_159.0.8154.58-1_amd64.deb
+	sha256sums = 5ab9d93f3a84a2b1d9b5f40ef0561a5f67a242c073988054654f97ba2fa98e9a
 
 pkgname = google-chrome-deb
