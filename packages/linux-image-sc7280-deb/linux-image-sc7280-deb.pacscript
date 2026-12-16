@@ -1,10 +1,10 @@
 pkgname="linux-image-sc7280-deb"
-pkgver="7.3.6"
+pkgver="7.3.9"
 basever="7.3"
 buildver="1"
 gives="linux-image-${basever}-sc7280"
 source=("https://repo.mobian.org/pool/main/l/linux-${basever}-sc7280/${gives}_${pkgver}-${buildver}_arm64.deb")
-sha256sums=("2e1cd1b3045941564f6a78bc3d83188c028e1e6b6c2de287886812adac826e86")
+sha256sums=("0da9c0e8ff505318e86e54c858dc9c7b5e566f058bfcf9dc885db312bb6aa188")
 maintainer=("Oren Klopfer <oren@taumoda.com>")
 pkgdesc="Linux kernel image files built for Fairphone 5 (Mobian)"
 arch=('arm64')
