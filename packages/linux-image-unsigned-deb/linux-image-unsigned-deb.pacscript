@@ -1,10 +1,10 @@
 pkgname="linux-image-unsigned-deb"
-gives="linux-image-unsigned-7.4.0-070400rc4-generic"
-pkgver="7.4~rc4"
-buildver="7.4.0-070400rc4.202611230029"
+gives="linux-image-unsigned-7.4.0-070400rc7-generic"
+pkgver="7.4~rc7"
+buildver="7.4.0-070400rc7.202612132234"
 arch=('arm64' 'amd64')
-sha256sums_arm64=("718a31f567057f862abeaa94e47e6f239278e19bd1e3578cb46fd4453299e6b9")
-sha256sums_amd64=("26354ac0758c8b642f7218db02ba5dd9a37c5ee219c4e0a9797071d5e9e6b5a9")
+sha256sums_arm64=("ca36293ca4be42998fcb1243d6a80b82c598bc6b9523feab3d5ed5db3b2d2914")
+sha256sums_amd64=("c5029f712a840284c684f1ab5498e6c7ec5f7942df5e7ab353145e634c87c14a")
 source=("https://kernel.ubuntu.com/~kernel-ppa/mainline/v${pkgver/\~/-}/${CARCH}/${gives}_${buildver}_${CARCH}.deb")
 pkgdesc="Ubuntu Linux mainline kernel (Unsigned image)"
 pacdeps=("linux-headers-generic-deb" "linux-modules-deb")
