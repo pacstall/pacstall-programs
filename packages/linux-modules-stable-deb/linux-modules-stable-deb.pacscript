@@ -1,10 +1,10 @@
 pkgname="linux-modules-stable-deb"
-gives="linux-modules-7.3.6-070306-generic"
-pkgver="7.3.6"
-buildver="7.3.6-070306.202611231154"
+gives="linux-modules-7.3.9-070309-generic"
+pkgver="7.3.9"
+buildver="7.3.9-070309.202612141034"
 arch=('arm64' 'amd64')
-sha256sums_arm64=("4bfe2ca5897c32c968b9e5945664b7218509174c4bc8ac79a555155c25b2eae1")
-sha256sums_amd64=("ad0064c0331c6ed82ab5ad65320ef1309bc9a2cac0fdeee7dc913579986d1d63")
+sha256sums_arm64=("afb409fb9c25c768d1ae62481a03ed72c0404d75acbacd1b9ab932e8768926cd")
+sha256sums_amd64=("c4be1e8f1e16f25963682ccbb2d2d39860ff984e4275a3ef4bdb1dab03d9636c")
 source=("https://kernel.ubuntu.com/~kernel-ppa/mainline/v${pkgver}/${CARCH}/${gives}_${buildver}_${CARCH}.deb")
 pkgdesc="Ubuntu Linux stable kernel (Linux Modules)"
 maintainer=("Oren Klopfer <oren@taumoda.com>")
