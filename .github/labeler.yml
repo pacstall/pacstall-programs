@@ -26,4 +26,4 @@ labels:
 
 # AI
 - label: "AI"
-  authors: ["Claude Opus 5.5"]
+  authors: ["Claude Opus 5.5", "copilot-swe-agent[bot]"]
