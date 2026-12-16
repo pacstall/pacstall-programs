@@ -1,10 +1,10 @@
 pkgname="linux-headers-rockchip-deb"
-pkgver="6.18.65"
+pkgver="6.18.68"
 basever="6.18"
 buildver="1"
 gives="linux-headers-${basever}-rockchip"
 source=("https://repo.mobian.org/pool/main/l/linux-${basever}-rockchip/${gives}_${pkgver}-${buildver}_arm64.deb")
-sha256sums=("802a6372f247c46517b34b480ff1ac278b70958bc2518c9f55242242e729bf8e")
+sha256sums=("66651d861bb6a366e1cf8147cea8fa999c27135ebced6808530278aa76ec7fcd")
 maintainer=("Oren Klopfer <oren@taumoda.com>")
 pkgdesc="Linux kernel header files built for PINE64 Rockchip devices (Mobian)"
 arch=('arm64')
