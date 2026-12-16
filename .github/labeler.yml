@@ -23,3 +23,7 @@ labels:
   title: '[pre-commit.ci]*'
 - label: 'feature'
   title: '^feat\:.*'
+
+# AI
+- label: "AI"
+  authors: ["Claude Opus 5.5"]
