@@ -1,6 +1,6 @@
 pkgbase = linux-headers-deb
-	gives = linux-headers-7.4.0-070400rc4
-	pkgver = 7.4~rc4
+	gives = linux-headers-7.4.0-070400rc7
+	pkgver = 7.4~rc7
 	pkgdesc = Ubuntu Linux mainline kernel (Headers)
 	arch = all
 	maintainer = Oren Klopfer <oren@taumoda.com>
@@ -8,7 +8,7 @@ pkgbase = linux-headers-deb
 	repology = repo: aur
 	repology = srcname: linux-mainline
 	repology = binname: linux-mainline-headers
-	source = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc4/amd64/linux-headers-7.4.0-070400rc4_7.4.0-070400rc4.202611230029_all.deb
-	sha256sums = a6ca29847cf69312d0354f8528d6bbd0b1ca1bdd9bfc644b41b7021724e98175
+	source = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc7/amd64/linux-headers-7.4.0-070400rc7_7.4.0-070400rc7.202612132234_all.deb
+	sha256sums = c13dbf745a9d68d34ffd9f0d90791d812084f13ebb29a80ddd75f683f1d0943f
 
 pkgname = linux-headers-deb
