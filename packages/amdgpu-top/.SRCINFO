@@ -1,0 +1,18 @@
+pkgbase = amdgpu-top
+	gives = amdgpu-top
+	pkgver = 0.11.5
+	pkgdesc = Tool to display AMD GPU utilization and performance counters
+	url = https://github.com/Umio-Yasuno/amdgpu_top
+	arch = amd64
+	arch = arm64
+	depends = libdrm2
+	depends = libdrm-amdgpu1
+	makedepends = libdrm-dev
+	makedepends = pkg-config
+	pacdeps = rust-bin
+	license = MIT
+	maintainer = Niamot <58494481+niam0t@users.noreply.github.com>
+	source = https://github.com/Umio-Yasuno/amdgpu_top/archive/v0.11.5/amdgpu_top-0.11.5.tar.gz
+	sha256sums = e511ed15a6e0f3ea72321dfc97145ffb85999b37b6b304e9795978945f3f04cd
+
+pkgname = amdgpu-top
