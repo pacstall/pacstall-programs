@@ -1,10 +1,10 @@
 pkgname="geekbench6-bin"
 gives="geekbench6"
-pkgver="6.7.1"
+pkgver="6.7.3"
 source=("@${pkgname}~${pkgver}::https://cdn.geekbench.com/Geekbench-${pkgver}-Linux.tar.gz")
 pkgdesc="Geekbench is a cross-platform benchmark that measures your system's performance with the press of a button"
 arch=('amd64')
-sha256sums=("0ddca977deb6d9db4bd866485f9408e72e2869d0dea0737b18d4bfe472858ace")
+sha256sums=("9b50bfa3e99007f3ebb1fa3e58732204b88834f24af528ab69c363052b5f4b52")
 maintainer=("chrisb09 <christian.brinkmann09@gmail.com>")
 
 package() {
