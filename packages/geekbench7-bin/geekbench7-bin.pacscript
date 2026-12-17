@@ -1,11 +1,11 @@
 pkgname="geekbench7-bin"
 gives="geekbench7"
-pkgver="7.0.0"
+pkgver="7.1.2"
 source=("@${pkgname}~${pkgver}::https://cdn.geekbench.com/Geekbench-${pkgver}-Linux.tar.gz")
 pkgdesc="Cross-platform benchmark that measures your system's performance with the press of a button"
 url='https://www.geekbench.com'
 arch=('amd64')
-sha256sums=("961a00ac0ac432ffa6874764e86c59d2e098fff65b5b398bb9381bf7fc46c81b")
+sha256sums=("95bf6b6daaa69114fec0f512220e2465600151bd75af799a6548dcf427247c5f")
 maintainer=("Christian F. Brinkmann <christian.brinkmann09@gmail.com>")
 
 package() {
