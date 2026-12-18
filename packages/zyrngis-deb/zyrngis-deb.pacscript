@@ -1,9 +1,9 @@
 pkgname="zyrngis-deb"
 gives="zyrngis"
-pkgver="1.1.17"
+pkgver="1.1.19"
 source=("https://pois.zyrntopo.com/downloads/${gives}-${pkgver}-linux-amd64.deb")
 pkgdesc="Offline topographic maps, 3D terrain and team tools for the field"
 url='https://zyrntopo.com/workstation'
-sha256sums=("705f48a31a3356781ae2272fe5bd07c3b3b480aed899850a1f630088d73fa85f")
+sha256sums=("8868bb00d134477c829f3e2b12f4b9a0cb1239e8f768d05460f2c8183fb31f28")
 arch=("amd64")
 maintainer=("Grange Dev Group <support@zyrntopo.com>")
