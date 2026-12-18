@@ -19179,6 +19179,23 @@ pkgbase = whatsie
 
 pkgname = whatsie
 ---
+pkgbase = wifit3
+	pkgver = 0.7.1
+	pkgdesc = USB Wi-Fi security auditor with a Textual terminal interface
+	url = https://github.com/derv82/wifit3
+	arch = amd64
+	arch = arm64
+	depends = python3
+	pacdeps = python3-uv
+	breaks = wifit3-beta
+	replaces = wifit3-beta
+	license = GPL-2.0-only
+	maintainer = Niamot <58494481+niam0t@users.noreply.github.com>
+	source = https://github.com/derv82/wifit3/archive/refs/tags/v0.7.1.tar.gz
+	sha256sums = b62ebde767d9047bd5f1490f7efe59645f02a3ac186059fa427c213c4f1203fb
+
+pkgname = wifit3
+---
 pkgbase = windscribe-beta-gui-deb
 	gives = windscribe
 	pkgver = 2.6.14
