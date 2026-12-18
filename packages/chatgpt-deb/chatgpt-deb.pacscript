@@ -2,15 +2,15 @@
 # This Pacstall package extracts the application payload directly, omitting upstream repository installation.
 pkgname="chatgpt-deb"
 gives="chatgpt"
-pkgver="26.1204.51411"
+pkgver="26.1212.42035"
 arch=('amd64' 'arm64')
 pkgdesc="ChatGPT desktop application by OpenAI"
 url='https://developers.openai.com/codex/app'
 license=("custom:Proprietary")
 source_amd64=("https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/${gives}/${gives}_${pkgver}_amd64.deb")
 source_arm64=("https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/${gives}/${gives}_${pkgver}_arm64.deb")
-sha256sums_amd64=("cdff488cc528d4ddcf74356d5a809ddd139e8e8d8b7f4cce3e309a439c553871")
-sha256sums_arm64=("c81cfc61fba6479d9747f2d942c910f9a00771b1eb72f6034b661cfc06c75305")
+sha256sums_amd64=("fd244a5d0ca4da1b451b78ef310871e44960d15e5c05b4ba12a6adfc081c964f")
+sha256sums_arm64=("8bc0ba9be59676b2393be3ab9261e293a1af63976dbaca3a4d00d9a930133ba1")
 replaces=("${gives}" "${pkgname}")
 breaks=("${replaces[@]}")
 repology=("project: chatgpt")
