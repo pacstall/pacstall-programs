@@ -20190,7 +20190,7 @@ pkgname = zap
 ---
 pkgbase = zcode-deb
 	gives = zcode
-	pkgver = 4.2.0
+	pkgver = 4.2.1
 	pkgdesc = Next-gen vibe coding with multiple AI agents — official harness for GLM
 	url = https://zcode.z.ai
 	arch = amd64
@@ -20211,10 +20211,10 @@ pkgbase = zcode-deb
 	breaks = zcode-app
 	replaces = zcode
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
-	source_amd64 = https://cdn-zcode.z.ai/zcode/electron/releases/4.2.0/linux-x64/ZCode-4.2.0-linux-x64.deb
-	sha256sums_amd64 = 789c58b5ab465ee3a088a27c49a0f0e9b1ee5bdf788610a2fb64547066d758da
-	source_arm64 = https://cdn-zcode.z.ai/zcode/electron/releases/4.2.0/linux-arm64/ZCode-4.2.0-linux-arm64.deb
-	sha256sums_arm64 = 7396758096b1b78fcf74b6bff11ebd0e3945390d955cc038ce40034c640ad656
+	source_amd64 = https://cdn-zcode.z.ai/zcode/electron/releases/4.2.1/linux-x64/ZCode-4.2.1-linux-x64.deb
+	sha256sums_amd64 = 0459ab8d321affa6df302b283997637c097a343a17ff8de9bdd8d0081e5fb087
+	source_arm64 = https://cdn-zcode.z.ai/zcode/electron/releases/4.2.1/linux-arm64/ZCode-4.2.1-linux-arm64.deb
+	sha256sums_arm64 = 6038ff0b7a92e846fe5b6b81c9f4f4fd87a2d92de59e184691d9739fd88832a4
 
 pkgname = zcode-deb
 ---
