@@ -837,6 +837,20 @@ pkgbase = audiorelay-deb
 
 pkgname = audiorelay-deb
 ---
+pkgbase = autotouch-bin
+	gives = autotouch
+	pkgver = 0.2.0
+	pkgdesc = Official CLI for the Autotouch AI REST API
+	url = https://www.autotouch.ai
+	arch = amd64
+	license = MIT
+	maintainer = Autotouch AI <engineering@autotouch.ai>
+	repology = project: autotouch
+	source = https://github.com/Autotouch-AI/autotouch-go/releases/download/v0.2.0/autotouch_0.2.0_linux_amd64.tar.gz
+	sha256sums = 91ee9470114d5872cef57b0d0489032112ec910ac7f2226bdcb9f7c93e91a8b4
+
+pkgname = autotouch-bin
+---
 pkgbase = awesome-git
 	gives = awesome
 	pkgver = 4.3
