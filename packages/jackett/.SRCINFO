@@ -1,0 +1,14 @@
+pkgbase = jackett
+	pkgver = 0.25.84
+	pkgdesc = API Support for your favorite torrent trackers
+	arch = amd64
+	depends = libicu-dev
+	depends = libssl-dev
+	makedepends = dotnet-sdk-10.0
+	license = GPL-2.0-only
+	maintainer = Niamot <58494481+niam0t@users.noreply.github.com>
+	repology = project: jackett
+	source = https://github.com/Jackett/Jackett/archive/refs/tags/v0.25.84.tar.gz
+	sha256sums = 5acac24bc7d4775238a16dea275388753ecacb43e0cb3533d319a6fe20c66c0b
+
+pkgname = jackett
