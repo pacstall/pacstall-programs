@@ -144,9 +144,34 @@ jobs:
         shell: sudo -E -u dio bash {0}
         env:
           PRNUM: ${{ github.event.pull_request.number }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          HEAD_LOGIN: ${{ github.event.pull_request.head.user.login }}
           GITHUB_ACTIONS: true
           METADIR: /var/lib/pacstall/metadata
+          PACSTALL_REPO_FILE: /usr/share/pacstall/repo/pacstallrepo
         run: |
+          # Resolve the PR head URL from the pull_request event payload instead
+          # of letting `pacstall -Qa` query api.github.com anonymously in every
+          # matrix job (which hits GitHub's 60 req/h/IP limit and breaks jq on
+          # non-JSON error responses).
+          if [[ -z ${HEAD_REPO} || -z ${HEAD_SHA} ]]; then
+            echo "Error: missing PR head repository or SHA in pull_request event payload" >&2
+            exit 1
+          fi
+
+          repo_url="https://raw.githubusercontent.com/${HEAD_REPO}/${HEAD_SHA}"
+          backup_file="${PACSTALL_REPO_FILE}.pacstall-ci.bak"
+          cleanup_repo() {
+            if [[ -f "${backup_file}" ]]; then
+              sudo mv -f "${backup_file}" "${PACSTALL_REPO_FILE}"
+            fi
+          }
+          trap cleanup_repo EXIT INT
+
+          sudo cp -a "${PACSTALL_REPO_FILE}" "${backup_file}"
+          echo "${repo_url}" | sudo tee "${PACSTALL_REPO_FILE}" > /dev/null
+
           for changed_file in ${{ steps.changes.outputs.pacscripts_files }}; do
             [[ ${changed_file} == *".pacscript" ]] || continue
 
@@ -160,10 +185,8 @@ jobs:
               continue
             fi
 
-            echo "Running 'pacstall -Qa' for ${package_name}..."
-            echo "pacstall -Qa ${package_name}#${PRNUM}@github:${GITHUB_REPOSITORY}"
-
-            pacstall -Qa "${package_name}#${PRNUM}@github:${GITHUB_REPOSITORY}" || exit 1
+            echo "Installing ${package_name} (${HEAD_LOGIN:-unknown}:${PRNUM}) from ${repo_url}..."
+            pacstall -IP "${package_name}" || exit 1
             echo "::endgroup::"
           done
       - name: Output Package Trees
