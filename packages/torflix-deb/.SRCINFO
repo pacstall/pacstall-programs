@@ -1,6 +1,6 @@
 pkgbase = torflix-deb
 	gives = torflix
-	pkgver = 0.36.0
+	pkgver = 0.37.1
 	pkgdesc = Torrent video streaming and downloads with a built-in player
 	url = https://github.com/gary23w/torflix
 	arch = amd64
@@ -8,7 +8,7 @@ pkgbase = torflix-deb
 	license = MIT
 	license = Apache-2.0
 	maintainer = Garrett Stimpson <info@garrettstimpson.ca>
-	source = https://github.com/gary23w/torflix/releases/download/v0.36.0/Torflix-0.36.0-linux-amd64.deb
-	sha256sums = a9322853b9df39d3932d028fb5f76980d5d2dfcf0431e503546468d207ce07c8
+	source = https://github.com/gary23w/torflix/releases/download/v0.37.1/Torflix-0.37.1-linux-amd64.deb
+	sha256sums = a87fa909fbc081d99c60104e98bfa71bdcac412a2652d315514e382570cc6e49
 
 pkgname = torflix-deb
