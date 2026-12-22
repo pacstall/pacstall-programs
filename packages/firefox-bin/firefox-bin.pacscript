@@ -1,6 +1,6 @@
 pkgname="firefox-bin"
 gives="firefox"
-pkgver="158.0"
+pkgver="161.0"
 repology=("project: ${gives}")
 replaces=("${gives}-deb" "${gives}-arm64-deb")
 source_amd64=("firefox-amd64-${pkgver}.tar.xz@${gives}-${pkgver}::https://ftp.mozilla.org/pub/firefox/releases/${pkgver}/linux-x86_64/en-US/firefox-${pkgver}.tar.xz")
@@ -10,8 +10,8 @@ optdepends=("speech-dispatcher: Common interface to speech synthesizers")
 pkgdesc="Free and open-source web browser developed by the Mozilla Foundation"
 maintainer=("Oren Klopfer <oren@taumoda.com>")
 arch=('amd64' 'arm64')
-sha256sums_amd64=("9549b054ec4cf85f50f6a19d8c6fb79580312e71ebc4ec2cb217ec9af09dc12a")
-sha256sums_arm64=("ad647ee920828da7495de7a5f3eb5ddad457b107e4932b3fac49ce700bbbb2b2")
+sha256sums_amd64=("3e9b1e5132d7b53b1ad968c7300281e90e6a0ef57d0656b1516202d686d25733")
+sha256sums_arm64=("b3c2992292efc4a2f7ab6abe2de0ba6e15a482d41813e469c255a2528cacf10a")
 
 package() {
   mkdir -p "${pkgdir}/lib/firefox"

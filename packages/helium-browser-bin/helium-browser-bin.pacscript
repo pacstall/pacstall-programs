@@ -1,13 +1,13 @@
 pkgname="helium-browser-bin"
 gives="helium-browser"
-pkgver="0.15.3.1"
+pkgver="0.22.6.1"
 pkgdesc="Private, fast, and honest web browser based on Chromium"
 maintainer=("tranquil-tr0 <tranquil-tr0@proton.me>")
 arch=('amd64' 'arm64')
 url='https://github.com/imputnet/helium-linux'
 license=('GPL-3.0-only' 'BSD-3-Clause')
 depends=('libgtk-3-0t64' 'libnss3' 'libasound2t64' 'xdg-utils' 'libxss1' 'libcups2' 'libgcrypt20'
-  'fonts-liberation' 'systemd' 'dbus' 'libpulse0' 'pciutils' 'libva2'
+  'fonts-liberation' 'dbus' 'libpulse0' 'pciutils' 'libva2'
   'libffi8' 'desktop-file-utils' 'hicolor-icon-theme' 'ca-certificates')
 optdepends=('pipewire: WebRTC desktop sharing under Wayland'
   'kdialog: support for native dialogs in Plasma'
@@ -23,8 +23,8 @@ sha256sums=(
   '9539b394e4179952698894bd62ef6566b6804ab0ff360dcf3a511cfaf7f78c4d')
 source_amd64=("helium-${pkgver}-x86_64_linux.tar.xz::https://github.com/imputnet/helium-linux/releases/download/${pkgver}/helium-${pkgver}-x86_64_linux.tar.xz")
 source_arm64=("helium-${pkgver}-arm64_linux.tar.xz::https://github.com/imputnet/helium-linux/releases/download/${pkgver}/helium-${pkgver}-arm64_linux.tar.xz")
-sha256sums_amd64=('2046164d9e3c8a8b9f0c27735e01b2fd3670ddd1e1e399aa66e3d6d23dc3a186')
-sha256sums_arm64=('ffb4b5efae7dde3962d2b484c61013c0dc7765c564af0b90959d1d53bb4c3e35')
+sha256sums_amd64=('5a482e3c832389a4023b767d98d6711779aa5695fb3960148864a87205cc33b6')
+sha256sums_arm64=('a0469e8703468537935c6c6cfd167c141347af2b57a7cc5bc6ddc6fbda16ce09')
 _archdir="helium-${pkgver}-$([[ ${CARCH} == "arm64" ]] && echo "arm64" || echo "x86_64")_linux"
 
 prepare() {

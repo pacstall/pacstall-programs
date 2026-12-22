@@ -1,6 +1,6 @@
 pkgbase = fireperf-deb
 	gives = fireperf
-	pkgver = 0.3.0-1.build-332.1
+	pkgver = 0.4.0-1
 	pkgdesc = Network benchmarking tool for firewalls and connection tracking
 	url = https://www.ipfire.org/fireperf
 	arch = amd64
@@ -14,9 +14,9 @@ pkgbase = fireperf-deb
 	license = GPL-3.0-or-later
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
 	repology = project: fireperf
-	source_amd64 = https://repo.ipfire.org/debian/fireperf/master/pool/bookworm/main/amd64/fireperf_0.3.0-1.build-332.1_amd64.deb
-	sha256sums_amd64 = a7bebc771610b3c5cd42d310ae676827c91cc744f358e95eae100e88e647c01d
-	source_arm64 = https://repo.ipfire.org/debian/fireperf/master/pool/bookworm/main/arm64/fireperf_0.3.0-1.build-332.1_arm64.deb
-	sha256sums_arm64 = 7b8dec5c4e6b803dd48c7f43c7e2f9a9153393230fd3872cfef2ef4cd4468102
+	source_amd64 = https://repo.ipfire.org/debian/fireperf/master/pool/bookworm/main/amd64/fireperf_0.4.0-1_amd64.deb
+	sha256sums_amd64 = 208b7e1ef72b674efe0e328ba51f9f817e0dbe9c566bd2d3d0d6e6cb392920b7
+	source_arm64 = https://repo.ipfire.org/debian/fireperf/master/pool/bookworm/main/arm64/fireperf_0.4.0-1_arm64.deb
+	sha256sums_arm64 = 390706354b5122f4aad5907294437a626967fc424832674b87566f550c9bcd01
 
 pkgname = fireperf-deb

@@ -1,5 +1,5 @@
 pkgname="010editor-bin"
-pkgver="17.0"
+pkgver="17.0.2"
 gives="010editor"
 pkgdesc="Text and hex editor with templates"
 arch=('x86_64')
@@ -8,7 +8,7 @@ depends=('libastyle3' 'libpng16-16t64' 'libxkbcommon0' 'libxkbcommon-x11-0')
 source=('010editor.desktop')
 source_x86_64=("https://download.sweetscape.com/010EditorLinux64Installer${pkgver}.tar.gz")
 sha256sums=('e3398b117934840828a96cd33534fc9b9242ec96089c2f283add137975499766')
-sha256sums_x86_64=('e53aca9d53612abb5dbf88e29a4bfc740f9c6b22e916a3cffe68604451443e2b')
+sha256sums_x86_64=('b6dce8f3cb4574a7aacece23b53fe2c9ca7ddf963c02d1c169a01360ae6b8a04')
 maintainer=("Matthias Mailänder <matthias@mailaender.name>")
 repology=("project: 010editor")
 

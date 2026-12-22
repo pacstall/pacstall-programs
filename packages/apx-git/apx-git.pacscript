@@ -2,7 +2,7 @@ pkgname="apx-git"
 gives="apx"
 source=("https://github.com/Vanilla-OS/apx.git")
 arch=("any")
-pkgver="2.4.3"
+pkgver="3.1.2"
 makedepends=("golang-1.22-go | golang-go>=1.22")
 pacdeps=("distrobox")
 breaks=("${gives}")

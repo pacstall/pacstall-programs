@@ -1,10 +1,10 @@
 pkgname="linux-headers-stable-deb"
-gives="linux-headers-7.3.4-070304"
-pkgver="7.3.4"
-buildver="7.3.4-070304.202611102049"
+gives="linux-headers-7.3.9-070309"
+pkgver="7.3.9"
+buildver="7.3.9-070309.202612141034"
 source=("https://kernel.ubuntu.com/~kernel-ppa/mainline/v${pkgver}/amd64/${gives}_${buildver}_all.deb")
 pkgdesc="Ubuntu Linux stable kernel (Headers)"
-sha256sums=("be2e77785e6fad0a620d123497e94a811bc35ada109de20334a8fa782a056e4f")
+sha256sums=("9b008bb9e7869527d209b2aa5c1dcbb187f98c92a67a4d249b601fc7595d5604")
 arch=('all')
 maintainer=("Oren Klopfer <oren@taumoda.com>")
 repology=("project: linux" "repo: distrowatch")

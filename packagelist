@@ -58,6 +58,7 @@ blender-bin
 bluegriffon-deb
 blueprint-compiler
 bluetuith-bin
+bookworm-breakout-deb
 bottles
 bottom-deb
 bpytop-git
@@ -69,6 +70,7 @@ btop-bin
 btrfs-assistant
 btrfs-du-bin
 bun-bin
+bundle-deb
 cachyos-ananicy-rules-git
 canon-pixma-mg3000-complete-deb
 cantata
@@ -118,6 +120,7 @@ dbeaver-ce-deb
 deadbeef-deb
 deskcut-deb
 digikam-app
+digisensus-recorder-app
 dino-git
 directx-headers-git
 direnv-bin
@@ -575,6 +578,7 @@ nerd-fonts-cascadia-code
 nerd-fonts-fira-code
 nerd-fonts-hack
 nerd-fonts-jetbrains-mono
+nidooffice-deb
 niri
 niri-git
 nodejs-deb

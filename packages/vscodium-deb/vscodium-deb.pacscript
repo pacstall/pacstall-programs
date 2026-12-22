@@ -1,12 +1,12 @@
 pkgname="vscodium-deb"
 gives="codium"
 breaks=("${gives}")
-pkgver="1.109.51242"
+pkgver="1.143.17232"
 arch=("arm64" "amd64")
 repology=("project: vscodium")
 maintainer=("Oren Klopfer <oren@taumoda.com>" "James Ed Randson <jimedrand@disroot.org>")
 pkgdesc="Binary releases of VS Code without MS branding/telemetry/licensing"
 source_arm64=("https://github.com/VSCodium/vscodium/releases/download/${pkgver}/${gives}_${pkgver}_arm64.deb")
 source_amd64=("https://github.com/VSCodium/vscodium/releases/download/${pkgver}/${gives}_${pkgver}_amd64.deb")
-sha256sums_arm64=("4558a824329763d5ad8871652016b9f29719449855fa4ea4e673c688856d9939")
-sha256sums_amd64=("1f4e89b0a223da2c28cd19fd95da33fd7af6a466fe12934e812c28b6cd9495ee")
+sha256sums_arm64=("7b0c60ea1592287d44669a63ac09092790f05bbd119e3bccc3f94d7722dcef79")
+sha256sums_amd64=("988330df203f4d2dbfb9ee0052a0356a27af7c0a2a7ff606424c531ae4a7b538")
