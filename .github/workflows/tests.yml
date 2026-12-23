@@ -186,7 +186,7 @@ jobs:
             fi
 
             echo "Installing ${package_name} (${HEAD_LOGIN:-unknown}:${PRNUM}) from ${repo_url}..."
-            pacstall -IP "${package_name}" || exit 1
+            pacstall -PI "${package_name}" || exit 1
             echo "::endgroup::"
           done
       - name: Output Package Trees
