@@ -1,0 +1,10 @@
+pkgname="accessimind-reader-preview-deb"
+gives="accessimind-reader-preview"
+pkgver="1.1.4"
+pkgrel="1"
+pkgdesc="Linux desktop screen reader based on the Linda port of NVDA, with eSpeak NG and TouchWiz navigation"
+url="https://github.com/sarperarikan/AccessiMind-OS"
+arch=("amd64")
+maintainer=("Sarper Arıkan <sarperarikan@users.noreply.github.com>")
+source=("${url}/releases/download/reader-v${pkgver}-touchwiz-preview/${gives}_${pkgver}-${pkgrel}_amd64.deb")
+sha256sums=("33663f3b107c0e2d79a27acac3b4988d6d8e6d994fd57088c0376e97876ea440")
