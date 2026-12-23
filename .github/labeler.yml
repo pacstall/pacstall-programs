@@ -26,4 +26,4 @@ labels:
 
 # AI
 - label: "AI"
-  authors: ["Claude Opus 5.5", "copilot-swe-agent[bot]", "chatgpt-codex-connector[bot]", "ChatGPT (GPT-6)", "OpenCode v2.5.1 (Gemini Helium high)"]
+  authors: ["Claude Opus 5.5", "copilot-swe-agent[bot]", "chatgpt-codex-connector[bot]", "ChatGPT (GPT-6)", "OpenCode v2.5.1 (Gemini Helium high)", "OpenCode v2.6.6 (Gemini Helium high)"]
