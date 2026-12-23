@@ -3483,7 +3483,7 @@ pkgname = enpass-deb
 ---
 pkgbase = epic-games-launcher-deb
 	gives = epic-games-launcher
-	pkgver = 0.134.0
+	pkgver = 0.139.0
 	pkgdesc = Official Epic Games Store launcher (Preview)
 	url = https://launcher.epicgames.com/
 	arch = amd64
@@ -3491,8 +3491,8 @@ pkgbase = epic-games-launcher-deb
 	provides = epic-games-launcher
 	license = custom:proprietary
 	maintainer = pejuton <pejuton@proton.me>
-	source = EpicGamesLauncher-0.134.0-gbf12404-x86_64.deb::https://content-download-egs.distro.on.epicgames.com/Builds/EGLv2/0.134.0%2Bgbf12404/Linux/EpicGamesLauncher-x86_64.deb
-	sha256sums = a136a88c211427a31195cfe50b817998bd5a919959ae650f2f55a1c88d2da856
+	source = EpicGamesLauncher-0.139.0-g4a988bb-x86_64.deb::https://content-download-egs.distro.on.epicgames.com/Builds/EGLv2/0.139.0%2Bg4a988bb/Linux/EpicGamesLauncher-x86_64.deb
+	sha256sums = f69906bb4bbad3301e877dbc159e3f0b07d5d12bc5791573b4d997c7da81c973
 
 pkgname = epic-games-launcher-deb
 ---
