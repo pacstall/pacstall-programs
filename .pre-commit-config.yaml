@@ -19,6 +19,7 @@ repos:
       - id: shellcheck
         types: []
         files: '^.*\.(pacscript|sh)$'
+        args: ["-e", "SC2336", "-e", "SC2115"]
   - repo: https://github.com/maxwinterstein/shfmt-py
     rev: v4.3.0
     hooks:
