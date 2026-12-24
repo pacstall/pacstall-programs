@@ -6995,6 +6995,21 @@ pkgbase = ivpn-ui-deb
 
 pkgname = ivpn-ui-deb
 ---
+pkgbase = jackett
+	pkgver = 0.25.267
+	pkgdesc = API Support for your favorite torrent trackers
+	url = https://github.com/Jackett/Jackett
+	arch = amd64
+	depends = libicu-dev
+	depends = libssl-dev
+	license = GPL-2.0-only
+	maintainer = Niamot <58494481+niam0t@users.noreply.github.com>
+	repology = project: jackett
+	source = https://github.com/Jackett/Jackett/releases/download/v0.25.267/Jackett.Binaries.LinuxAMDx64.tar.gz
+	sha256sums = 9d3c1a368f7daf9e05da19cfd21d0a4bdcc2367c25bb279e21eca9e7ff040c73
+
+pkgname = jackett
+---
 pkgbase = jellyfin-media-player-deb
 	gives = jellyfin-media-player
 	pkgver = 1.11.1
