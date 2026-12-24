@@ -19448,6 +19448,63 @@ pkgbase = wsysmon-bin
 
 pkgname = wsysmon-bin
 ---
+pkgbase = wye
+	pkgver = 1.1.3
+	pkgdesc = Browser picker that sends every link to the right browser or profile
+	url = https://www.soldunov.dev/work/wye
+	arch = amd64
+	arch = arm64
+	depends = default-dbus-session-bus | dbus-session-bus
+	depends = libgtk-4-1>=4.22
+	depends = libadwaita-1-0>=1.9
+	depends = libgtksourceview-5-0>=5.18
+	depends = libgtk4-layer-shell0
+	depends = libkf6windowsystem6
+	depends = libqt6quickcontrols2-6
+	depends = libqt6widgets6
+	depends = libxkbcommon0
+	depends = qml6-module-qtqml
+	depends = qml6-module-qtqml-workerscript
+	depends = qml6-module-qtquick
+	depends = qml6-module-qtquick-controls
+	depends = qml6-module-qtquick-dialogs
+	depends = qml6-module-qtquick-layouts
+	depends = qml6-module-qtquick-templates
+	depends = qml6-module-qtquick-window
+	depends = qml6-module-org-kde-kirigami
+	depends = qml6-module-org-kde-kirigamiaddons-components
+	depends = qml6-module-org-kde-kirigamiaddons-formcard
+	depends = qml6-module-org-kde-layershell
+	depends = qml6-module-org-kde-syntaxhighlighting
+	depends = qml6-module-org-kde-desktop
+	depends = qml6-module-org-kde-kquickcontrols
+	depends = qt6-svg-plugins
+	depends = qt6-wayland
+	depends = adwaita-icon-theme
+	depends = hicolor-icon-theme
+	makedepends = cargo>=1.93
+	makedepends = rustc>=1.93
+	makedepends = lld
+	makedepends = pkg-config
+	makedepends = qt6-base-dev
+	makedepends = qt6-base-dev-tools
+	makedepends = qt6-declarative-dev
+	makedepends = qt6-declarative-dev-tools
+	makedepends = libkf6windowsystem-dev
+	makedepends = libgl-dev
+	makedepends = libxkbcommon-dev
+	makedepends = libgtk-4-dev>=4.22
+	makedepends = libadwaita-1-dev>=1.9
+	makedepends = libgtksourceview-5-dev>=5.18
+	makedepends = libgtk4-layer-shell-dev
+	makedepends = libglib2.0-dev-bin
+	license = MIT
+	maintainer = Philipp Soldunov <69530789+psoldunov@users.noreply.github.com>
+	source = @wye~1.1.3::https://github.com/psoldunov/wye/archive/refs/tags/v1.1.3.tar.gz
+	sha256sums = b7fd0dbde01ec38db0e1715c6394896b763f8f7103da6152802c541eb7fee42a
+
+pkgname = wye
+---
 pkgbase = xapp-symbolic-icons-deb
 	gives = xapp-symbolic-icons
 	pkgver = 1.0.9
