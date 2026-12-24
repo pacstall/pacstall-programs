@@ -1,4 +1,5 @@
 version: 2
+appendOnly: true
 labels:
 # type 1: package-action labels
 - label: "Update Package"
