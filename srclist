@@ -12201,6 +12201,48 @@ pkgbase = open-webui-desktop-deb
 
 pkgname = open-webui-desktop-deb
 ---
+pkgbase = openbangla-keyboard-fcitx5-git
+	pkgver = 3.0.0.r20261211
+	pkgrel = 1
+	pkgdesc = Bengali input method for Fcitx5
+	url = https://github.com/OpenBangla/OpenBangla-Keyboard
+	arch = amd64
+	depends = fcitx5
+	depends = libfcitx5core7
+	depends = libqt5core5t64
+	depends = libqt5gui5t64
+	depends = libqt5network5t64
+	depends = libqt5widgets5t64
+	depends = libqt5svg5
+	depends = libzstd1
+	makedepends = build-essential
+	makedepends = cargo
+	makedepends = cmake>=3.29
+	makedepends = git
+	makedepends = libfcitx5core-dev
+	makedepends = libqt5svg5-dev
+	makedepends = libzstd-dev
+	makedepends = ninja-build
+	makedepends = pkg-config
+	makedepends = patch
+	makedepends = qtbase5-dev
+	makedepends = qtbase5-dev-tools
+	makedepends = rustc
+	conflicts = openbangla-keyboard
+	replaces = openbangla-keyboard
+	incompatible = ubuntu:jammy
+	incompatible = ubuntu:noble
+	incompatible = debian:bullseye
+	incompatible = debian:bookworm
+	license = GPL-3.0-or-later
+	maintainer = Niamot <58494481+niam0t@users.noreply.github.com>
+	source = git+https://github.com/OpenBangla/OpenBangla-Keyboard#branch=develop
+	source = legacy-layout-path.patch
+	sha256sums = SKIP
+	sha256sums = 32c3df3f8c93a88f6f74051b98abefc691b022336ed36be52d5be34b92ae9319
+
+pkgname = openbangla-keyboard-fcitx5-git
+---
 pkgbase = opencode-bin
 	gives = opencode
 	pkgver = 1.19.3
