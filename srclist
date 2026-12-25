@@ -4240,25 +4240,25 @@ pkgname = fireperf-deb
 ---
 pkgbase = firmware-brcm80211-deb
 	gives = firmware-brcm80211
-	pkgver = 20261019
+	pkgver = 20261124
 	pkgdesc = Firmware files for Broadcom chips
 	arch = all
 	maintainer = Oren Klopfer <oren@taumoda.com>
 	repology = project: firmware-brcm80211
-	source = http://ftp.debian.org/debian/pool/non-free-firmware/f/firmware-nonfree/firmware-brcm80211_20261019-1_all.deb
-	sha256sums = e44cf97c5cd44657fe80f4bc625994c362800f54a3934fdafd43908bf1f04408
+	source = http://ftp.debian.org/debian/pool/non-free-firmware/f/firmware-nonfree/firmware-brcm80211_20261124-1_all.deb
+	sha256sums = 54ce42ebd4e408a1ee8307b0fec6c3024b351d93d6608006b7b3d227833a1c56
 
 pkgname = firmware-brcm80211-deb
 ---
 pkgbase = firmware-realtek-deb
 	gives = firmware-realtek
-	pkgver = 20261019
+	pkgver = 20261124
 	pkgdesc = Firmware files for Realtek chips
 	arch = all
 	maintainer = Oren Klopfer <oren@taumoda.com>
 	repology = project: firmware-realtek
-	source = http://ftp.debian.org/debian/pool/non-free-firmware/f/firmware-nonfree/firmware-realtek_20261019-1_all.deb
-	sha256sums = 6361ee6b7038630323514e7eb342bd61342709af9a0b55fbda59415ceccaded4
+	source = http://ftp.debian.org/debian/pool/non-free-firmware/f/firmware-nonfree/firmware-realtek_20261124-1_all.deb
+	sha256sums = f62b371b21d7d4dabc0cedc966e340f6b3a26e7009d9997bf75f438793732aca
 
 pkgname = firmware-realtek-deb
 ---

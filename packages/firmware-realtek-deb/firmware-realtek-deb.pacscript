@@ -1,9 +1,9 @@
 pkgname="firmware-realtek-deb"
 gives="${pkgname%-deb}"
-pkgver="20261019"
+pkgver="20261124"
 arch=("all")
 repology=("project: ${gives}")
 source=("http://ftp.debian.org/debian/pool/non-free-firmware/f/firmware-nonfree/${gives}_${pkgver}-1_all.deb")
 pkgdesc="Firmware files for Realtek chips"
 maintainer=("Oren Klopfer <oren@taumoda.com>")
-sha256sums=("6361ee6b7038630323514e7eb342bd61342709af9a0b55fbda59415ceccaded4")
+sha256sums=("f62b371b21d7d4dabc0cedc966e340f6b3a26e7009d9997bf75f438793732aca")
