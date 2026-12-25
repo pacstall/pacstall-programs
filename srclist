@@ -4217,7 +4217,7 @@ pkgname = firefox-nightly-deb
 ---
 pkgbase = fireperf-deb
 	gives = fireperf
-	pkgver = 0.4.0-1
+	pkgver = 0.4.0-1.build-341.1
 	pkgdesc = Network benchmarking tool for firewalls and connection tracking
 	url = https://www.ipfire.org/fireperf
 	arch = amd64
@@ -4231,10 +4231,10 @@ pkgbase = fireperf-deb
 	license = GPL-3.0-or-later
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
 	repology = project: fireperf
-	source_amd64 = https://repo.ipfire.org/debian/fireperf/master/pool/bookworm/main/amd64/fireperf_0.4.0-1_amd64.deb
-	sha256sums_amd64 = 208b7e1ef72b674efe0e328ba51f9f817e0dbe9c566bd2d3d0d6e6cb392920b7
-	source_arm64 = https://repo.ipfire.org/debian/fireperf/master/pool/bookworm/main/arm64/fireperf_0.4.0-1_arm64.deb
-	sha256sums_arm64 = 390706354b5122f4aad5907294437a626967fc424832674b87566f550c9bcd01
+	source_amd64 = https://repo.ipfire.org/debian/fireperf/master/pool/bookworm/main/amd64/fireperf_0.4.0-1.build-341.1_amd64.deb
+	sha256sums_amd64 = c47f3f030e8d3f4591dbeee68d78048a40c43600f8a7c2a80241484746bedc51
+	source_arm64 = https://repo.ipfire.org/debian/fireperf/master/pool/bookworm/main/arm64/fireperf_0.4.0-1.build-341.1_arm64.deb
+	sha256sums_arm64 = fbc764ecf1a8f70eaf238ba71ed26a4ea3cedcbabab176c9bd385b6986b6b9c0
 
 pkgname = fireperf-deb
 ---
