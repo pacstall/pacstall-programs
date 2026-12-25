@@ -1,6 +1,6 @@
 pkgbase = chatgpt-deb
 	gives = chatgpt
-	pkgver = 26.1215.41732
+	pkgver = 26.1218.51550
 	pkgdesc = ChatGPT desktop application by OpenAI
 	url = https://developers.openai.com/codex/app
 	arch = amd64
@@ -12,9 +12,9 @@ pkgbase = chatgpt-deb
 	license = custom:Proprietary
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
 	repology = project: chatgpt
-	source_amd64 = https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1215.41732_amd64.deb
-	sha256sums_amd64 = 35f490c7ccc48228f34078d1f226149cd768b306c2015d8e0538b11101041ba1
-	source_arm64 = https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1215.41732_arm64.deb
-	sha256sums_arm64 = aba6d3a47e8504842e1a7ffa415648bc511c50ae81ec0b784f1fbec8d42a1c93
+	source_amd64 = https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1218.51550_amd64.deb
+	sha256sums_amd64 = cb236399f84e7c71f5507bf3c5f1bebed5e1d23e69c941ffd336899a00444201
+	source_arm64 = https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1218.51550_arm64.deb
+	sha256sums_arm64 = b5eeb77a556ae83bc573e1a1c756df1e4a126e8d1e34ab9777688a5e2eebec26
 
 pkgname = chatgpt-deb
