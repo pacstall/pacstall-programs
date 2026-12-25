@@ -1,9 +1,9 @@
 pkgname="firmware-brcm80211-deb"
 gives="${pkgname%-deb}"
-pkgver="20261019"
+pkgver="20261124"
 arch=("all")
 repology=("project: ${gives}")
 source=("http://ftp.debian.org/debian/pool/non-free-firmware/f/firmware-nonfree/${gives}_${pkgver}-1_all.deb")
 pkgdesc="Firmware files for Broadcom chips"
 maintainer=("Oren Klopfer <oren@taumoda.com>")
-sha256sums=("e44cf97c5cd44657fe80f4bc625994c362800f54a3934fdafd43908bf1f04408")
+sha256sums=("54ce42ebd4e408a1ee8307b0fec6c3024b351d93d6608006b7b3d227833a1c56")
