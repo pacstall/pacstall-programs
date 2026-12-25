@@ -1,12 +1,12 @@
 pkgname="brave-browser-beta-deb"
 gives="brave-browser-beta"
 arch=("amd64" "arm64")
-pkgver="1.100.44"
+pkgver="1.103.53"
 breaks=("${gives}-bin" "${gives}-git" "${gives}-app")
 source_amd64=("https://github.com/brave/brave-browser/releases/download/v${pkgver}/${gives}_${pkgver}_amd64.deb")
 source_arm64=("https://github.com/brave/brave-browser/releases/download/v${pkgver}/${gives}_${pkgver}_arm64.deb")
-sha256sums_amd64=("f96489e03ba1b60f8d69e908cbd06a8103d92c3f68ecf0a7ef7663efd90a38c8")
-sha256sums_arm64=("e326b8ac474d36ff65debcbbe245c906982744801f79c3ec6710941db3080670")
+sha256sums_amd64=("4011d6f730b054f584d304189c9a8cf612699ec8ea7ddb8d3f1ceeb95db459aa")
+sha256sums_arm64=("59edac39706f2a4138f5604d4e8eaaaa4fd971448a2cf002fe78fe09e1b0ac00")
 url='https://brave.com/'
 pkgdesc="Testing version of world's most unique, privacy friendly web browser"
 pacdeps=("brave-keyring-deb")
