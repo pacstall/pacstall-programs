@@ -1,5 +1,5 @@
 pkgname="brave-browser-nightly-deb"
-pkgver="1.101.27"
+pkgver="1.104.26"
 gives="brave-browser-nightly"
 breaks=("${gives}-bin" "${gives}-app" "${gives}-git")
 replaces=("${gives}")
@@ -7,8 +7,8 @@ pacdeps=("brave-keyring-deb")
 arch=('amd64' 'arm64')
 source_amd64=("https://github.com/brave/brave-browser/releases/download/v${pkgver}/${gives}_${pkgver}_amd64.deb")
 source_arm64=("https://github.com/brave/brave-browser/releases/download/v${pkgver}/${gives}_${pkgver}_arm64.deb")
-sha256sums_amd64=("7cb38c82a9b9934fa9f51b0a02401c68c50570efbd00c37a842da13caa6b350e")
-sha256sums_arm64=("5190573255ffc466c6f163b126049099a43d693fc67e7cdeafab3239a73c8261")
+sha256sums_amd64=("eaa26efa724efe16dd840933694708c9933697a0fda634854ae56ae1e8acaca4")
+sha256sums_arm64=("c02834862296fb0ea57782cd82cb11bb83e60049830f0a12be37ade79fb72ea6")
 url='https://brave.com/'
 pkgdesc="Brave browser is a fast, private and secure web browser for PC, Mac and mobile - Nightly channel"
 repology=("project: brave" "visiblename: brave-nightly-bin")
