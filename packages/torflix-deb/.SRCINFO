@@ -1,0 +1,14 @@
+pkgbase = torflix-deb
+	gives = torflix
+	pkgver = 0.37.1
+	pkgdesc = Torrent video streaming and downloads with a built-in player
+	url = https://github.com/gary23w/torflix
+	arch = amd64
+	optdepends = ffmpeg: audio transcoding for codecs unsupported by the built-in player
+	license = MIT
+	license = Apache-2.0
+	maintainer = Garrett Stimpson <info@garrettstimpson.ca>
+	source = https://github.com/gary23w/torflix/releases/download/v0.37.1/Torflix-0.37.1-linux-amd64.deb
+	sha256sums = a87fa909fbc081d99c60104e98bfa71bdcac412a2652d315514e382570cc6e49
+
+pkgname = torflix-deb
