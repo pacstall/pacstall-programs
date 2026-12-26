@@ -151,10 +151,7 @@ jobs:
           METADIR: /var/lib/pacstall/metadata
           PACSTALL_REPO_FILE: /usr/share/pacstall/repo/pacstallrepo
         run: |
-          # Resolve the PR head URL from the pull_request event payload instead
-          # of letting `pacstall -Qa` query api.github.com anonymously in every
-          # matrix job (which hits GitHub's 60 req/h/IP limit and breaks jq on
-          # non-JSON error responses).
+          # replicate `pacstall -Qa` function directly
           if [[ -z ${HEAD_REPO} || -z ${HEAD_SHA} ]]; then
             echo "Error: missing PR head repository or SHA in pull_request event payload" >&2
             exit 1
@@ -169,7 +166,7 @@ jobs:
           }
           trap cleanup_repo EXIT INT
 
-          sudo cp -a "${PACSTALL_REPO_FILE}" "${backup_file}"
+          sudo cp "${PACSTALL_REPO_FILE}" "${backup_file}"
           echo "${repo_url}" | sudo tee "${PACSTALL_REPO_FILE}" > /dev/null
 
           for changed_file in ${{ steps.changes.outputs.pacscripts_files }}; do
@@ -185,7 +182,7 @@ jobs:
               continue
             fi
 
-            echo "Installing ${package_name} (${HEAD_LOGIN:-unknown}:${PRNUM}) from ${repo_url}..."
+            echo "Installing ${package_name} (${HEAD_LOGIN:-unknown}:${PRNUM}) from ${repo_url}"
             pacstall -PI "${package_name}" || exit 1
             echo "::endgroup::"
           done
