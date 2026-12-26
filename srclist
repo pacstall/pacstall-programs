@@ -6995,6 +6995,21 @@ pkgbase = ivpn-ui-deb
 
 pkgname = ivpn-ui-deb
 ---
+pkgbase = jellybridge-deb
+	gives = jellybridge
+	pkgver = 0.1.0
+	pkgrel = 2
+	pkgdesc = Native Jellyfin desktop client with embedded mpv playback
+	url = https://jellybridge.oddbench.co
+	arch = amd64
+	license = GPL-3.0-or-later
+	maintainer = Oddbench <support@oddbench.co>
+	repology = project: jellybridge
+	source = https://raw.githubusercontent.com/oddbench-co/jellybridge/linux-packages/apt/jellybridge_0.1.0-2_amd64.deb
+	sha256sums = d503d229b368f4d3d757b307e1d853315fef4351cc975bdef614ced76af5e2da
+
+pkgname = jellybridge-deb
+---
 pkgbase = jellyfin-media-player-deb
 	gives = jellyfin-media-player
 	pkgver = 1.11.1

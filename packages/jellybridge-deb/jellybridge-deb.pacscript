@@ -1,0 +1,12 @@
+pkgname="jellybridge-deb"
+gives="jellybridge"
+pkgver="0.1.0"
+pkgrel="2"
+arch=("amd64")
+pkgdesc="Native Jellyfin desktop client with embedded mpv playback"
+url="https://jellybridge.oddbench.co"
+license=("GPL-3.0-or-later")
+source=("https://raw.githubusercontent.com/oddbench-co/jellybridge/linux-packages/apt/${gives}_${pkgver}-${pkgrel}_amd64.deb")
+sha256sums=("d503d229b368f4d3d757b307e1d853315fef4351cc975bdef614ced76af5e2da")
+maintainer=("Oddbench <support@oddbench.co>")
+repology=("project: ${gives}")
