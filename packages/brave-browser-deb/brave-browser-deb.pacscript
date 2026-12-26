@@ -1,14 +1,14 @@
 pkgname="brave-browser-deb"
 gives="brave-browser"
-pkgver="1.99.54"
+pkgver="1.101.68"
 breaks=("${gives}-bin" "${gives}-git" "${gives}-app")
 url='https://brave.com/'
 pkgdesc="Release version of world's most unique, privacy friendly web browser"
 arch=("amd64" "arm64")
 source_amd64=("https://github.com/brave/brave-browser/releases/download/v${pkgver}/brave-browser_${pkgver}_amd64.deb")
 source_arm64=("https://github.com/brave/brave-browser/releases/download/v${pkgver}/brave-browser_${pkgver}_arm64.deb")
-sha256sums_amd64=("b84b2412f14454df35b97e322d347b876bd0b219df72fd616b6d05fb8501f36a")
-sha256sums_arm64=("9c0cbe6653b7cc91b02b4382d494e61470df636a35ae913076aa3d6eab1e3c17")
+sha256sums_amd64=("b42cd44a50005c4bae9779ce6376051336722da3de0672fb5260d9c472a0cb25")
+sha256sums_arm64=("6ee8ecf95bfbe9f7a781275bb17a7a5c781d9f07268bac320a1aa6f6a640d851")
 pacdeps=("brave-keyring-deb")
 repology=("project: brave")
 maintainer=("Elsie19 <elsie19@pm.me>" "bibelin <balian1belin@yandex.ru>")

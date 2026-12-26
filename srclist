@@ -1472,7 +1472,7 @@ pkgname = bpytop-git
 ---
 pkgbase = brave-browser-beta-deb
 	gives = brave-browser-beta
-	pkgver = 1.100.44
+	pkgver = 1.103.53
 	pkgdesc = Testing version of world's most unique, privacy friendly web browser
 	url = https://brave.com/
 	arch = amd64
@@ -1484,16 +1484,16 @@ pkgbase = brave-browser-beta-deb
 	maintainer = Elsie19 <elsie19@pm.me>
 	repology = project: brave
 	repology = visiblename: brave-beta-bin
-	source_amd64 = https://github.com/brave/brave-browser/releases/download/v1.100.44/brave-browser-beta_1.100.44_amd64.deb
-	sha256sums_amd64 = f96489e03ba1b60f8d69e908cbd06a8103d92c3f68ecf0a7ef7663efd90a38c8
-	source_arm64 = https://github.com/brave/brave-browser/releases/download/v1.100.44/brave-browser-beta_1.100.44_arm64.deb
-	sha256sums_arm64 = e326b8ac474d36ff65debcbbe245c906982744801f79c3ec6710941db3080670
+	source_amd64 = https://github.com/brave/brave-browser/releases/download/v1.103.53/brave-browser-beta_1.103.53_amd64.deb
+	sha256sums_amd64 = 4011d6f730b054f584d304189c9a8cf612699ec8ea7ddb8d3f1ceeb95db459aa
+	source_arm64 = https://github.com/brave/brave-browser/releases/download/v1.103.53/brave-browser-beta_1.103.53_arm64.deb
+	sha256sums_arm64 = 59edac39706f2a4138f5604d4e8eaaaa4fd971448a2cf002fe78fe09e1b0ac00
 
 pkgname = brave-browser-beta-deb
 ---
 pkgbase = brave-browser-deb
 	gives = brave-browser
-	pkgver = 1.99.54
+	pkgver = 1.101.68
 	pkgdesc = Release version of world's most unique, privacy friendly web browser
 	url = https://brave.com/
 	arch = amd64
@@ -1505,16 +1505,16 @@ pkgbase = brave-browser-deb
 	maintainer = Elsie19 <elsie19@pm.me>
 	maintainer = bibelin <balian1belin@yandex.ru>
 	repology = project: brave
-	source_amd64 = https://github.com/brave/brave-browser/releases/download/v1.99.54/brave-browser_1.99.54_amd64.deb
-	sha256sums_amd64 = b84b2412f14454df35b97e322d347b876bd0b219df72fd616b6d05fb8501f36a
-	source_arm64 = https://github.com/brave/brave-browser/releases/download/v1.99.54/brave-browser_1.99.54_arm64.deb
-	sha256sums_arm64 = 9c0cbe6653b7cc91b02b4382d494e61470df636a35ae913076aa3d6eab1e3c17
+	source_amd64 = https://github.com/brave/brave-browser/releases/download/v1.101.68/brave-browser_1.101.68_amd64.deb
+	sha256sums_amd64 = b42cd44a50005c4bae9779ce6376051336722da3de0672fb5260d9c472a0cb25
+	source_arm64 = https://github.com/brave/brave-browser/releases/download/v1.101.68/brave-browser_1.101.68_arm64.deb
+	sha256sums_arm64 = 6ee8ecf95bfbe9f7a781275bb17a7a5c781d9f07268bac320a1aa6f6a640d851
 
 pkgname = brave-browser-deb
 ---
 pkgbase = brave-browser-nightly-deb
 	gives = brave-browser-nightly
-	pkgver = 1.101.27
+	pkgver = 1.104.26
 	pkgdesc = Brave browser is a fast, private and secure web browser for PC, Mac and mobile - Nightly channel
 	url = https://brave.com/
 	arch = amd64
@@ -1527,10 +1527,10 @@ pkgbase = brave-browser-nightly-deb
 	maintainer = Elsie19 <elsie19@pm.me>
 	repology = project: brave
 	repology = visiblename: brave-nightly-bin
-	source_amd64 = https://github.com/brave/brave-browser/releases/download/v1.101.27/brave-browser-nightly_1.101.27_amd64.deb
-	sha256sums_amd64 = 7cb38c82a9b9934fa9f51b0a02401c68c50570efbd00c37a842da13caa6b350e
-	source_arm64 = https://github.com/brave/brave-browser/releases/download/v1.101.27/brave-browser-nightly_1.101.27_arm64.deb
-	sha256sums_arm64 = 5190573255ffc466c6f163b126049099a43d693fc67e7cdeafab3239a73c8261
+	source_amd64 = https://github.com/brave/brave-browser/releases/download/v1.104.26/brave-browser-nightly_1.104.26_amd64.deb
+	sha256sums_amd64 = eaa26efa724efe16dd840933694708c9933697a0fda634854ae56ae1e8acaca4
+	source_arm64 = https://github.com/brave/brave-browser/releases/download/v1.104.26/brave-browser-nightly_1.104.26_arm64.deb
+	sha256sums_arm64 = c02834862296fb0ea57782cd82cb11bb83e60049830f0a12be37ade79fb72ea6
 
 pkgname = brave-browser-nightly-deb
 ---
@@ -1860,7 +1860,7 @@ pkgname = celeste-bin
 ---
 pkgbase = chatgpt-deb
 	gives = chatgpt
-	pkgver = 26.1215.41732
+	pkgver = 26.1218.51550
 	pkgdesc = ChatGPT desktop application by OpenAI
 	url = https://developers.openai.com/codex/app
 	arch = amd64
@@ -1872,10 +1872,10 @@ pkgbase = chatgpt-deb
 	license = custom:Proprietary
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
 	repology = project: chatgpt
-	source_amd64 = https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1215.41732_amd64.deb
-	sha256sums_amd64 = 35f490c7ccc48228f34078d1f226149cd768b306c2015d8e0538b11101041ba1
-	source_arm64 = https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1215.41732_arm64.deb
-	sha256sums_arm64 = aba6d3a47e8504842e1a7ffa415648bc511c50ae81ec0b784f1fbec8d42a1c93
+	source_amd64 = https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1218.51550_amd64.deb
+	sha256sums_amd64 = cb236399f84e7c71f5507bf3c5f1bebed5e1d23e69c941ffd336899a00444201
+	source_arm64 = https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1218.51550_arm64.deb
+	sha256sums_arm64 = b5eeb77a556ae83bc573e1a1c756df1e4a126e8d1e34ab9777688a5e2eebec26
 
 pkgname = chatgpt-deb
 ---
@@ -2770,7 +2770,7 @@ pkgname = discord-canary
 ---
 pkgbase = discord-deb
 	gives = discord
-	pkgver = 1.0.176
+	pkgver = 1.0.177
 	pkgdesc = Chat for Communities and Friends. Discord is the easiest way to communicate over voice, video, and text. Chat, hang out, and stay close with your friends and communities
 	url = https://discord.com/
 	arch = amd64
@@ -2780,8 +2780,8 @@ pkgbase = discord-deb
 	maintainer = ObsidianPresidium <emil@aarestrup.nu>
 	maintainer = Medaey <medaey@hotmail.com>
 	repology = project: discord
-	source = https://stable.dl2.discordapp.net/apps/linux/1.0.176/discord-1.0.176.deb
-	sha256sums = 732a5141ef8f2f05aeff5e9809c4ddfd6b4ca9b137bcb92369ac86247e6fce42
+	source = https://stable.dl2.discordapp.net/apps/linux/1.0.177/discord-1.0.177.deb
+	sha256sums = fa63dab2d34a6c45060930816adb97d32d224f6d02c0e3900231fa6352b60e71
 
 pkgname = discord-deb
 ---
@@ -4217,7 +4217,7 @@ pkgname = firefox-nightly-deb
 ---
 pkgbase = fireperf-deb
 	gives = fireperf
-	pkgver = 0.4.0-1
+	pkgver = 0.4.0-1.build-341.1
 	pkgdesc = Network benchmarking tool for firewalls and connection tracking
 	url = https://www.ipfire.org/fireperf
 	arch = amd64
@@ -4231,34 +4231,34 @@ pkgbase = fireperf-deb
 	license = GPL-3.0-or-later
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
 	repology = project: fireperf
-	source_amd64 = https://repo.ipfire.org/debian/fireperf/master/pool/bookworm/main/amd64/fireperf_0.4.0-1_amd64.deb
-	sha256sums_amd64 = 208b7e1ef72b674efe0e328ba51f9f817e0dbe9c566bd2d3d0d6e6cb392920b7
-	source_arm64 = https://repo.ipfire.org/debian/fireperf/master/pool/bookworm/main/arm64/fireperf_0.4.0-1_arm64.deb
-	sha256sums_arm64 = 390706354b5122f4aad5907294437a626967fc424832674b87566f550c9bcd01
+	source_amd64 = https://repo.ipfire.org/debian/fireperf/master/pool/bookworm/main/amd64/fireperf_0.4.0-1.build-341.1_amd64.deb
+	sha256sums_amd64 = c47f3f030e8d3f4591dbeee68d78048a40c43600f8a7c2a80241484746bedc51
+	source_arm64 = https://repo.ipfire.org/debian/fireperf/master/pool/bookworm/main/arm64/fireperf_0.4.0-1.build-341.1_arm64.deb
+	sha256sums_arm64 = fbc764ecf1a8f70eaf238ba71ed26a4ea3cedcbabab176c9bd385b6986b6b9c0
 
 pkgname = fireperf-deb
 ---
 pkgbase = firmware-brcm80211-deb
 	gives = firmware-brcm80211
-	pkgver = 20261019
+	pkgver = 20261124
 	pkgdesc = Firmware files for Broadcom chips
 	arch = all
 	maintainer = Oren Klopfer <oren@taumoda.com>
 	repology = project: firmware-brcm80211
-	source = http://ftp.debian.org/debian/pool/non-free-firmware/f/firmware-nonfree/firmware-brcm80211_20261019-1_all.deb
-	sha256sums = e44cf97c5cd44657fe80f4bc625994c362800f54a3934fdafd43908bf1f04408
+	source = http://ftp.debian.org/debian/pool/non-free-firmware/f/firmware-nonfree/firmware-brcm80211_20261124-1_all.deb
+	sha256sums = 54ce42ebd4e408a1ee8307b0fec6c3024b351d93d6608006b7b3d227833a1c56
 
 pkgname = firmware-brcm80211-deb
 ---
 pkgbase = firmware-realtek-deb
 	gives = firmware-realtek
-	pkgver = 20261019
+	pkgver = 20261124
 	pkgdesc = Firmware files for Realtek chips
 	arch = all
 	maintainer = Oren Klopfer <oren@taumoda.com>
 	repology = project: firmware-realtek
-	source = http://ftp.debian.org/debian/pool/non-free-firmware/f/firmware-nonfree/firmware-realtek_20261019-1_all.deb
-	sha256sums = 6361ee6b7038630323514e7eb342bd61342709af9a0b55fbda59415ceccaded4
+	source = http://ftp.debian.org/debian/pool/non-free-firmware/f/firmware-nonfree/firmware-realtek_20261124-1_all.deb
+	sha256sums = f62b371b21d7d4dabc0cedc966e340f6b3a26e7009d9997bf75f438793732aca
 
 pkgname = firmware-realtek-deb
 ---
@@ -7759,16 +7759,16 @@ pkgname = lact
 ---
 pkgbase = ladybird-deb
 	gives = ladybird
-	pkgver = 2026.51.1-1~ubuntu24.04
+	pkgver = 2026.52.0-1~ubuntu24.04
 	pkgdesc = Independent web browser
 	url = https://ladybird.org
 	arch = amd64
 	arch = arm64
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
-	source_amd64 = https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.51.1-1~ubuntu24.04_amd64.deb
-	sha256sums_amd64 = ff6462d76085f65d075f2ceabffb17699423b60a30e1a78053370f5ee87eabb5
-	source_arm64 = https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.51.1-1~ubuntu24.04_arm64.deb
-	sha256sums_arm64 = 9856d63b2818c203ea79db3c5e0391a93d7716817d6f12821e48d2f180f00f61
+	source_amd64 = https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.52.0-1~ubuntu24.04_amd64.deb
+	sha256sums_amd64 = e1c109e171b4823e6c3787ed115e298590d44a332598a8ac2ab6bfda1a68c242
+	source_arm64 = https://apt.ladybird.org/pool/main/l/ladybird/ladybird_2026.52.0-1~ubuntu24.04_arm64.deb
+	sha256sums_arm64 = 0a2133b4fe84bca557b63e610fe57da60ed7a906261bb8a88b055843ae8c362a
 
 pkgname = ladybird-deb
 ---
@@ -8671,8 +8671,8 @@ pkgbase = linked-deb
 pkgname = linked-deb
 ---
 pkgbase = linux-headers-deb
-	gives = linux-headers-7.4.0-070400rc7
-	pkgver = 7.4~rc7
+	gives = linux-headers-7.4.0-070400
+	pkgver = 7.4
 	pkgdesc = Ubuntu Linux mainline kernel (Headers)
 	arch = all
 	maintainer = Oren Klopfer <oren@taumoda.com>
@@ -8680,14 +8680,14 @@ pkgbase = linux-headers-deb
 	repology = repo: aur
 	repology = srcname: linux-mainline
 	repology = binname: linux-mainline-headers
-	source = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc7/amd64/linux-headers-7.4.0-070400rc7_7.4.0-070400rc7.202612132234_all.deb
-	sha256sums = c13dbf745a9d68d34ffd9f0d90791d812084f13ebb29a80ddd75f683f1d0943f
+	source = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4/amd64/linux-headers-7.4.0-070400_7.4.0-070400.202612202132_all.deb
+	sha256sums = e0051aed19db8e3ab55aae2d87a42127ecf7769f419ca1bf0c30198b6fc0f131
 
 pkgname = linux-headers-deb
 ---
 pkgbase = linux-headers-generic-deb
-	gives = linux-headers-7.4.0-070400rc7-generic
-	pkgver = 7.4~rc7
+	gives = linux-headers-7.4.0-070400-generic
+	pkgver = 7.4
 	pkgdesc = Ubuntu Linux mainline kernel (Generic headers)
 	arch = arm64
 	arch = amd64
@@ -8697,10 +8697,10 @@ pkgbase = linux-headers-generic-deb
 	repology = repo: aur
 	repology = srcname: linux-mainline
 	repology = binname: linux-mainline-headers
-	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc7/arm64/linux-headers-7.4.0-070400rc7-generic_7.4.0-070400rc7.202612132234_arm64.deb
-	sha256sums_arm64 = 902f478181d88a0589d1dfed5b78e0e504d29cd72d57c6b663e66cf85094c961
-	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc7/amd64/linux-headers-7.4.0-070400rc7-generic_7.4.0-070400rc7.202612132234_amd64.deb
-	sha256sums_amd64 = 700f6de32960478883d9a54cbfec5176c9994b687b6466d58672957cc0631055
+	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4/arm64/linux-headers-7.4.0-070400-generic_7.4.0-070400.202612202132_arm64.deb
+	sha256sums_arm64 = 22b575159c8a0e339d97e420342236b83bd027c3ae07fe1fb6ca28b9e8ae61fd
+	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4/amd64/linux-headers-7.4.0-070400-generic_7.4.0-070400.202612202132_amd64.deb
+	sha256sums_amd64 = c7f4054b2ff0701b95f5d4a458ab9eade4de7c379dfd0362c5e785c80c55b727
 
 pkgname = linux-headers-generic-deb
 ---
@@ -8723,8 +8723,8 @@ pkgbase = linux-headers-generic-lts-6.6-deb
 pkgname = linux-headers-generic-lts-6.6-deb
 ---
 pkgbase = linux-headers-generic-stable-deb
-	gives = linux-headers-7.3.9-070309-generic
-	pkgver = 7.3.9
+	gives = linux-headers-7.4.0-070400-generic
+	pkgver = 7.4
 	pkgdesc = Ubuntu Linux stable kernel (Generic headers)
 	arch = arm64
 	arch = amd64
@@ -8732,10 +8732,10 @@ pkgbase = linux-headers-generic-stable-deb
 	maintainer = Oren Klopfer <oren@taumoda.com>
 	repology = project: linux
 	repology = repo: distrowatch
-	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.9/arm64/linux-headers-7.3.9-070309-generic_7.3.9-070309.202612141034_arm64.deb
-	sha256sums_arm64 = 750fe4ff7747ed2eecef1408ba7bc5b6dae1ccc232899ada3cfc572b6f3b8489
-	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.9/amd64/linux-headers-7.3.9-070309-generic_7.3.9-070309.202612141034_amd64.deb
-	sha256sums_amd64 = 0c74cdb3a36f5baa4585c1f1ae2ad899b41db24931544acdc0343c7d6ca3837a
+	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4/arm64/linux-headers-7.4.0-070400-generic_7.4.0-070400.202612202132_arm64.deb
+	sha256sums_arm64 = 22b575159c8a0e339d97e420342236b83bd027c3ae07fe1fb6ca28b9e8ae61fd
+	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4/amd64/linux-headers-7.4.0-070400-generic_7.4.0-070400.202612202132_amd64.deb
+	sha256sums_amd64 = c7f4054b2ff0701b95f5d4a458ab9eade4de7c379dfd0362c5e785c80c55b727
 
 pkgname = linux-headers-generic-stable-deb
 ---
@@ -8771,7 +8771,7 @@ pkgname = linux-headers-okpine-deb
 ---
 pkgbase = linux-headers-rockchip-deb
 	gives = linux-headers-6.18-rockchip
-	pkgver = 6.18.68
+	pkgver = 6.18.71
 	pkgdesc = Linux kernel header files built for PINE64 Rockchip devices (Mobian)
 	arch = arm64
 	maintainer = Oren Klopfer <oren@taumoda.com>
@@ -8779,14 +8779,14 @@ pkgbase = linux-headers-rockchip-deb
 	repology = repo: aur
 	repology = srcname: linux-mainline
 	repology = binname: linux-mainline-headers
-	source = https://repo.mobian.org/pool/main/l/linux-6.18-rockchip/linux-headers-6.18-rockchip_6.18.68-1_arm64.deb
-	sha256sums = 66651d861bb6a366e1cf8147cea8fa999c27135ebced6808530278aa76ec7fcd
+	source = https://repo.mobian.org/pool/main/l/linux-6.18-rockchip/linux-headers-6.18-rockchip_6.18.71-1_arm64.deb
+	sha256sums = a2dc83623b4cc5a8295f7567899d01df335bf75367ff2f0a2d69356852497fbd
 
 pkgname = linux-headers-rockchip-deb
 ---
 pkgbase = linux-headers-sc7280-deb
 	gives = linux-headers-7.3-sc7280
-	pkgver = 7.3.9
+	pkgver = 7.3.10
 	pkgdesc = Linux kernel header files built for Fairphone 5 (Mobian)
 	arch = arm64
 	maintainer = Oren Klopfer <oren@taumoda.com>
@@ -8794,21 +8794,21 @@ pkgbase = linux-headers-sc7280-deb
 	repology = repo: aur
 	repology = srcname: linux-mainline
 	repology = binname: linux-mainline-headers
-	source = https://repo.mobian.org/pool/main/l/linux-7.3-sc7280/linux-headers-7.3-sc7280_7.3.9-1_arm64.deb
-	sha256sums = 58f66763a25e62b6d8700db1fe7fc14648c391ce2d46d0fa5d7609337baa962c
+	source = https://repo.mobian.org/pool/main/l/linux-7.3-sc7280/linux-headers-7.3-sc7280_7.3.10-1_arm64.deb
+	sha256sums = 98f1620732fb953c5ce3f454c6b1c0bd9fd1e0637e47ad3549cf90336010b45b
 
 pkgname = linux-headers-sc7280-deb
 ---
 pkgbase = linux-headers-stable-deb
-	gives = linux-headers-7.3.9-070309
-	pkgver = 7.3.9
+	gives = linux-headers-7.4.0-070400
+	pkgver = 7.4
 	pkgdesc = Ubuntu Linux stable kernel (Headers)
 	arch = all
 	maintainer = Oren Klopfer <oren@taumoda.com>
 	repology = project: linux
 	repology = repo: distrowatch
-	source = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.9/amd64/linux-headers-7.3.9-070309_7.3.9-070309.202612141034_all.deb
-	sha256sums = 9b008bb9e7869527d209b2aa5c1dcbb187f98c92a67a4d249b601fc7595d5604
+	source = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4/amd64/linux-headers-7.4.0-070400_7.4.0-070400.202612202132_all.deb
+	sha256sums = e0051aed19db8e3ab55aae2d87a42127ecf7769f419ca1bf0c30198b6fc0f131
 
 pkgname = linux-headers-stable-deb
 ---
@@ -8847,7 +8847,7 @@ pkgname = linux-image-okpine-deb
 ---
 pkgbase = linux-image-rockchip-deb
 	gives = linux-image-6.18-rockchip
-	pkgver = 6.18.68
+	pkgver = 6.18.71
 	pkgdesc = Linux kernel image files built for PINE64 Rockchip devices (Mobian)
 	arch = arm64
 	depends = initramfs-tools
@@ -8857,8 +8857,8 @@ pkgbase = linux-image-rockchip-deb
 	repology = repo: aur
 	repology = srcname: linux-mainline
 	repology = binname: linux-mainline
-	source = https://repo.mobian.org/pool/main/l/linux-6.18-rockchip/linux-image-6.18-rockchip_6.18.68-1_arm64.deb
-	sha256sums = 9a8ccd21da57a197debc33540f14f8a76d87f3a2f1ea2b9397357a4356a16e63
+	source = https://repo.mobian.org/pool/main/l/linux-6.18-rockchip/linux-image-6.18-rockchip_6.18.71-1_arm64.deb
+	sha256sums = f7e4f1554f957ddf6edd4dda99f81b6e0304d575d6b8357d4435193a8f8532a4
 	depends_debian = firmware-brcm80211
 	pacdeps_ubuntu = firmware-brcm80211-deb
 
@@ -8866,7 +8866,7 @@ pkgname = linux-image-rockchip-deb
 ---
 pkgbase = linux-image-sc7280-deb
 	gives = linux-image-7.3-sc7280
-	pkgver = 7.3.9
+	pkgver = 7.3.10
 	pkgdesc = Linux kernel image files built for Fairphone 5 (Mobian)
 	arch = arm64
 	depends = initramfs-tools
@@ -8876,8 +8876,8 @@ pkgbase = linux-image-sc7280-deb
 	repology = repo: aur
 	repology = srcname: linux-mainline
 	repology = binname: linux-mainline
-	source = https://repo.mobian.org/pool/main/l/linux-7.3-sc7280/linux-image-7.3-sc7280_7.3.9-1_arm64.deb
-	sha256sums = 0da9c0e8ff505318e86e54c858dc9c7b5e566f058bfcf9dc885db312bb6aa188
+	source = https://repo.mobian.org/pool/main/l/linux-7.3-sc7280/linux-image-7.3-sc7280_7.3.10-1_arm64.deb
+	sha256sums = 4936964297dece0c39b8e2866fbde74aa11adcfbfe6999e791f126b273299c49
 
 pkgname = linux-image-sc7280-deb
 ---
@@ -8901,8 +8901,8 @@ pkgbase = linux-image-sunxi-deb
 pkgname = linux-image-sunxi-deb
 ---
 pkgbase = linux-image-unsigned-deb
-	gives = linux-image-unsigned-7.4.0-070400rc7-generic
-	pkgver = 7.4~rc7
+	gives = linux-image-unsigned-7.4.0-070400-generic
+	pkgver = 7.4
 	pkgdesc = Ubuntu Linux mainline kernel (Unsigned image)
 	arch = arm64
 	arch = amd64
@@ -8913,10 +8913,10 @@ pkgbase = linux-image-unsigned-deb
 	repology = repo: aur
 	repology = srcname: linux-mainline
 	repology = binname: linux-mainline
-	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc7/arm64/linux-image-unsigned-7.4.0-070400rc7-generic_7.4.0-070400rc7.202612132234_arm64.deb
-	sha256sums_arm64 = ca36293ca4be42998fcb1243d6a80b82c598bc6b9523feab3d5ed5db3b2d2914
-	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc7/amd64/linux-image-unsigned-7.4.0-070400rc7-generic_7.4.0-070400rc7.202612132234_amd64.deb
-	sha256sums_amd64 = c5029f712a840284c684f1ab5498e6c7ec5f7942df5e7ab353145e634c87c14a
+	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4/arm64/linux-image-unsigned-7.4.0-070400-generic_7.4.0-070400.202612202132_arm64.deb
+	sha256sums_arm64 = ba613fac056a5c0aac1874e998cfa1f8b7a14f25a6ee916cf9f2692445d7b059
+	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4/amd64/linux-image-unsigned-7.4.0-070400-generic_7.4.0-070400.202612202132_amd64.deb
+	sha256sums_amd64 = a1a2830f406fec766c0bd1dc5c90926b35a8b2cd4b3b695df97513d6b8313c0e
 
 pkgname = linux-image-unsigned-deb
 ---
@@ -8940,8 +8940,8 @@ pkgbase = linux-image-unsigned-lts-6.6-deb
 pkgname = linux-image-unsigned-lts-6.6-deb
 ---
 pkgbase = linux-image-unsigned-stable-deb
-	gives = linux-image-unsigned-7.3.9-070309-generic
-	pkgver = 7.3.9
+	gives = linux-image-unsigned-7.4.0-070400-generic
+	pkgver = 7.4
 	pkgdesc = Ubuntu Linux stable kernel (Unsigned image)
 	arch = arm64
 	arch = amd64
@@ -8950,10 +8950,10 @@ pkgbase = linux-image-unsigned-stable-deb
 	maintainer = Oren Klopfer <oren@taumoda.com>
 	repology = project: linux
 	repology = repo: distrowatch
-	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.9/arm64/linux-image-unsigned-7.3.9-070309-generic_7.3.9-070309.202612141034_arm64.deb
-	sha256sums_arm64 = 676bf807743b991d5539fe17c1c5fd55fcf6c4434aa3093848abb7e01d42e9b6
-	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.9/amd64/linux-image-unsigned-7.3.9-070309-generic_7.3.9-070309.202612141034_amd64.deb
-	sha256sums_amd64 = ca48d14ac5e41e4f6d08c2821d54e7f5e0d1df1b201eee5918d12cb2dea8ee10
+	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4/arm64/linux-image-unsigned-7.4.0-070400-generic_7.4.0-070400.202612202132_arm64.deb
+	sha256sums_arm64 = ba613fac056a5c0aac1874e998cfa1f8b7a14f25a6ee916cf9f2692445d7b059
+	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4/amd64/linux-image-unsigned-7.4.0-070400-generic_7.4.0-070400.202612202132_amd64.deb
+	sha256sums_amd64 = a1a2830f406fec766c0bd1dc5c90926b35a8b2cd4b3b695df97513d6b8313c0e
 
 pkgname = linux-image-unsigned-stable-deb
 ---
@@ -8975,7 +8975,7 @@ pkgbase = linux-kernel-lts-6.6
 pkgname = linux-kernel-lts-6.6
 ---
 pkgbase = linux-kernel-stable
-	pkgver = 7.3.9
+	pkgver = 7.4
 	pkgdesc = Provides the latest stable Linux kernel via the Ubuntu mainline repositories
 	arch = amd64
 	arch = arm64
@@ -8991,7 +8991,7 @@ pkgbase = linux-kernel-stable
 pkgname = linux-kernel-stable
 ---
 pkgbase = linux-kernel
-	pkgver = 7.4~rc7
+	pkgver = 7.4
 	pkgdesc = Provides the latest Linux kernel via the Ubuntu mainline repositories
 	arch = amd64
 	arch = arm64
@@ -9022,16 +9022,16 @@ pkgbase = linux-libc-dev-okpine-deb
 pkgname = linux-libc-dev-okpine-deb
 ---
 pkgbase = linux-modules-deb
-	gives = linux-modules-7.4.0-070400rc7-generic
-	pkgver = 7.4~rc7
+	gives = linux-modules-7.4.0-070400-generic
+	pkgver = 7.4
 	pkgdesc = Ubuntu Linux mainline kernel (Linux Modules)
 	arch = arm64
 	arch = amd64
 	maintainer = Oren Klopfer <oren@taumoda.com>
-	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc7/arm64/linux-modules-7.4.0-070400rc7-generic_7.4.0-070400rc7.202612132234_arm64.deb
-	sha256sums_arm64 = 8c60e97affad99325dc8a44cc661ce55982f5c084b0ed7f64a48616e1ab9928c
-	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4-rc7/amd64/linux-modules-7.4.0-070400rc7-generic_7.4.0-070400rc7.202612132234_amd64.deb
-	sha256sums_amd64 = 8b7360b53eddbd6f51d5c121e531fa48196aa6aa6042267343b2f423bfe4e629
+	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4/arm64/linux-modules-7.4.0-070400-generic_7.4.0-070400.202612202132_arm64.deb
+	sha256sums_arm64 = 9d617396972306291e7a1251a3d53564edef339b31f8f9a1869b3660fd8e7220
+	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4/amd64/linux-modules-7.4.0-070400-generic_7.4.0-070400.202612202132_amd64.deb
+	sha256sums_amd64 = 1812f0cf1f50c5dc07be712b5910b21df1011cf3661de03302be5b91e85d68ab
 
 pkgname = linux-modules-deb
 ---
@@ -9053,16 +9053,16 @@ pkgbase = linux-modules-lts-6.6-deb
 pkgname = linux-modules-lts-6.6-deb
 ---
 pkgbase = linux-modules-stable-deb
-	gives = linux-modules-7.3.9-070309-generic
-	pkgver = 7.3.9
+	gives = linux-modules-7.4.0-070400-generic
+	pkgver = 7.4
 	pkgdesc = Ubuntu Linux stable kernel (Linux Modules)
 	arch = arm64
 	arch = amd64
 	maintainer = Oren Klopfer <oren@taumoda.com>
-	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.9/arm64/linux-modules-7.3.9-070309-generic_7.3.9-070309.202612141034_arm64.deb
-	sha256sums_arm64 = afb409fb9c25c768d1ae62481a03ed72c0404d75acbacd1b9ab932e8768926cd
-	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.9/amd64/linux-modules-7.3.9-070309-generic_7.3.9-070309.202612141034_amd64.deb
-	sha256sums_amd64 = c4be1e8f1e16f25963682ccbb2d2d39860ff984e4275a3ef4bdb1dab03d9636c
+	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4/arm64/linux-modules-7.4.0-070400-generic_7.4.0-070400.202612202132_arm64.deb
+	sha256sums_arm64 = 9d617396972306291e7a1251a3d53564edef339b31f8f9a1869b3660fd8e7220
+	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4/amd64/linux-modules-7.4.0-070400-generic_7.4.0-070400.202612202132_amd64.deb
+	sha256sums_amd64 = 1812f0cf1f50c5dc07be712b5910b21df1011cf3661de03302be5b91e85d68ab
 
 pkgname = linux-modules-stable-deb
 ---
@@ -12220,7 +12220,7 @@ pkgname = opencode-bin
 ---
 pkgbase = opencode-v2-bin
 	gives = opencode
-	pkgver = 2.6.6
+	pkgver = 2.6.7
 	pkgdesc = AI coding agent built for the terminal (V2)
 	url = https://github.com/anomalyco/opencode
 	arch = amd64
@@ -12231,10 +12231,10 @@ pkgbase = opencode-v2-bin
 	license = MIT
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
 	repology = project: opencode
-	source_amd64 = cli-linux-x64-2.6.6.tgz::https://registry.npmjs.org/@opencode/cli-linux-x64/-/cli-linux-x64-2.6.6.tgz
-	sha256sums_amd64 = 9523a559ceaedf0479e3c41e4ab9c1e35d4ad979b63d9389266e9a1b064638a5
-	source_arm64 = cli-linux-arm64-2.6.6.tgz::https://registry.npmjs.org/@opencode/cli-linux-arm64/-/cli-linux-arm64-2.6.6.tgz
-	sha256sums_arm64 = c501695409f4150bcb26d4af4aca28692785c0927cc3a93a29c0c1eeb0ba2b44
+	source_amd64 = cli-linux-x64-2.6.7.tgz::https://registry.npmjs.org/@opencode/cli-linux-x64/-/cli-linux-x64-2.6.7.tgz
+	sha256sums_amd64 = fdde270813c51927d3b1344f91465c253b92141c476639b72048be7a4448a1ab
+	source_arm64 = cli-linux-arm64-2.6.7.tgz::https://registry.npmjs.org/@opencode/cli-linux-arm64/-/cli-linux-arm64-2.6.7.tgz
+	sha256sums_arm64 = 844e642c5e194f58e0fa30d975edf222ba16549f449a51b726377f034640d5c7
 
 pkgname = opencode-v2-bin
 ---
@@ -12842,15 +12842,15 @@ pkgname = parsec-deb
 ---
 pkgbase = paseo-deb
 	gives = paseo
-	pkgver = 0.22.1
+	pkgver = 0.22.4
 	pkgdesc = One interface for Claude Code, Codex, Copilot, OpenCode, and Pi agents Run agents in parallel on your own machines from desktop, mobile, web, and CLI.
 	url = https://paseo.sh
 	arch = amd64
 	replaces = paseo
 	license = AGPL-3.0
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
-	source_amd64 = https://github.com/getpaseo/paseo/releases/download/v0.22.1/Paseo-0.22.1-amd64.deb
-	sha256sums_amd64 = 1704993893ce8b3cd9d76267cd703e2d7bc80c3b2d3315d3b5e96ac3685855b1
+	source_amd64 = https://github.com/getpaseo/paseo/releases/download/v0.22.4/Paseo-0.22.4-amd64.deb
+	sha256sums_amd64 = a1e5c3cf3b61016972f3cb2a5ce069d389ce8221ef200bf184ff50d7218f5c75
 
 pkgname = paseo-deb
 ---
@@ -16812,7 +16812,7 @@ pkgname = tdrop-git
 ---
 pkgbase = teams-for-linux-deb
 	gives = teams-for-linux
-	pkgver = 2.35.0
+	pkgver = 2.36.0
 	pkgdesc = Unofficial Microsoft Teams client for Linux using Electron. It uses the Web App and wraps it as a standalone application using Electron.
 	arch = amd64
 	arch = arm64
@@ -16822,10 +16822,10 @@ pkgbase = teams-for-linux-deb
 	breaks = teams-for-linux-app
 	maintainer = matusaurio <matusaurio@github.com>
 	repology = project: teams-for-linux
-	source_amd64 = https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.0/teams-for-linux_2.35.0_amd64.deb
-	sha256sums_amd64 = ff3ad43e1c0ddacc65e4f38c0bec6aef6bc584c6ffe17fa4dd42422bc54e1ee3
-	source_arm64 = https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.35.0/teams-for-linux_2.35.0_arm64.deb
-	sha256sums_arm64 = 0815eb500ccd65fa168f2b6b2b64a38b90248848d4abf3407b0144aacf655ef7
+	source_amd64 = https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.36.0/teams-for-linux_2.36.0_amd64.deb
+	sha256sums_amd64 = c9730aefd189fcf8cf1bd4440e8eee1612406cb179faff77748d47dc2a95662f
+	source_arm64 = https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.36.0/teams-for-linux_2.36.0_arm64.deb
+	sha256sums_arm64 = bea7082b5e75a2419dbbf34b9838a56a9943e7287980519eba1ea9f800520b69
 
 pkgname = teams-for-linux-deb
 ---
@@ -19856,7 +19856,7 @@ pkgbase = xpadneo-dkms
 pkgname = xpadneo-dkms
 ---
 pkgbase = xpra
-	pkgver = 7.0.2
+	pkgver = 7.0.3
 	pkgdesc = Persistent remote applications for X
 	url = https://xpra.org/
 	arch = any
@@ -19942,8 +19942,8 @@ pkgbase = xpra
 	license = GPL-2.0-or-later
 	maintainer = Christian F. Brinkmann <christian.brinkmann09@gmail.com>
 	repology = project: xpra
-	source = https://github.com/Xpra-org/xpra/archive/refs/tags/v7.0.2.tar.gz
-	sha256sums = 3f6cb76348e471931abdb3ab58f0d35ab66d0ad5359e90956f150ca3925c5ef1
+	source = https://github.com/Xpra-org/xpra/archive/refs/tags/v7.0.3.tar.gz
+	sha256sums = bdef831e19f429f14747c3ddab1df8205d1888c7d955471a2cef4ae0166ca777
 
 pkgname = xpra
 ---
@@ -20213,7 +20213,7 @@ pkgbase = youtube-music-deb
 pkgname = youtube-music-deb
 ---
 pkgbase = yt-dlp
-	pkgver = 2026.11.23
+	pkgver = 2026.12.12
 	pkgdesc = A youtube-dl fork with additional features and fixes
 	arch = all
 	depends = python3
@@ -20222,8 +20222,8 @@ pkgbase = yt-dlp
 	breaks = yt-dlp-bin
 	maintainer = Oren Klopfer <oren@taumoda.com>
 	repology = project: yt-dlp
-	source = https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp
-	sha256sums = e8665ed64d6b9172773e812f891fb707a0cb1ee8d9ef4fc1acb00cabee4c5256
+	source = https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp
+	sha256sums = 64dc23fcd1838b1c085d20b4e60c63add7d8847f93348f58f28dc91ddf9a07cf
 
 pkgname = yt-dlp
 ---

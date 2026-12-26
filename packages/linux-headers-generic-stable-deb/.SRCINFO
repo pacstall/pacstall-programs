@@ -1,6 +1,6 @@
 pkgbase = linux-headers-generic-stable-deb
-	gives = linux-headers-7.3.9-070309-generic
-	pkgver = 7.3.9
+	gives = linux-headers-7.4.0-070400-generic
+	pkgver = 7.4
 	pkgdesc = Ubuntu Linux stable kernel (Generic headers)
 	arch = arm64
 	arch = amd64
@@ -8,9 +8,9 @@ pkgbase = linux-headers-generic-stable-deb
 	maintainer = Oren Klopfer <oren@taumoda.com>
 	repology = project: linux
 	repology = repo: distrowatch
-	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.9/arm64/linux-headers-7.3.9-070309-generic_7.3.9-070309.202612141034_arm64.deb
-	sha256sums_arm64 = 750fe4ff7747ed2eecef1408ba7bc5b6dae1ccc232899ada3cfc572b6f3b8489
-	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.3.9/amd64/linux-headers-7.3.9-070309-generic_7.3.9-070309.202612141034_amd64.deb
-	sha256sums_amd64 = 0c74cdb3a36f5baa4585c1f1ae2ad899b41db24931544acdc0343c7d6ca3837a
+	source_arm64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4/arm64/linux-headers-7.4.0-070400-generic_7.4.0-070400.202612202132_arm64.deb
+	sha256sums_arm64 = 22b575159c8a0e339d97e420342236b83bd027c3ae07fe1fb6ca28b9e8ae61fd
+	source_amd64 = https://kernel.ubuntu.com/~kernel-ppa/mainline/v7.4/amd64/linux-headers-7.4.0-070400-generic_7.4.0-070400.202612202132_amd64.deb
+	sha256sums_amd64 = c7f4054b2ff0701b95f5d4a458ab9eade4de7c379dfd0362c5e785c80c55b727
 
 pkgname = linux-headers-generic-stable-deb

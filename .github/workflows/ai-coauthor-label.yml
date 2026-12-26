@@ -1,0 +1,49 @@
+name: Label AI co-authored PRs
+
+on:
+  pull_request_target:
+    types: [opened, reopened, synchronize]
+
+permissions:
+  pull-requests: write
+  issues: write
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v9
+        env:
+          LABEL: AI
+          AI_PATTERN: >-
+            claude|anthropic|copilot|cursor|aider|devin|codex|openai|gemini|chatgpt|codeium|windsurf|\[bot\]
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const pr = context.payload.pull_request;
+            const label = process.env.LABEL;
+            const aiRegex = new RegExp(process.env.AI_PATTERN, 'i');
+            const trailerRegex = /^Co-authored-by:\s*(.+?)\s*<([^>]*)>\s*$/gim;
+
+            const commits = await github.paginate(github.rest.pulls.listCommits, {
+              owner, repo, pull_number: pr.number, per_page: 100,
+            });
+
+            const matches = new Set();
+            for (const c of commits) {
+              for (const m of c.commit.message.matchAll(trailerRegex)) {
+                const [, name, email] = m;
+                if (aiRegex.test(name) || aiRegex.test(email)) {
+                  matches.add(`${name} <${email}>`);
+                }
+              }
+            }
+
+            core.info(`AI co-authors found: ${[...matches].join('; ') || 'none'}`);
+            if (matches.size === 0) return;
+
+            if (pr.labels.some(l => l.name === label)) return;
+
+            await github.rest.issues.addLabels({
+              owner, repo, issue_number: pr.number, labels: [label],
+            });
