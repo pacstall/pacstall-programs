@@ -1,11 +1,11 @@
 pkgname="skrepka-deb"
 gives="skrepka"
-pkgver="0.5.1"
+pkgver="0.5.2"
 pkgdesc="Clipboard history for the Linux desktop, synced with your other machines"
 url='https://github.com/psoldunov/skrepka'
 license=("MIT")
 arch=("amd64")
 repology=("project: ${gives}")
 source=("${url}/releases/download/v${pkgver}/skrepka-linux-x86_64.deb")
-sha256sums=("69c4ad317fb82030f6b7b122fe619f2881bd4a67aee4bc580862636f5cbb3f0c")
+sha256sums=("9016f3b0834d4571eef86fc1301f1effb7b61122f1a83827cfe76851a17fb44d")
 maintainer=("Philipp Soldunov <69530789+psoldunov@users.noreply.github.com>")
