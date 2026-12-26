@@ -1,7 +1,7 @@
 pkgname="paseo-deb"
 gives="paseo"
 replaces=("${gives}")
-pkgver="0.22.1"
+pkgver="0.22.4"
 arch=("amd64")
 url='https://paseo.sh'
 pkgdesc="One interface for Claude Code, Codex, Copilot, OpenCode, and Pi agents
@@ -10,4 +10,4 @@ project=("project: paseo")
 license=('AGPL-3.0')
 maintainer=("Christian F. Brinkmann <christian.brinkmann09@gmail.com>")
 source_amd64=("https://github.com/getpaseo/paseo/releases/download/v${pkgver}/Paseo-${pkgver}-amd64.deb")
-sha256sums_amd64=("1704993893ce8b3cd9d76267cd703e2d7bc80c3b2d3315d3b5e96ac3685855b1")
+sha256sums_amd64=("a1e5c3cf3b61016972f3cb2a5ce069d389ce8221ef200bf184ff50d7218f5c75")

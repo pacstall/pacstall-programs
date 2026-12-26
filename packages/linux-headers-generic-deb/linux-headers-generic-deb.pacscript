@@ -1,10 +1,10 @@
 pkgname="linux-headers-generic-deb"
-gives="linux-headers-7.4.0-070400rc7-generic"
-pkgver="7.4~rc7"
-buildver="7.4.0-070400rc7.202612132234"
+gives="linux-headers-7.4.0-070400-generic"
+pkgver="7.4"
+buildver="7.4.0-070400.202612202132"
 arch=('arm64' 'amd64')
-sha256sums_arm64=("902f478181d88a0589d1dfed5b78e0e504d29cd72d57c6b663e66cf85094c961")
-sha256sums_amd64=("700f6de32960478883d9a54cbfec5176c9994b687b6466d58672957cc0631055")
+sha256sums_arm64=("22b575159c8a0e339d97e420342236b83bd027c3ae07fe1fb6ca28b9e8ae61fd")
+sha256sums_amd64=("c7f4054b2ff0701b95f5d4a458ab9eade4de7c379dfd0362c5e785c80c55b727")
 source=("https://kernel.ubuntu.com/~kernel-ppa/mainline/v${pkgver/\~/-}/${CARCH}/${gives}_${buildver}_${CARCH}.deb")
 pkgdesc="Ubuntu Linux mainline kernel (Generic headers)"
 pacdeps=("linux-headers-deb")
