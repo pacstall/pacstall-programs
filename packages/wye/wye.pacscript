@@ -1,11 +1,11 @@
 pkgname="wye"
-pkgver="1.1.3"
+pkgver="1.1.4"
 pkgdesc="Browser picker that sends every link to the right browser or profile"
 url='https://www.soldunov.dev/work/wye'
 license=("MIT")
 arch=("amd64" "arm64")
 source=("@${pkgname}~${pkgver}::https://github.com/psoldunov/wye/archive/refs/tags/v${pkgver}.tar.gz")
-sha256sums=("b7fd0dbde01ec38db0e1715c6394896b763f8f7103da6152802c541eb7fee42a")
+sha256sums=("23732e845917b6ce9755a7ce55a56fefbdedb9b91c53bb16346e356e0953aa67")
 maintainer=("Philipp Soldunov <69530789+psoldunov@users.noreply.github.com>")
 external_connection=true
 makedepends=(
