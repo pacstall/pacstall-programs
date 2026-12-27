@@ -13125,7 +13125,7 @@ pkgbase = pipewire
 pkgname = pipewire
 ---
 pkgbase = plank-reloaded
-	pkgver = 0.11.175
+	pkgver = 0.11.179
 	pkgdesc = Elegant and simple dock
 	url = https://github.com/zquestz/plank-reloaded
 	arch = any
@@ -13161,13 +13161,13 @@ pkgbase = plank-reloaded
 	replaces = plank
 	replaces = libplank-common
 	replaces = libplank1
-	provides = plank=0.11.175
-	provides = libplank-common=0.11.175
-	provides = libplank1=0.11.175
+	provides = plank=0.11.179
+	provides = libplank-common=0.11.179
+	provides = libplank1=0.11.179
 	maintainer = Elsie19 <elsie19@pm.me>
 	repology = project: plank-reloaded
-	source = https://github.com/zquestz/plank-reloaded/archive/refs/tags/0.11.175.tar.gz
-	sha256sums = 0c1e2e667d174a39bd67e08034038f5ca5a1e307c4ff7f62179f7721af804089
+	source = https://github.com/zquestz/plank-reloaded/archive/refs/tags/0.11.179.tar.gz
+	sha256sums = 4bd5d6d6330dedc52032a51fa2c773747c748b7888eddec7d5c9142967ff8d43
 
 pkgname = plank-reloaded
 ---
