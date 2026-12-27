@@ -1,6 +1,6 @@
 pkgname="plank-reloaded"
 arch=("any")
-pkgver="0.11.175"
+pkgver="0.11.179"
 provides=("plank=${pkgver}" "libplank-common=${pkgver}" "libplank1=${pkgver}")
 replaces=("plank" "libplank-common" "libplank1")
 conflicts=("plank" "libplank-common" "libplank1")
@@ -9,7 +9,7 @@ url='https://github.com/zquestz/plank-reloaded'
 maintainer=("Elsie19 <elsie19@pm.me>")
 repology=("project: ${pkgname}")
 source=("https://github.com/zquestz/plank-reloaded/archive/refs/tags/${pkgver}.tar.gz")
-sha256sums=("0c1e2e667d174a39bd67e08034038f5ca5a1e307c4ff7f62179f7721af804089")
+sha256sums=("4bd5d6d6330dedc52032a51fa2c773747c748b7888eddec7d5c9142967ff8d43")
 makedepends=(
   "git"
   "cmake"
