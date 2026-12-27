@@ -49,7 +49,8 @@ EOF
   rm -r "${pkgdir}/usr/lib/010editor/uninstall"
 
   ln -sf "/usr/lib/x86_64-linux-gnu/libastyle.so.3" "${pkgdir}/usr/lib/010editor/lib/libastyle.so"
-  ln -sf "/usr/lib/x86_64-linux-gnu/libxkbcommon.so.0" "${pkgdir}/usr/lib/010editor/lib/libxkbcommon.so.0"
-  ln -sf "/usr/lib/x86_64-linux-gnu/libxkbcommon-x11.so.0" "${pkgdir}/usr/lib/010editor/lib/libxkbcommon-x11.so.0"
+  # Outdated copies, the system ones are found through the default library path.
+  rm "${pkgdir}/usr/lib/010editor/lib/"{libxkbcommon,libxkbcommon-x11}.so.0
+  # Unused, the bundled Qt ships without a TLS backend.
   rm "${pkgdir}/usr/lib/010editor/lib/"{libssl,libcrypto}.so.1.1
 }
