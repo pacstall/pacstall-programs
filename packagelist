@@ -136,6 +136,7 @@ docker-bin
 docker-buildx-plugin-bin
 docker-compose-plugin-bin
 dolphin-emu-git
+donutbrowser-deb
 dotdrop
 drawio-desktop-deb
 dremio-bin
