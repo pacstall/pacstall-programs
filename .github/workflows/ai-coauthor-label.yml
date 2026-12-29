@@ -16,7 +16,7 @@ jobs:
         env:
           LABEL: AI
           AI_PATTERN: >-
-            claude|anthropic|copilot|cursor|aider|devin|codex|openai|gemini|chatgpt|codeium|windsurf|\[bot\]
+            claude|anthropic|copilot|cursor|aider|devin|codex|openai|gemini|chatgpt|codeium|windsurf|ensemblr|\[bot\]
         with:
           script: |
             const { owner, repo } = context.repo;
