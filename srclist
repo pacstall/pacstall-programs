@@ -2868,7 +2868,7 @@ pkgbase = distrobox
 	maintainer = Marie Piontek <marie@kaifa.ch>
 	repology = project: distrobox
 	source = @distrobox~2.0.0::https://github.com/89luca89/distrobox/archive/refs/tags/2.0.0.tar.gz
-	sha256sums = 693c85f44720f9c2be8691141eaa1dc2773ee37e63ae02fff8b838dcf54c413e
+	sha256sums = 8961851ab75f760dd64486f474d192758922ba6087bc3abf57b6cc7e356fd75a
 
 pkgname = distrobox
 ---
