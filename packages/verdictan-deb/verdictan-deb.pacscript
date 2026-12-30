@@ -1,5 +1,6 @@
 pkgname="verdictan-deb"
 gives="verdictan"
+repology=("project: ${gives}")
 pkgver="0.6.98"
 pkgdesc="Self-hosted AI gateway and CLI for routing model requests and enforcing policies"
 url="https://verdictan.com/"
