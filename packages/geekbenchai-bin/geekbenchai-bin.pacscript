@@ -1,10 +1,10 @@
 pkgname="geekbenchai-bin"
 gives="geekbenchai"
-pkgver="1.7.0"
+pkgver="1.9.0"
 source=("@${pkgname}~${pkgver}::https://cdn.geekbench.com/GeekbenchAI-${pkgver}-Linux.tar.gz")
 pkgdesc="Cross-platform benchmark that evaluates AI workload performance"
 arch=('amd64')
-sha256sums=("062911d73c45f310e1f2cf3708fccdab371139c75b40e948c36f7863ce027443")
+sha256sums=("d6f8b52e01c7443a9697319c04811ce53bf4ef8a9af9b6a2e97adb50e7c22114")
 maintainer=("Christian F. Brinkmann <christian.brinkmann09@gmail.com>")
 
 package() {
