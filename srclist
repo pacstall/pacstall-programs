@@ -16828,7 +16828,7 @@ pkgname = tdrop-git
 ---
 pkgbase = teams-for-linux-deb
 	gives = teams-for-linux
-	pkgver = 2.36.0
+	pkgver = 2.37.0
 	pkgdesc = Unofficial Microsoft Teams client for Linux using Electron. It uses the Web App and wraps it as a standalone application using Electron.
 	arch = amd64
 	arch = arm64
@@ -16838,10 +16838,10 @@ pkgbase = teams-for-linux-deb
 	breaks = teams-for-linux-app
 	maintainer = matusaurio <matusaurio@github.com>
 	repology = project: teams-for-linux
-	source_amd64 = https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.36.0/teams-for-linux_2.36.0_amd64.deb
-	sha256sums_amd64 = c9730aefd189fcf8cf1bd4440e8eee1612406cb179faff77748d47dc2a95662f
-	source_arm64 = https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.36.0/teams-for-linux_2.36.0_arm64.deb
-	sha256sums_arm64 = bea7082b5e75a2419dbbf34b9838a56a9943e7287980519eba1ea9f800520b69
+	source_amd64 = https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.37.0/teams-for-linux_2.37.0_amd64.deb
+	sha256sums_amd64 = f7ccd47c414c32a06525d19bd943e90acf393b1ca887002a733b119fa7db5888
+	source_arm64 = https://github.com/IsmaelMartinez/teams-for-linux/releases/download/v2.37.0/teams-for-linux_2.37.0_arm64.deb
+	sha256sums_arm64 = 8fa0e1f32887204b897329f038b55da7efee529ec836d0b7b4efa4dbc8a1225e
 
 pkgname = teams-for-linux-deb
 ---
