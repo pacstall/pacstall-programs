@@ -1,12 +1,13 @@
 pkgname="lact"
 repology=("project: lact")
 arch=('x86_64' 'aarch64')
-pkgver="0.10.1"
+pkgver="0.10.2"
 _min_cargo="1.97"
-_commit='30dc182391e2c002f6f7c988e76aa477a4772aa2'
+_commit='afacfe0d39afaced3231854d7bde4e33eaf568e5'
 url='https://github.com/ilya-zlobintsev/LACT'
 source=("https://github.com/ilya-zlobintsev/LACT.git#commit=${_commit}")
 sha256sums=("SKIP")
+incompatible=("ubuntu:jammy[Depends on gtk4.14+]" "debian:bookworm[Depends on gtk4.14+]")
 depends=(
   "hwdata"
   "vulkan-tools"
