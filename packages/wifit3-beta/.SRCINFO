@@ -1,0 +1,17 @@
+pkgbase = wifit3-beta
+	gives = wifit3
+	pkgver = 0.8.1
+	pkgdesc = Beta release of the USB Wi-Fi security auditor wifit3
+	url = https://github.com/derv82/wifit3
+	arch = amd64
+	arch = arm64
+	depends = python3
+	pacdeps = python3-uv
+	breaks = wifit3
+	replaces = wifit3
+	license = GPL-2.0-only
+	maintainer = Niamot <58494481+niam0t@users.noreply.github.com>
+	source = https://github.com/derv82/wifit3/archive/refs/tags/v0.8.1.tar.gz
+	sha256sums = 60887700a141dda4bba7dd76396ff8a922ba6d103dd068c41f7f1dd688436001
+
+pkgname = wifit3-beta
