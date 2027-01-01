@@ -1,6 +1,6 @@
 pkgname="witty-bin"
 gives="witty"
-pkgver="0.0.15"
+pkgver="0.0.16"
 pkgdesc="Fast, native, GPU-accelerated cross-platform terminal emulator written in V"
 arch=('amd64' 'arm64')
 url='https://github.com/witty-terminal/witty'
@@ -11,8 +11,8 @@ source=("LICENSE-${pkgver}::https://raw.githubusercontent.com/witty-terminal/wit
 source_amd64=("${url}/releases/download/${pkgver}/witty-linux-x86_64.tar.gz")
 source_arm64=("${url}/releases/download/${pkgver}/witty-linux-aarch64.tar.gz")
 sha256sums=('c5110179be0ecc8dd083838f4f606e479d5e214f44397c6d2223b742ec796c09')
-sha256sums_amd64=('441e8351fecd7a97477ddd39b8e7f091dda217a7dbba5fd316b32037573975a0')
-sha256sums_arm64=('2c9cffef07a4193cbef1629694406207589a24686a5d7694de1bad02d715cc10')
+sha256sums_amd64=('c8bafb57c507138a94693cb287d9d886de4354e182181557f5e7fa9e79b4167a')
+sha256sums_arm64=('7a705d5888076c170e5829fd28e460904d3d28a2dd22c6ef6cf73463020b094f')
 maintainer=("Ulises Jeremias <ulisescf.24@gmail.com>")
 
 package() {
