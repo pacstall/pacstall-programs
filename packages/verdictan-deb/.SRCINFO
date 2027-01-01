@@ -1,0 +1,15 @@
+pkgbase = verdictan-deb
+	gives = verdictan
+	pkgver = 0.6.98
+	pkgdesc = Self-hosted AI gateway and CLI for routing model requests and enforcing policies
+	url = https://verdictan.com/
+	arch = amd64
+	arch = arm64
+	maintainer = Verdictan <support@verdictan.com>
+	repology = project: verdictan
+	source_amd64 = https://github.com/verdictan/packages/releases/download/v0.6.98/verdictan-x86_64-unknown-linux-gnu.deb
+	sha256sums_amd64 = 2c98447e98a26a0f52cf72ed3d65430c34d902dc70c66209be4d0c9dd6ed1352
+	source_arm64 = https://github.com/verdictan/packages/releases/download/v0.6.98/verdictan-aarch64-unknown-linux-gnu.deb
+	sha256sums_arm64 = 5822ba09c801639b0d6e35792cd56fc8cb65cc3b3ad0d14a7e4be338cc7ec3e6
+
+pkgname = verdictan-deb
