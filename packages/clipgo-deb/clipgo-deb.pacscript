@@ -1,0 +1,12 @@
+pkgname="clipgo-deb"
+gives="clipgo"
+pkgver="1.0.1"
+pkgdesc="Native GTK 4 / Libadwaita clipboard history manager inspired by Windows Win+V"
+url='https://github.com/apolo6115/clipgo'
+arch=('amd64')
+license=('GPL-3.0-or-later')
+incompatible=('ubuntu:focal' 'ubuntu:jammy' 'debian:bullseye' 'debian:bookworm')
+replaces=("${gives}")
+source=("https://github.com/apolo6115/clipgo/releases/download/v${pkgver}/clipgo_${pkgver}_amd64.deb")
+sha256sums=("afe064bbc8218788e2be4258ac2ab44b1f9b874b57dc0fe57edac86bf40256fb")
+maintainer=("Leonel Bracamonte <73376755+apolo6115@users.noreply.github.com>")
